@@ -1,0 +1,33 @@
+{
+  "started": "2026-09-06T19:41:45+03:00",
+  "input": "ontology\\marketing_research_ontology_23.owl",
+  "inputSha256": "86753ef6661e149d97eaf34dba18ba3f6392c2b713b5a734190fc035f3060ac1",
+  "pelletPluginSha256": "eece39453d69ee12c23bb463882dff72471869a7bcb6374f89d992b82d044f25",
+  "owlapiBundleSha256": "79ddc9a912e2921e16de56901db51685e54770533250a1317ecf07b25e473630",
+  "exitCode": 0,
+  "log": "ontology\\results\\mvp23_baseline\\pellet.log",
+  "logSha256": "6d45e72062a5cc310bed2cfdb8a2432307e8788332cee614a12805e521ef8e1c",
+  "inferred": "ontology\\results\\mvp23_baseline\\inferred.owl",
+  "inferredSha256": "663b46e2a53f5410cab66003823abc0a3252131b25607afa8b1398090ce46631",
+  "parsed": {
+    "input": "<project>\\ontology\\marketing_research_ontology_23.owl",
+    "inputSha256": "86753ef6661e149d97eaf34dba18ba3f6392c2b713b5a734190fc035f3060ac1",
+    "ontologyIRI": "Optional.of(http://example.org/marketing-research-ontology)",
+    "versionIRI": "Optional.absent()",
+    "javaVersion": "21.0.11 (Eclipse Adoptium)",
+    "owlapiVersion": "4.5.25.2023-02-15T19:15:49Z",
+    "pelletVersion": "2.3.0",
+    "swrlRules": "2",
+    "logicalAxioms": "134",
+    "localIndividuals": "34",
+    "reasonerName": "Pellet 2.3.0",
+    "consistent": "true",
+    "consistencyMillis": "183",
+    "precomputeMillis": "36",
+    "unsatisfiableClasses": "0",
+    "queryMillis": "16",
+    "inferredAxioms": "120",
+    "inferredOutput": "<project>\\ontology\\results\\mvp23_baseline\\inferred.owl",
+    "result": "OK"
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "run_at": "2026-09-06T19:41:51+03:00",
+  "ontology": "ontology\\marketing_research_ontology_rev1.owl",
+  "ontologySha256": "913ef39e706ad865eaf4934c8e84df25baeed51f1ee676625a539f15940b2e27",
+  "inferred": "ontology/results/rev1_demo/inferred.owl",
+  "inferredSha256": "ca865df15fc34706d17ad5777d35c5dcc886b98d8346f280cdbdb5f0e144a9ae",
+  "triples_asserted_plus_inferred": 915,
+  "queries": {
+    "rev1_cq1_sources_for_hypothesis.rq": {
+      "file": "queries/rev1_cq1_sources_for_hypothesis.rq",
+      "querySha256": "3e280ac6a31194317943f9cbcb2a968a99a1829333bb49ade44cf74d10243655",
+      "rows": [
+        {
+          "source": "CRM_Loyalty_DB"
+        },
+        {
+          "source": "ERP_Sales_DB"
+        }
+      ],
+      "row_count": 2,
+      "rows_asserted_only": [
+        {
+          "source": "CRM_Loyalty_DB"
+        },
+        {
+          "source": "ERP_Sales_DB"
+        }
+      ],
+      "requires_inference": false
+    },
+    "rev1_cq2_factors_for_kpi.rq": {
+      "file": "queries/rev1_cq2_factors_for_kpi.rq",
+      "querySha256": "068567a04bb87c455a77ec4d6df400870bdf97080674da7b2e59e1efe8a5eb92",
+      "rows": [
+        {
+          "factor": "BudgetLevel"
+        },
+        {
+          "factor": "Loyalty"
+        },
+        {
+          "factor": "PriceAttractiveness"
+        }
+      ],
+      "row_count": 3,
+      "rows_asserted_only": [
+        {
+          "factor": "BudgetLevel"
+        },
+        {
+          "factor": "Loyalty"
+        },
+        {
+          "factor": "PriceAttractiveness"
+        }
+      ],
+      "requires_inference": false
+    },
+    "rev1_cq3_invalid_feature_blocks.rq": {
+      "file": "queries/rev1_cq3_invalid_feature_blocks.rq",
+      "querySha256": "9ecb18f1f7424bfa46cc37663e04121670b88ea3f833d5f44874f43762bcd10e",
+      "rows": [
+        {
+          "block": "block_future_budget",
+          "horizon": "ForecastHorizon_2021_01_31"
+        }
+      ],
+      "row_count": 1,
+      "rows_asserted_only": [],
+      "requires_inference": true
+    },
+    "rev1_cq4_inapplicable_methods.rq": {
+      "file": "queries/rev1_cq4_inapplicable_methods.rq",
+      "querySha256": "c44fb53a2a7cf15addcbf048c2807b1a8c8b0c095db165d262913adf626ada6d",
+      "rows": [
+        {
+          "method": "JEPA_Weekly",
+          "dataset": "DS_Survey_Monthly"
+        }
+      ],
+      "row_count": 1,
+      "rows_asserted_only": [],
+      "requires_inference": true
+    },
+    "rev1_cq5_decision_chain.rq": {
+      "file": "queries/rev1_cq5_decision_chain.rq",
+      "querySha256": "602abd059b9dcad455b881d49add09aeed4a68cdcfb2d56f7c2c1c8075eafdef",
+      "rows": [
+        {
+          "decision": "Decision_TargetedPromoIncrease",
+          "insight": "Insight_PromoSalesImpact",
+          "method": "FCM_Adaptive",
+          "dataset": "DS_Trans_Daily",
+          "source": "CRM_Loyalty_DB",
+          "hypothesis": "Hypothesis_H1",
+          "indicator": "CampaignBudget",
+          "factor": "BudgetLevel",
+          "kpi": "KPI_SalesVolume",
+          "action": "Action_RunTargetedCampaign"
+        },
+        {
+          "decision": "Decision_TargetedPromoIncrease",
+          "insight": "Insight_PromoSalesImpact",
+          "method": "FCM_Adaptive",
+          "dataset": "DS_Trans_Daily",
+          "source": "ERP_Sales_DB",
+          "hypothesis": "Hypothesis_H1",
+          "indicator": "CampaignBudget",
+          "factor": "BudgetLevel",
+          "kpi": "KPI_SalesVolume",
+          "action": "Action_RunTargetedCampaign"
+        }
+      ],
+      "row_count": 2,
+      "rows_asserted_only": [
+        {
+          "decision": "Decision_TargetedPromoIncrease",
+          "insight": "Insight_PromoSalesImpact",
+          "method": "FCM_Adaptive",
+          "dataset": "DS_Trans_Daily",
+          "source": "CRM_Loyalty_DB",
+          "hypothesis": "Hypothesis_H1",
+          "indicator": "CampaignBudget",
+          "factor": "BudgetLevel",
+          "kpi": "KPI_SalesVolume",
+          "action": "Action_RunTargetedCampaign"
+        },
+        {
+          "decision": "Decision_TargetedPromoIncrease",
+          "insight": "Insight_PromoSalesImpact",
+          "method": "FCM_Adaptive",
+          "dataset": "DS_Trans_Daily",
+          "source": "ERP_Sales_DB",
+          "hypothesis": "Hypothesis_H1",
+          "indicator": "CampaignBudget",
+          "factor": "BudgetLevel",
+          "kpi": "KPI_SalesVolume",
+          "action": "Action_RunTargetedCampaign"
+        }
+      ],
+      "requires_inference": false
+    },
+    "rev1_cq6_incomplete_decisions.rq": {
+      "file": "queries/rev1_cq6_incomplete_decisions.rq",
+      "querySha256": "0a7a2ec5d1de2488cd91fc1615814e7d81fb9cb48fd1a6ca4ecd5664bb89ce91",
+      "rows": [],
+      "row_count": 0,
+      "rows_asserted_only": [],
+      "requires_inference": false
+    },
+    "rev1_cq7_approved_blocks_with_violation.rq": {
+      "file": "queries/rev1_cq7_approved_blocks_with_violation.rq",
+      "querySha256": "2c8473ff66e326641bce415ff02d31fe5b93334c84c71d954d933c74a846ac99",
+      "rows": [],
+      "row_count": 0,
+      "rows_asserted_only": [],
+      "requires_inference": false
+    },
+    "rev1_cq8_feature_blocks_by_indicator.rq": {
+      "file": "queries/rev1_cq8_feature_blocks_by_indicator.rq",
+      "querySha256": "6214e64a43419c8cd7dbfce1bffa44133c63e004e02deed82bdf64d9894e8add",
+      "rows": [
+        {
+          "indicator": "CampaignBudget",
+          "block": "block_future_budget"
+        },
+        {
+          "indicator": "CompetitorPrice",
+          "block": "block_c14"
+        },
+        {
+          "indicator": "SalesAmount",
+          "block": "block_d7"
+        },
+        {
+          "indicator": "SalesAmount",
+          "block": "block_w4"
+        }
+      ],
+      "row_count": 4,
+      "rows_asserted_only": [
+        {
+          "indicator": "CampaignBudget",
+          "block": "block_future_budget"
+        },
+        {
+          "indicator": "CompetitorPrice",
+          "block": "block_c14"
+        },
+        {
+          "indicator": "SalesAmount",
+          "block": "block_d7"
+        },
+        {
+          "indicator": "SalesAmount",
+          "block": "block_w4"
+        }
+      ],
+      "requires_inference": false
+    },
+    "rev1_cq9_datetime_literals_with_offset.rq": {
+      "file": "queries/rev1_cq9_datetime_literals_with_offset.rq",
+      "querySha256": "3fdb8008ac4e7f47356abb541db1bc366daa63ac82895d873f28b54b9de93f2f",
+      "rows": [],
+      "row_count": 0,
+      "rows_asserted_only": [],
+      "requires_inference": false
+    }
+  }
+}

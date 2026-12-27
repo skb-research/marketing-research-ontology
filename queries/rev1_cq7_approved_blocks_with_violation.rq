@@ -1,0 +1,8 @@
+PREFIX : <http://example.org/marketing-research-ontology#>
+
+# CQ7: blocks approved by manual labelling (ValidFeature) that nevertheless violate temporal correctness (requires inference)
+SELECT ?block ?horizon WHERE {
+  ?block a :ValidFeature ;
+         :invalidFor ?horizon .
+}
+ORDER BY ?block ?horizon

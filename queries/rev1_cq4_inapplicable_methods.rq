@@ -1,0 +1,7 @@
+PREFIX : <http://example.org/marketing-research-ontology#>
+
+# CQ4: method/dataset pairs inferred as inapplicable by granularity (rule 3, requires inference)
+SELECT ?method ?dataset WHERE {
+  ?method :InapplicableMethod ?dataset .
+}
+ORDER BY ?method ?dataset

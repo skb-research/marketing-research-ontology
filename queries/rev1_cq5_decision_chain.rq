@@ -1,0 +1,18 @@
+PREFIX : <http://example.org/marketing-research-ontology#>
+
+# CQ5: complete justification chain of each decision (asserted graph; see RULE_CONTRACT.md section 5)
+SELECT ?decision ?insight ?method ?dataset ?source ?hypothesis ?indicator ?factor ?kpi ?action WHERE {
+  ?decision a :Decision ;
+            :implements ?action ;
+            :evaluatedBy ?kpi .
+  ?insight :justifies ?decision ;
+           :producedBy ?method ;
+           :addresses ?hypothesis .
+  ?method :appliesTo ?dataset .
+  ?source :materializes ?dataset .
+  ?hypothesis :operationalizedBy ?indicator .
+  ?indicator :derivedFrom ?dataset ;
+             :measures ?factor .
+  ?factor :affects ?kpi .
+}
+ORDER BY ?decision ?source ?indicator

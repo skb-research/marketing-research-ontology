@@ -1,0 +1,8 @@
+PREFIX : <http://example.org/marketing-research-ontology#>
+
+# CQ2: factors linked to KPI_SalesVolume by affects
+SELECT ?factor WHERE {
+  ?factor a :Factor .
+  ?factor :affects :KPI_SalesVolume .
+}
+ORDER BY ?factor

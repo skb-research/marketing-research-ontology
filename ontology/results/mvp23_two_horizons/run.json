@@ -1,0 +1,28 @@
+{
+  "started": "2026-09-06T19:41:46+03:00",
+  "input": "ontology\\cases\\mvp23_two_horizons.owl",
+  "inputSha256": "80ece15156a4131da5881b1b902f59459e1e7520820075c7c34db137fb6df7fb",
+  "pelletPluginSha256": "eece39453d69ee12c23bb463882dff72471869a7bcb6374f89d992b82d044f25",
+  "owlapiBundleSha256": "79ddc9a912e2921e16de56901db51685e54770533250a1317ecf07b25e473630",
+  "exitCode": 2,
+  "log": "ontology\\results\\mvp23_two_horizons\\pellet.log",
+  "logSha256": "375d4a79d5de00f2fe73d0d0725f16b155565033ce02f2cb0646ef4afb58d4c9",
+  "inferred": null,
+  "inferredSha256": null,
+  "parsed": {
+    "input": "<project>\\ontology\\cases\\mvp23_two_horizons.owl",
+    "inputSha256": "80ece15156a4131da5881b1b902f59459e1e7520820075c7c34db137fb6df7fb",
+    "ontologyIRI": "Optional.of(http://example.org/marketing-research-ontology)",
+    "versionIRI": "Optional.absent()",
+    "javaVersion": "21.0.11 (Eclipse Adoptium)",
+    "owlapiVersion": "4.5.25.2023-02-15T19:15:49Z",
+    "pelletVersion": "2.3.0",
+    "swrlRules": "2",
+    "logicalAxioms": "136",
+    "localIndividuals": "35",
+    "reasonerName": "Pellet 2.3.0",
+    "consistent": "false",
+    "consistencyMillis": "211",
+    "result": "INCONSISTENT"
+  }
+}

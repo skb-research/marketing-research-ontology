@@ -1,0 +1,1353 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xml:base="http://example.org/marketing-research-ontology/rev1-cases"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+  xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+  xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
+  xmlns:mr="http://example.org/marketing-research-ontology#">
+  <owl:Ontology rdf:about="http://example.org/marketing-research-ontology/rev1-cases">
+    <owl:versionIRI rdf:resource="http://example.org/marketing-research-ontology/rev1-cases/rev1"/>
+    <rdfs:label>Marketing Research Ontology rev1 - labelled boundary cases</rdfs:label>
+    <rdfs:comment>Same TBox and rules as rev1; ABox contains only labelled boundary cases (docs/revision/RULE_CONTRACT.md section 6).</rdfs:comment>
+    <owl:versionInfo>rev1</owl:versionInfo>
+    <mr:temporalConvention>Все литералы xsd:dateTime записаны в одной локальной зоне источника без смещения; смешение литералов со смещением и без него запрещено (частичный порядок XSD). Интервалы блоков закрытые [lower, upper]; hasWindowDays — число календарных дней включительно. Значение, равное cutoff, допустимо: правило 2 использует строгое swrlb:greaterThan. Нарушение выводится как invalidFor(block, horizon) только для пар, связанных usedForHorizon; отсутствие вывода не означает допустимость.</mr:temporalConvention>
+    <mr:hasCompetencyQuestion>CQ1: Какие источники данных используются для проверки гипотезы H? [queries/rev1_cq1_sources_for_hypothesis.rq]</mr:hasCompetencyQuestion>
+    <mr:hasCompetencyQuestion>CQ2: Какие факторы связаны с KPI K отношением affects? [queries/rev1_cq2_factors_for_kpi.rq]</mr:hasCompetencyQuestion>
+    <mr:hasCompetencyQuestion>CQ3: Какие признаковые блоки нарушают временную корректность и для какого горизонта прогноза? [queries/rev1_cq3_invalid_feature_blocks.rq]</mr:hasCompetencyQuestion>
+    <mr:hasCompetencyQuestion>CQ4: Какие методы неприменимы к набору данных D по временной гранулярности? [queries/rev1_cq4_inapplicable_methods.rq]</mr:hasCompetencyQuestion>
+    <mr:hasCompetencyQuestion>CQ5: Какая полная цепочка (гипотеза, данные, источники, индикатор, фактор, метод, вывод, действие, KPI) обосновывает решение D? [queries/rev1_cq5_decision_chain.rq]</mr:hasCompetencyQuestion>
+    <mr:hasCompetencyQuestion>CQ6: У каких решений цепочка обоснования неполна и какое обязательное ребро отсутствует? [queries/rev1_cq6_incomplete_decisions.rq]</mr:hasCompetencyQuestion>
+    <mr:hasCompetencyQuestion>CQ7: Какие блоки, одобренные ручной разметкой, нарушают временную корректность для своего горизонта? [queries/rev1_cq7_approved_blocks_with_violation.rq]</mr:hasCompetencyQuestion>
+    <mr:hasCompetencyQuestion>CQ8: Какие признаковые блоки порождены каким индикатором (map_JEPA)? [queries/rev1_cq8_feature_blocks_by_indicator.rq]</mr:hasCompetencyQuestion>
+    <mr:hasCompetencyQuestion>CQ9: Есть ли в графе временные литералы со смещением зоны, нарушающие договор о времени? [queries/rev1_cq9_datetime_literals_with_offset.rq]</mr:hasCompetencyQuestion>
+  </owl:Ontology>
+
+  <owl:AnnotationProperty rdf:about="http://example.org/marketing-research-ontology#hasFCMConcept">
+    <rdfs:comment>map_NCC: Indicator/Factor/KPI -&gt; FCM concept (несколько сущностей могут отображаться в один концепт)</rdfs:comment>
+  </owl:AnnotationProperty>
+
+  <owl:AnnotationProperty rdf:about="http://example.org/marketing-research-ontology#sourceDocument">
+    <rdfs:comment>source document or requirement reference</rdfs:comment>
+  </owl:AnnotationProperty>
+
+  <owl:AnnotationProperty rdf:about="http://example.org/marketing-research-ontology#ufoDistinction">
+    <rdfs:comment>базовое различение UFO, использованное при проектировании класса; не утверждение о формальном UFO-compliance</rdfs:comment>
+  </owl:AnnotationProperty>
+
+  <owl:AnnotationProperty rdf:about="http://example.org/marketing-research-ontology#answersCompetencyQuestion">
+    <rdfs:comment>идентификатор компетентностного вопроса, в ответе на который участвует сущность</rdfs:comment>
+  </owl:AnnotationProperty>
+
+  <owl:AnnotationProperty rdf:about="http://example.org/marketing-research-ontology#hasCompetencyQuestion">
+    <rdfs:comment>компетентностный вопрос онтологии: идентификатор, формулировка, файл запроса</rdfs:comment>
+  </owl:AnnotationProperty>
+
+  <owl:AnnotationProperty rdf:about="http://example.org/marketing-research-ontology#temporalConvention">
+    <rdfs:comment>договор о представлении времени в графе</rdfs:comment>
+  </owl:AnnotationProperty>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#ResearchProject">
+    <rdfs:label xml:lang="en">Research project</rdfs:label>
+    <rdfs:label xml:lang="ru">контейнер исследования</rdfs:label>
+    <rdfs:comment>исследовательский layer: контейнер исследования.</rdfs:comment>
+    <mr:ufoDistinction>perdurant: событие/процесс исследования, имеющий временные границы</mr:ufoDistinction>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+    <rdfs:subClassOf>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://example.org/marketing-research-ontology#hasGoal"/>
+        <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+        <owl:onClass rdf:resource="http://example.org/marketing-research-ontology#ResearchGoal"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#ResearchGoal">
+    <rdfs:label xml:lang="en">Research goal</rdfs:label>
+    <rdfs:label xml:lang="ru">цель исследования</rdfs:label>
+    <rdfs:comment>исследовательский layer: цель исследования.</rdfs:comment>
+    <mr:ufoDistinction>endurant: интенциональный момент (цель) участников исследования; в OWL — именованная сущность-описание</mr:ufoDistinction>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#Hypothesis">
+    <rdfs:label xml:lang="en">Hypothesis</rdfs:label>
+    <rdfs:label xml:lang="ru">проверяемое утверждение</rdfs:label>
+    <rdfs:comment>исследовательский layer: проверяемое утверждение.</rdfs:comment>
+    <mr:ufoDistinction>abstract: пропозиция (проверяемое утверждение), не событие и не объект</mr:ufoDistinction>
+    <mr:answersCompetencyQuestion>CQ1</mr:answersCompetencyQuestion>
+    <mr:answersCompetencyQuestion>CQ5</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+    <rdfs:subClassOf>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://example.org/marketing-research-ontology#operationalizedBy"/>
+        <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+        <owl:onClass rdf:resource="http://example.org/marketing-research-ontology#Indicator"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#DataSource">
+    <rdfs:label xml:lang="en">Data source</rdfs:label>
+    <rdfs:label xml:lang="ru">источник наблюдений</rdfs:label>
+    <rdfs:comment>данные layer: источник наблюдений.</rdfs:comment>
+    <mr:ufoDistinction>endurant: kind (информационная система или набор файлов как объект)</mr:ufoDistinction>
+    <mr:answersCompetencyQuestion>CQ1</mr:answersCompetencyQuestion>
+    <mr:answersCompetencyQuestion>CQ5</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#Dataset">
+    <rdfs:label xml:lang="en">Dataset</rdfs:label>
+    <rdfs:label xml:lang="ru">подготовленный набор данных</rdfs:label>
+    <rdfs:comment>данные layer: подготовленный набор данных.</rdfs:comment>
+    <mr:ufoDistinction>endurant: kind (информационный объект — подготовленный набор данных)</mr:ufoDistinction>
+    <mr:answersCompetencyQuestion>CQ1</mr:answersCompetencyQuestion>
+    <mr:answersCompetencyQuestion>CQ4</mr:answersCompetencyQuestion>
+    <mr:answersCompetencyQuestion>CQ5</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+    <rdfs:subClassOf>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://example.org/marketing-research-ontology#hasGranularity"/>
+        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+        <owl:onClass rdf:resource="http://example.org/marketing-research-ontology#TimeGranularity"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#Indicator">
+    <rdfs:label xml:lang="en">Indicator</rdfs:label>
+    <rdfs:label xml:lang="ru">измеряемая переменная</rdfs:label>
+    <rdfs:comment>данные layer: измеряемая переменная.</rdfs:comment>
+    <mr:ufoDistinction>quality: измеримая характеристика единицы наблюдения; значения индикатора — quale, в демонстраторе не хранятся</mr:ufoDistinction>
+    <mr:answersCompetencyQuestion>CQ1</mr:answersCompetencyQuestion>
+    <mr:answersCompetencyQuestion>CQ5</mr:answersCompetencyQuestion>
+    <mr:answersCompetencyQuestion>CQ8</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+    <rdfs:subClassOf>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://example.org/marketing-research-ontology#derivedFrom"/>
+        <owl:someValuesFrom rdf:resource="http://example.org/marketing-research-ontology#Dataset"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+    <rdfs:subClassOf>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://example.org/marketing-research-ontology#measures"/>
+        <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+        <owl:onClass rdf:resource="http://example.org/marketing-research-ontology#Factor"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#Factor">
+    <rdfs:label xml:lang="en">Factor</rdfs:label>
+    <rdfs:label xml:lang="ru">причинный или объясняющий фактор</rdfs:label>
+    <rdfs:comment>аналитический layer: причинный или объясняющий фактор.</rdfs:comment>
+    <mr:ufoDistinction>category (non-sortal): аналитическая абстракция без собственного принципа идентичности; не утверждается как sortal</mr:ufoDistinction>
+    <mr:answersCompetencyQuestion>CQ2</mr:answersCompetencyQuestion>
+    <mr:answersCompetencyQuestion>CQ5</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+    <rdfs:subClassOf>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://example.org/marketing-research-ontology#affects"/>
+        <owl:someValuesFrom rdf:resource="http://example.org/marketing-research-ontology#KPI"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#KPI">
+    <rdfs:label xml:lang="en">KPI</rdfs:label>
+    <rdfs:label xml:lang="ru">ключевой показатель эффективности</rdfs:label>
+    <rdfs:comment>управленческий layer: ключевой показатель эффективности.</rdfs:comment>
+    <mr:ufoDistinction>quality: целевая измеримая характеристика бизнеса</mr:ufoDistinction>
+    <mr:answersCompetencyQuestion>CQ2</mr:answersCompetencyQuestion>
+    <mr:answersCompetencyQuestion>CQ5</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+    <rdfs:subClassOf>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://example.org/marketing-research-ontology#hasUnit"/>
+        <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#Method">
+    <rdfs:label xml:lang="en">Method</rdfs:label>
+    <rdfs:label xml:lang="ru">аналитическая процедура или модель</rdfs:label>
+    <rdfs:comment>аналитический layer: аналитическая процедура или модель.</rdfs:comment>
+    <mr:ufoDistinction>endurant: kind (описание процедуры как информационный объект); в демонстраторе индивиды — конкретные конфигурации, применённые в проекте</mr:ufoDistinction>
+    <mr:answersCompetencyQuestion>CQ4</mr:answersCompetencyQuestion>
+    <mr:answersCompetencyQuestion>CQ5</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+    <rdfs:subClassOf>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://example.org/marketing-research-ontology#hasMinGranularity"/>
+        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+        <owl:onClass rdf:resource="http://example.org/marketing-research-ontology#TimeGranularity"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#Insight">
+    <rdfs:label xml:lang="en">Insight</rdfs:label>
+    <rdfs:label xml:lang="ru">аналитический вывод</rdfs:label>
+    <rdfs:comment>аналитический layer: аналитический вывод.</rdfs:comment>
+    <mr:ufoDistinction>endurant: kind (информационный объект — результат анализа с пропозициональным содержанием)</mr:ufoDistinction>
+    <mr:answersCompetencyQuestion>CQ5</mr:answersCompetencyQuestion>
+    <mr:answersCompetencyQuestion>CQ6</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+    <rdfs:subClassOf>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://example.org/marketing-research-ontology#producedBy"/>
+        <owl:someValuesFrom rdf:resource="http://example.org/marketing-research-ontology#Method"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+    <rdfs:subClassOf>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://example.org/marketing-research-ontology#addresses"/>
+        <owl:someValuesFrom rdf:resource="http://example.org/marketing-research-ontology#Hypothesis"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#Decision">
+    <rdfs:label xml:lang="en">Decision</rdfs:label>
+    <rdfs:label xml:lang="ru">управленческое решение</rdfs:label>
+    <rdfs:comment>управленческий layer: управленческое решение.</rdfs:comment>
+    <mr:ufoDistinction>endurant: запись результата акта выбора; сам акт выбора — событие, в модели не различается</mr:ufoDistinction>
+    <mr:answersCompetencyQuestion>CQ5</mr:answersCompetencyQuestion>
+    <mr:answersCompetencyQuestion>CQ6</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+    <rdfs:subClassOf>
+      <owl:Restriction>
+        <owl:onProperty>
+          <rdf:Description><owl:inverseOf rdf:resource="http://example.org/marketing-research-ontology#justifies"/></rdf:Description>
+        </owl:onProperty>
+        <owl:someValuesFrom rdf:resource="http://example.org/marketing-research-ontology#Insight"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+    <rdfs:subClassOf>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://example.org/marketing-research-ontology#implements"/>
+        <owl:someValuesFrom rdf:resource="http://example.org/marketing-research-ontology#Action"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+    <rdfs:subClassOf>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://example.org/marketing-research-ontology#evaluatedBy"/>
+        <owl:someValuesFrom rdf:resource="http://example.org/marketing-research-ontology#KPI"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#BuyerPersona">
+    <rdfs:label xml:lang="en">Buyer persona</rdfs:label>
+    <rdfs:label xml:lang="ru">формализованный профиль клиента</rdfs:label>
+    <rdfs:comment>предметный layer: формализованный профиль клиента.</rdfs:comment>
+    <mr:ufoDistinction>endurant: kind (информационный объект — описание профиля), не сам человек и не домохозяйство</mr:ufoDistinction>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#ValidFeature">
+    <rdfs:label xml:lang="en">Approved feature block</rdfs:label>
+    <rdfs:label xml:lang="ru">признаковый блок, одобренный ручной разметкой</rdfs:label>
+    <rdfs:comment>аналитический layer: признаковый блок, одобренный ручной разметкой.</rdfs:comment>
+    <mr:ufoDistinction>role-like: анти-ригидная классификация по внешнему акту одобрения; сортальность обеспечивает JEPAFeatureBlock</mr:ufoDistinction>
+    <mr:answersCompetencyQuestion>CQ7</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+    <rdfs:subClassOf rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#InvalidFeature">
+    <rdfs:label xml:lang="en">Invalid feature block</rdfs:label>
+    <rdfs:label xml:lang="ru">признаковый блок с нарушением временной корректности</rdfs:label>
+    <rdfs:comment>аналитический layer: признаковый блок с нарушением временной корректности.</rdfs:comment>
+    <mr:ufoDistinction>role: анти-ригидная и реляционно зависимая классификация относительно горизонта прогноза; выводится из invalidFor</mr:ufoDistinction>
+    <mr:answersCompetencyQuestion>CQ3</mr:answersCompetencyQuestion>
+    <mr:answersCompetencyQuestion>CQ7</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+    <rdfs:subClassOf rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#TimeInterval">
+    <rdfs:label xml:lang="en">Time interval</rdfs:label>
+    <rdfs:label xml:lang="ru">длительность временного окна</rdfs:label>
+    <rdfs:comment>данные layer: длительность временного окна.</rdfs:comment>
+    <mr:ufoDistinction>abstract: временная величина (quality structure)</mr:ufoDistinction>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#TimeGranularity">
+    <rdfs:label xml:lang="en">Time granularity</rdfs:label>
+    <rdfs:label xml:lang="ru">уровень временной детализации</rdfs:label>
+    <rdfs:comment>данные layer: уровень временной детализации.</rdfs:comment>
+    <mr:ufoDistinction>abstract: уровень шкалы измерения времени (quality structure)</mr:ufoDistinction>
+    <mr:answersCompetencyQuestion>CQ4</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#ForecastHorizon">
+    <rdfs:label xml:lang="en">Forecast horizon</rdfs:label>
+    <rdfs:label xml:lang="ru">горизонт прогноза и cutoff</rdfs:label>
+    <rdfs:comment>данные layer: горизонт прогноза и cutoff.</rdfs:comment>
+    <mr:ufoDistinction>endurant: параметр запуска прогноза (cutoff); контекст временной проверки блоков</mr:ufoDistinction>
+    <mr:answersCompetencyQuestion>CQ3</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#Action">
+    <rdfs:label xml:lang="en">Action</rdfs:label>
+    <rdfs:label xml:lang="ru">действие, реализующее решение</rdfs:label>
+    <rdfs:comment>управленческий layer: действие, реализующее решение.</rdfs:comment>
+    <mr:ufoDistinction>perdurant: событие, реализующее решение</mr:ufoDistinction>
+    <mr:answersCompetencyQuestion>CQ5</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+    <rdfs:subClassOf>
+      <owl:Restriction>
+        <owl:onProperty>
+          <rdf:Description><owl:inverseOf rdf:resource="http://example.org/marketing-research-ontology#implements"/></rdf:Description>
+        </owl:onProperty>
+        <owl:someValuesFrom rdf:resource="http://example.org/marketing-research-ontology#Decision"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#Campaign">
+    <rdfs:label xml:lang="en">Campaign</rdfs:label>
+    <rdfs:label xml:lang="ru">маркетинговая кампания</rdfs:label>
+    <rdfs:comment>предметный layer: маркетинговая кампания.</rdfs:comment>
+    <mr:ufoDistinction>perdurant: событие с датами начала и окончания</mr:ufoDistinction>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#CustomerSegment">
+    <rdfs:label xml:lang="en">Customer segment</rdfs:label>
+    <rdfs:label xml:lang="ru">сегмент клиентов</rdfs:label>
+    <rdfs:comment>предметный layer: сегмент клиентов.</rdfs:comment>
+    <mr:ufoDistinction>endurant: категория/критерий сегментации и совокупность клиентов; роль «участник сегмента» экземплярами не моделируется</mr:ufoDistinction>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#Product">
+    <rdfs:label xml:lang="en">Product</rdfs:label>
+    <rdfs:label xml:lang="ru">товар или товарная категория</rdfs:label>
+    <rdfs:comment>предметный layer: товар или товарная категория.</rdfs:comment>
+    <mr:ufoDistinction>endurant: kind</mr:ufoDistinction>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#Channel">
+    <rdfs:label xml:lang="en">Channel</rdfs:label>
+    <rdfs:label xml:lang="ru">канал взаимодействия</rdfs:label>
+    <rdfs:comment>предметный layer: канал взаимодействия.</rdfs:comment>
+    <mr:ufoDistinction>endurant: kind (канал взаимодействия; в GA4 — категория источника трафика)</mr:ufoDistinction>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#JEPAFeatureBlock">
+    <rdfs:label xml:lang="en">JEPA feature block</rdfs:label>
+    <rdfs:label xml:lang="ru">блок признаков для JEPA</rdfs:label>
+    <rdfs:label>FeatureBlock</rdfs:label>
+    <rdfs:comment>аналитический layer: блок признаков для JEPA.</rdfs:comment>
+    <mr:ufoDistinction>endurant: kind (информационный объект — блок признаков); sortal для ролей ValidFeature/InvalidFeature</mr:ufoDistinction>
+    <mr:answersCompetencyQuestion>CQ3</mr:answersCompetencyQuestion>
+    <mr:answersCompetencyQuestion>CQ8</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+    <rdfs:subClassOf>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://example.org/marketing-research-ontology#hasTimeUpperBound"/>
+        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+        <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+  </owl:Class>
+
+  <!-- general class axiom: (prop some filler) SubClassOf target -->
+  <owl:Restriction>
+    <owl:onProperty rdf:resource="http://example.org/marketing-research-ontology#invalidFor"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/marketing-research-ontology#ForecastHorizon"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/marketing-research-ontology#InvalidFeature"/>
+  </owl:Restriction>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#hasGoal">
+    <rdfs:label xml:lang="en">has goal</rdfs:label>
+    <rdfs:label xml:lang="ru">имеет цель</rdfs:label>
+    <rdfs:comment>проект имеет цель.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#ResearchProject"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#ResearchGoal"/>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#tests">
+    <rdfs:label xml:lang="en">tests</rdfs:label>
+    <rdfs:label xml:lang="ru">проверяет</rdfs:label>
+    <rdfs:comment>проект проверяет гипотезу.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#ResearchProject"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#Hypothesis"/>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#materializes">
+    <rdfs:label xml:lang="en">materializes</rdfs:label>
+    <rdfs:label xml:lang="ru">материализует</rdfs:label>
+    <rdfs:comment>источник материализуется в набор данных.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#DataSource"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#Dataset"/>
+    <mr:answersCompetencyQuestion>CQ1</mr:answersCompetencyQuestion>
+    <mr:answersCompetencyQuestion>CQ5</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#derivedFrom">
+    <rdfs:label xml:lang="en">derived from</rdfs:label>
+    <rdfs:label xml:lang="ru">получен из</rdfs:label>
+    <rdfs:comment>индикатор получен из набора данных.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#Indicator"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#Dataset"/>
+    <mr:answersCompetencyQuestion>CQ1</mr:answersCompetencyQuestion>
+    <mr:answersCompetencyQuestion>CQ5</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#operationalizedBy">
+    <rdfs:label xml:lang="en">operationalized by</rdfs:label>
+    <rdfs:label xml:lang="ru">операционализируется</rdfs:label>
+    <rdfs:comment>гипотеза операционализируется индикатором.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#Hypothesis"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#Indicator"/>
+    <mr:answersCompetencyQuestion>CQ1</mr:answersCompetencyQuestion>
+    <mr:answersCompetencyQuestion>CQ5</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#measures">
+    <rdfs:label xml:lang="en">measures</rdfs:label>
+    <rdfs:label xml:lang="ru">измеряет</rdfs:label>
+    <rdfs:comment>индикатор измеряет фактор.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#Indicator"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#Factor"/>
+    <mr:answersCompetencyQuestion>CQ5</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#affects">
+    <rdfs:label xml:lang="en">affects</rdfs:label>
+    <rdfs:label xml:lang="ru">влияет на</rdfs:label>
+    <rdfs:comment>фактор влияет на KPI (моделируемая связь, не доказанная причинность).</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#Factor"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#KPI"/>
+    <mr:answersCompetencyQuestion>CQ2</mr:answersCompetencyQuestion>
+    <mr:answersCompetencyQuestion>CQ5</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#appliesTo">
+    <rdfs:label xml:lang="en">applies to</rdfs:label>
+    <rdfs:label xml:lang="ru">применяется к</rdfs:label>
+    <rdfs:comment>метод применяется к набору данных.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#Method"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#Dataset"/>
+    <mr:answersCompetencyQuestion>CQ4</mr:answersCompetencyQuestion>
+    <mr:answersCompetencyQuestion>CQ5</mr:answersCompetencyQuestion>
+    <mr:answersCompetencyQuestion>CQ6</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#hasGranularity">
+    <rdfs:label xml:lang="en">has granularity</rdfs:label>
+    <rdfs:label xml:lang="ru">имеет гранулярность</rdfs:label>
+    <rdfs:comment>набор данных имеет гранулярность.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#Dataset"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#TimeGranularity"/>
+    <mr:answersCompetencyQuestion>CQ4</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#hasMinGranularity">
+    <rdfs:label xml:lang="en">has minimal granularity</rdfs:label>
+    <rdfs:label xml:lang="ru">требует гранулярность</rdfs:label>
+    <rdfs:comment>метод требует минимальную гранулярность.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#Method"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#TimeGranularity"/>
+    <mr:answersCompetencyQuestion>CQ4</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#justifies">
+    <rdfs:label xml:lang="en">justifies</rdfs:label>
+    <rdfs:label xml:lang="ru">обосновывает</rdfs:label>
+    <rdfs:comment>вывод обосновывает решение.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#Insight"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#Decision"/>
+    <mr:answersCompetencyQuestion>CQ5</mr:answersCompetencyQuestion>
+    <mr:answersCompetencyQuestion>CQ6</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#implements">
+    <rdfs:label xml:lang="en">implements</rdfs:label>
+    <rdfs:label xml:lang="ru">реализуется через</rdfs:label>
+    <rdfs:comment>решение реализуется действием.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#Decision"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#Action"/>
+    <mr:answersCompetencyQuestion>CQ5</mr:answersCompetencyQuestion>
+    <mr:answersCompetencyQuestion>CQ6</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#InapplicableMethod">
+    <rdfs:label xml:lang="en">inapplicable to</rdfs:label>
+    <rdfs:label xml:lang="ru">неприменим к</rdfs:label>
+    <rdfs:comment>выводимое правилом 3 отношение неприменимости метода к набору данных; в ABox не утверждается.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#Method"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#Dataset"/>
+    <mr:answersCompetencyQuestion>CQ4</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#producedBy">
+    <rdfs:label xml:lang="en">produced by</rdfs:label>
+    <rdfs:label xml:lang="ru">получен методом</rdfs:label>
+    <rdfs:comment>вывод получен применением метода; индивиды Method обозначают конкретные конфигурации, применённые в проекте.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#Insight"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#Method"/>
+    <mr:answersCompetencyQuestion>CQ5</mr:answersCompetencyQuestion>
+    <mr:answersCompetencyQuestion>CQ6</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#addresses">
+    <rdfs:label xml:lang="en">addresses</rdfs:label>
+    <rdfs:label xml:lang="ru">относится к гипотезе</rdfs:label>
+    <rdfs:comment>вывод относится к гипотезе; не означает её подтверждения.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#Insight"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#Hypothesis"/>
+    <mr:answersCompetencyQuestion>CQ5</mr:answersCompetencyQuestion>
+    <mr:answersCompetencyQuestion>CQ6</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#evaluatedBy">
+    <rdfs:label xml:lang="en">evaluated by</rdfs:label>
+    <rdfs:label xml:lang="ru">оценивается по</rdfs:label>
+    <rdfs:comment>выбранный критерий оценки решения; не измеренный эффект.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#Decision"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#KPI"/>
+    <mr:answersCompetencyQuestion>CQ5</mr:answersCompetencyQuestion>
+    <mr:answersCompetencyQuestion>CQ6</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#usedForHorizon">
+    <rdfs:label xml:lang="en">used for horizon</rdfs:label>
+    <rdfs:label xml:lang="ru">используется для горизонта</rdfs:label>
+    <rdfs:comment>блок подготовлен как вход прогноза с данным cutoff; контекст временной проверки.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#ForecastHorizon"/>
+    <mr:answersCompetencyQuestion>CQ3</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#invalidFor">
+    <rdfs:label xml:lang="en">invalid for</rdfs:label>
+    <rdfs:label xml:lang="ru">недопустим для горизонта</rdfs:label>
+    <rdfs:comment>выводимое правилом 2 отношение: блок нарушает временную корректность для данного горизонта; в ABox не утверждается.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#ForecastHorizon"/>
+    <mr:answersCompetencyQuestion>CQ3</mr:answersCompetencyQuestion>
+    <mr:answersCompetencyQuestion>CQ7</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#generatesFeatureBlock">
+    <rdfs:label xml:lang="en">generates feature block</rdfs:label>
+    <rdfs:label xml:lang="ru">порождает блок признаков</rdfs:label>
+    <rdfs:comment>map_JEPA: индикатор порождает блок признаков.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#Indicator"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+    <mr:answersCompetencyQuestion>CQ8</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:DatatypeProperty rdf:about="http://example.org/marketing-research-ontology#hasRank">
+    <rdfs:label xml:lang="en">rank</rdfs:label>
+    <rdfs:label xml:lang="ru">ранг</rdfs:label>
+    <rdfs:comment>ранг гранулярности; меньший ранг — более детальная шкала.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#TimeGranularity"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <mr:answersCompetencyQuestion>CQ4</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://example.org/marketing-research-ontology#hasTimeUpperBound">
+    <rdfs:label xml:lang="en">time upper bound</rdfs:label>
+    <rdfs:label xml:lang="ru">верхняя граница</rdfs:label>
+    <rdfs:comment>верхняя граница закрытого интервала блока, без смещения зоны.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <mr:answersCompetencyQuestion>CQ3</mr:answersCompetencyQuestion>
+    <mr:answersCompetencyQuestion>CQ9</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://example.org/marketing-research-ontology#hasTimeLowerBound">
+    <rdfs:label xml:lang="en">time lower bound</rdfs:label>
+    <rdfs:label xml:lang="ru">нижняя граница</rdfs:label>
+    <rdfs:comment>нижняя граница закрытого интервала блока, без смещения зоны.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <mr:answersCompetencyQuestion>CQ9</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://example.org/marketing-research-ontology#hasCutoffTime">
+    <rdfs:label xml:lang="en">cutoff time</rdfs:label>
+    <rdfs:label xml:lang="ru">cutoff</rdfs:label>
+    <rdfs:comment>cutoff прогноза; значение блока, равное cutoff, допустимо.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#ForecastHorizon"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <mr:answersCompetencyQuestion>CQ3</mr:answersCompetencyQuestion>
+    <mr:answersCompetencyQuestion>CQ9</mr:answersCompetencyQuestion>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://example.org/marketing-research-ontology#hasWindowDays">
+    <rdfs:label xml:lang="en">window days</rdfs:label>
+    <rdfs:label xml:lang="ru">длина окна, дней</rdfs:label>
+    <rdfs:comment>число календарных дней, включительно покрываемых закрытым интервалом.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://example.org/marketing-research-ontology#hasUnit">
+    <rdfs:label xml:lang="en">unit</rdfs:label>
+    <rdfs:label xml:lang="ru">единица измерения</rdfs:label>
+    <rdfs:comment>единица измерения KPI или индикатора.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://example.org/marketing-research-ontology#hasSourceReference">
+    <rdfs:label xml:lang="en">source reference</rdfs:label>
+    <rdfs:label xml:lang="ru">ссылка на источник</rdfs:label>
+    <rdfs:comment>ссылка на источник экземпляра в формате «источник:таблица.поле» либо пометка «синтетический».</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md</mr:sourceDocument>
+  </owl:DatatypeProperty>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#H_early">
+    <rdfs:label>H_early</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#ForecastHorizon"/>
+    <mr:hasCutoffTime rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-01-15T23:59:59</mr:hasCutoffTime>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#H_late">
+    <rdfs:label>H_late</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#ForecastHorizon"/>
+    <mr:hasCutoffTime rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-01-31T23:59:59</mr:hasCutoffTime>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#H_nocutoff">
+    <rdfs:label>H_nocutoff</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#ForecastHorizon"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#blk_before">
+    <rdfs:label>blk_before</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+    <mr:usedForHorizon rdf:resource="http://example.org/marketing-research-ontology#H_late"/>
+    <mr:hasTimeUpperBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-01-14T23:59:59</mr:hasTimeUpperBound>
+    <mr:hasTimeLowerBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-01-08T00:00:00</mr:hasTimeLowerBound>
+    <mr:hasWindowDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</mr:hasWindowDays>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#blk_equal">
+    <rdfs:label>blk_equal</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+    <mr:usedForHorizon rdf:resource="http://example.org/marketing-research-ontology#H_late"/>
+    <mr:hasTimeUpperBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-01-31T23:59:59</mr:hasTimeUpperBound>
+    <mr:hasTimeLowerBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-01-25T00:00:00</mr:hasTimeLowerBound>
+    <mr:hasWindowDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</mr:hasWindowDays>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#blk_after">
+    <rdfs:label>blk_after</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+    <mr:usedForHorizon rdf:resource="http://example.org/marketing-research-ontology#H_late"/>
+    <mr:hasTimeUpperBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-02-07T23:59:59</mr:hasTimeUpperBound>
+    <mr:hasTimeLowerBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-02-01T00:00:00</mr:hasTimeLowerBound>
+    <mr:hasWindowDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</mr:hasWindowDays>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#blk_after_1s">
+    <rdfs:label>blk_after_1s</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+    <mr:usedForHorizon rdf:resource="http://example.org/marketing-research-ontology#H_late"/>
+    <mr:hasTimeUpperBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-02-01T00:00:00</mr:hasTimeUpperBound>
+    <mr:hasTimeLowerBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-01-25T00:00:00</mr:hasTimeLowerBound>
+    <mr:hasWindowDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</mr:hasWindowDays>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#blk_no_upper">
+    <rdfs:label>blk_no_upper</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+    <mr:usedForHorizon rdf:resource="http://example.org/marketing-research-ontology#H_late"/>
+    <mr:hasTimeLowerBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-01-25T00:00:00</mr:hasTimeLowerBound>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#blk_no_horizon">
+    <rdfs:label>blk_no_horizon</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+    <mr:hasTimeUpperBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-02-07T23:59:59</mr:hasTimeUpperBound>
+    <mr:hasTimeLowerBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-02-01T00:00:00</mr:hasTimeLowerBound>
+    <mr:hasWindowDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</mr:hasWindowDays>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#blk_horizon_nocutoff">
+    <rdfs:label>blk_horizon_nocutoff</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+    <mr:usedForHorizon rdf:resource="http://example.org/marketing-research-ontology#H_nocutoff"/>
+    <mr:hasTimeUpperBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-02-07T23:59:59</mr:hasTimeUpperBound>
+    <mr:hasTimeLowerBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-02-01T00:00:00</mr:hasTimeLowerBound>
+    <mr:hasWindowDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</mr:hasWindowDays>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#blk_two_contexts">
+    <rdfs:label>blk_two_contexts</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+    <mr:usedForHorizon rdf:resource="http://example.org/marketing-research-ontology#H_early"/>
+    <mr:usedForHorizon rdf:resource="http://example.org/marketing-research-ontology#H_late"/>
+    <mr:hasTimeUpperBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-01-20T23:59:59</mr:hasTimeUpperBound>
+    <mr:hasTimeLowerBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-01-14T00:00:00</mr:hasTimeLowerBound>
+    <mr:hasWindowDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</mr:hasWindowDays>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#blk_late_only">
+    <rdfs:label>blk_late_only</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+    <mr:usedForHorizon rdf:resource="http://example.org/marketing-research-ontology#H_late"/>
+    <mr:hasTimeUpperBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-01-20T23:59:59</mr:hasTimeUpperBound>
+    <mr:hasTimeLowerBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-01-14T00:00:00</mr:hasTimeLowerBound>
+    <mr:hasWindowDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</mr:hasWindowDays>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#blk_approved_leak">
+    <rdfs:label>blk_approved_leak</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#ValidFeature"/>
+    <mr:usedForHorizon rdf:resource="http://example.org/marketing-research-ontology#H_late"/>
+    <mr:hasTimeUpperBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-02-07T23:59:59</mr:hasTimeUpperBound>
+    <mr:hasTimeLowerBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-02-01T00:00:00</mr:hasTimeLowerBound>
+    <mr:hasWindowDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</mr:hasWindowDays>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#blk_offset_literal">
+    <rdfs:label>blk_offset_literal</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+    <mr:usedForHorizon rdf:resource="http://example.org/marketing-research-ontology#H_late"/>
+    <mr:hasTimeUpperBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-02-07T23:59:59+03:00</mr:hasTimeUpperBound>
+    <mr:hasTimeLowerBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-02-01T00:00:00+03:00</mr:hasTimeLowerBound>
+    <mr:hasWindowDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</mr:hasWindowDays>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#g_day">
+    <rdfs:label>g_day</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#TimeGranularity"/>
+    <mr:hasRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</mr:hasRank>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#g_week">
+    <rdfs:label>g_week</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#TimeGranularity"/>
+    <mr:hasRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</mr:hasRank>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#g_month">
+    <rdfs:label>g_month</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#TimeGranularity"/>
+    <mr:hasRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</mr:hasRank>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#g_week2">
+    <rdfs:label>g_week2</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#TimeGranularity"/>
+    <mr:hasRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</mr:hasRank>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#g_norank">
+    <rdfs:label>g_norank</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#TimeGranularity"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#ds_day">
+    <rdfs:label>ds_day</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Dataset"/>
+    <mr:hasGranularity rdf:resource="http://example.org/marketing-research-ontology#g_day"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#ds_week">
+    <rdfs:label>ds_week</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Dataset"/>
+    <mr:hasGranularity rdf:resource="http://example.org/marketing-research-ontology#g_week"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#ds_month">
+    <rdfs:label>ds_month</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Dataset"/>
+    <mr:hasGranularity rdf:resource="http://example.org/marketing-research-ontology#g_month"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#ds_week2">
+    <rdfs:label>ds_week2</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Dataset"/>
+    <mr:hasGranularity rdf:resource="http://example.org/marketing-research-ontology#g_week2"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#ds_norank">
+    <rdfs:label>ds_norank</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Dataset"/>
+    <mr:hasGranularity rdf:resource="http://example.org/marketing-research-ontology#g_norank"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#ds_nogran">
+    <rdfs:label>ds_nogran</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Dataset"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#m_week_on_day">
+    <rdfs:label>m_week_on_day</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Method"/>
+    <mr:hasMinGranularity rdf:resource="http://example.org/marketing-research-ontology#g_week"/>
+    <mr:appliesTo rdf:resource="http://example.org/marketing-research-ontology#ds_day"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#m_week_on_week">
+    <rdfs:label>m_week_on_week</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Method"/>
+    <mr:hasMinGranularity rdf:resource="http://example.org/marketing-research-ontology#g_week"/>
+    <mr:appliesTo rdf:resource="http://example.org/marketing-research-ontology#ds_week"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#m_week_on_month">
+    <rdfs:label>m_week_on_month</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Method"/>
+    <mr:hasMinGranularity rdf:resource="http://example.org/marketing-research-ontology#g_week"/>
+    <mr:appliesTo rdf:resource="http://example.org/marketing-research-ontology#ds_month"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#m_nomin_on_month">
+    <rdfs:label>m_nomin_on_month</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Method"/>
+    <mr:appliesTo rdf:resource="http://example.org/marketing-research-ontology#ds_month"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#m_week_on_nogran">
+    <rdfs:label>m_week_on_nogran</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Method"/>
+    <mr:hasMinGranularity rdf:resource="http://example.org/marketing-research-ontology#g_week"/>
+    <mr:appliesTo rdf:resource="http://example.org/marketing-research-ontology#ds_nogran"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#m_week_on_norank">
+    <rdfs:label>m_week_on_norank</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Method"/>
+    <mr:hasMinGranularity rdf:resource="http://example.org/marketing-research-ontology#g_week"/>
+    <mr:appliesTo rdf:resource="http://example.org/marketing-research-ontology#ds_norank"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#m_week_no_applies">
+    <rdfs:label>m_week_no_applies</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Method"/>
+    <mr:hasMinGranularity rdf:resource="http://example.org/marketing-research-ontology#g_week"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#m_week_two_ds">
+    <rdfs:label>m_week_two_ds</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Method"/>
+    <mr:hasMinGranularity rdf:resource="http://example.org/marketing-research-ontology#g_week"/>
+    <mr:appliesTo rdf:resource="http://example.org/marketing-research-ontology#ds_day"/>
+    <mr:appliesTo rdf:resource="http://example.org/marketing-research-ontology#ds_month"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#m_week_on_week2">
+    <rdfs:label>m_week_on_week2</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Method"/>
+    <mr:hasMinGranularity rdf:resource="http://example.org/marketing-research-ontology#g_week"/>
+    <mr:appliesTo rdf:resource="http://example.org/marketing-research-ontology#ds_week2"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#m_month_on_week">
+    <rdfs:label>m_month_on_week</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Method"/>
+    <mr:hasMinGranularity rdf:resource="http://example.org/marketing-research-ontology#g_month"/>
+    <mr:appliesTo rdf:resource="http://example.org/marketing-research-ontology#ds_week"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#src_case">
+    <rdfs:label>src_case</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#DataSource"/>
+    <mr:materializes rdf:resource="http://example.org/marketing-research-ontology#ds_case"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#ds_case">
+    <rdfs:label>ds_case</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Dataset"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#hyp_case">
+    <rdfs:label>hyp_case</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Hypothesis"/>
+    <mr:operationalizedBy rdf:resource="http://example.org/marketing-research-ontology#ind_case"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#ind_case">
+    <rdfs:label>ind_case</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Indicator"/>
+    <mr:derivedFrom rdf:resource="http://example.org/marketing-research-ontology#ds_case"/>
+    <mr:measures rdf:resource="http://example.org/marketing-research-ontology#fac_case"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#fac_case">
+    <rdfs:label>fac_case</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Factor"/>
+    <mr:affects rdf:resource="http://example.org/marketing-research-ontology#kpi_case"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#kpi_case">
+    <rdfs:label>kpi_case</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#KPI"/>
+    <mr:hasUnit rdf:datatype="http://www.w3.org/2001/XMLSchema#string">monetary_value</mr:hasUnit>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#act_case">
+    <rdfs:label>act_case</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Action"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#m_case">
+    <rdfs:label>m_case</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Method"/>
+    <mr:appliesTo rdf:resource="http://example.org/marketing-research-ontology#ds_case"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#m_no_dataset">
+    <rdfs:label>m_no_dataset</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Method"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#ins_full">
+    <rdfs:label>ins_full</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Insight"/>
+    <mr:justifies rdf:resource="http://example.org/marketing-research-ontology#dec_full"/>
+    <mr:producedBy rdf:resource="http://example.org/marketing-research-ontology#m_case"/>
+    <mr:addresses rdf:resource="http://example.org/marketing-research-ontology#hyp_case"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#dec_full">
+    <rdfs:label>dec_full</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Decision"/>
+    <mr:implements rdf:resource="http://example.org/marketing-research-ontology#act_case"/>
+    <mr:evaluatedBy rdf:resource="http://example.org/marketing-research-ontology#kpi_case"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#dec_no_insight">
+    <rdfs:label>dec_no_insight</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Decision"/>
+    <mr:implements rdf:resource="http://example.org/marketing-research-ontology#act_case"/>
+    <mr:evaluatedBy rdf:resource="http://example.org/marketing-research-ontology#kpi_case"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#ins_no_action">
+    <rdfs:label>ins_no_action</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Insight"/>
+    <mr:justifies rdf:resource="http://example.org/marketing-research-ontology#dec_no_action"/>
+    <mr:producedBy rdf:resource="http://example.org/marketing-research-ontology#m_case"/>
+    <mr:addresses rdf:resource="http://example.org/marketing-research-ontology#hyp_case"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#dec_no_action">
+    <rdfs:label>dec_no_action</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Decision"/>
+    <mr:evaluatedBy rdf:resource="http://example.org/marketing-research-ontology#kpi_case"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#ins_no_kpi">
+    <rdfs:label>ins_no_kpi</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Insight"/>
+    <mr:justifies rdf:resource="http://example.org/marketing-research-ontology#dec_no_kpi"/>
+    <mr:producedBy rdf:resource="http://example.org/marketing-research-ontology#m_case"/>
+    <mr:addresses rdf:resource="http://example.org/marketing-research-ontology#hyp_case"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#dec_no_kpi">
+    <rdfs:label>dec_no_kpi</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Decision"/>
+    <mr:implements rdf:resource="http://example.org/marketing-research-ontology#act_case"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#ins_no_method">
+    <rdfs:label>ins_no_method</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Insight"/>
+    <mr:justifies rdf:resource="http://example.org/marketing-research-ontology#dec_no_method"/>
+    <mr:addresses rdf:resource="http://example.org/marketing-research-ontology#hyp_case"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#dec_no_method">
+    <rdfs:label>dec_no_method</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Decision"/>
+    <mr:implements rdf:resource="http://example.org/marketing-research-ontology#act_case"/>
+    <mr:evaluatedBy rdf:resource="http://example.org/marketing-research-ontology#kpi_case"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#ins_no_hypothesis">
+    <rdfs:label>ins_no_hypothesis</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Insight"/>
+    <mr:justifies rdf:resource="http://example.org/marketing-research-ontology#dec_no_hypothesis"/>
+    <mr:producedBy rdf:resource="http://example.org/marketing-research-ontology#m_case"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#dec_no_hypothesis">
+    <rdfs:label>dec_no_hypothesis</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Decision"/>
+    <mr:implements rdf:resource="http://example.org/marketing-research-ontology#act_case"/>
+    <mr:evaluatedBy rdf:resource="http://example.org/marketing-research-ontology#kpi_case"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#ins_no_dataset">
+    <rdfs:label>ins_no_dataset</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Insight"/>
+    <mr:justifies rdf:resource="http://example.org/marketing-research-ontology#dec_no_dataset"/>
+    <mr:producedBy rdf:resource="http://example.org/marketing-research-ontology#m_no_dataset"/>
+    <mr:addresses rdf:resource="http://example.org/marketing-research-ontology#hyp_case"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#dec_no_dataset">
+    <rdfs:label>dec_no_dataset</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Decision"/>
+    <mr:implements rdf:resource="http://example.org/marketing-research-ontology#act_case"/>
+    <mr:evaluatedBy rdf:resource="http://example.org/marketing-research-ontology#kpi_case"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#ds_nosource">
+    <rdfs:label>ds_nosource</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Dataset"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#m_nosource">
+    <rdfs:label>m_nosource</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Method"/>
+    <mr:appliesTo rdf:resource="http://example.org/marketing-research-ontology#ds_nosource"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#ind_nosource">
+    <rdfs:label>ind_nosource</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Indicator"/>
+    <mr:derivedFrom rdf:resource="http://example.org/marketing-research-ontology#ds_nosource"/>
+    <mr:measures rdf:resource="http://example.org/marketing-research-ontology#fac_case"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#hyp_nosource">
+    <rdfs:label>hyp_nosource</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Hypothesis"/>
+    <mr:operationalizedBy rdf:resource="http://example.org/marketing-research-ontology#ind_nosource"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#ins_no_source">
+    <rdfs:label>ins_no_source</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Insight"/>
+    <mr:justifies rdf:resource="http://example.org/marketing-research-ontology#dec_no_source"/>
+    <mr:producedBy rdf:resource="http://example.org/marketing-research-ontology#m_nosource"/>
+    <mr:addresses rdf:resource="http://example.org/marketing-research-ontology#hyp_nosource"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#dec_no_source">
+    <rdfs:label>dec_no_source</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Decision"/>
+    <mr:implements rdf:resource="http://example.org/marketing-research-ontology#act_case"/>
+    <mr:evaluatedBy rdf:resource="http://example.org/marketing-research-ontology#kpi_case"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#src_other">
+    <rdfs:label>src_other</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#DataSource"/>
+    <mr:materializes rdf:resource="http://example.org/marketing-research-ontology#ds_other"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#ds_other">
+    <rdfs:label>ds_other</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Dataset"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#m_other">
+    <rdfs:label>m_other</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Method"/>
+    <mr:appliesTo rdf:resource="http://example.org/marketing-research-ontology#ds_other"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#ins_mismatch_ds">
+    <rdfs:label>ins_mismatch_ds</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Insight"/>
+    <mr:justifies rdf:resource="http://example.org/marketing-research-ontology#dec_mismatch_dataset"/>
+    <mr:producedBy rdf:resource="http://example.org/marketing-research-ontology#m_other"/>
+    <mr:addresses rdf:resource="http://example.org/marketing-research-ontology#hyp_case"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#dec_mismatch_dataset">
+    <rdfs:label>dec_mismatch_dataset</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Decision"/>
+    <mr:implements rdf:resource="http://example.org/marketing-research-ontology#act_case"/>
+    <mr:evaluatedBy rdf:resource="http://example.org/marketing-research-ontology#kpi_case"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#kpi_other">
+    <rdfs:label>kpi_other</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#KPI"/>
+    <mr:hasUnit rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ratio</mr:hasUnit>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#ins_mismatch_kpi">
+    <rdfs:label>ins_mismatch_kpi</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Insight"/>
+    <mr:justifies rdf:resource="http://example.org/marketing-research-ontology#dec_mismatch_kpi"/>
+    <mr:producedBy rdf:resource="http://example.org/marketing-research-ontology#m_case"/>
+    <mr:addresses rdf:resource="http://example.org/marketing-research-ontology#hyp_case"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#dec_mismatch_kpi">
+    <rdfs:label>dec_mismatch_kpi</rdfs:label>
+    <mr:sourceDocument>docs/revision/RULE_CONTRACT.md section 6; labelled case</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Decision"/>
+    <mr:implements rdf:resource="http://example.org/marketing-research-ontology#act_case"/>
+    <mr:evaluatedBy rdf:resource="http://example.org/marketing-research-ontology#kpi_other"/>
+  </owl:NamedIndividual>
+
+  <swrl:Imp rdf:about="http://example.org/marketing-research-ontology#Rule2_InvalidFeatureForHorizon">
+    <rdfs:label>Rule 2 (rev1): temporal correctness in the context of a forecast horizon</rdfs:label>
+    <rdfs:comment>Rule 2 (rev1): JEPAFeatureBlock(?b) ^ usedForHorizon(?b, ?h) ^ hasTimeUpperBound(?b, ?t1) ^ ForecastHorizon(?h) ^ hasCutoffTime(?h, ?t2) ^ swrlb:greaterThan(?t1, ?t2) -&gt; invalidFor(?b, ?h)</rdfs:comment>
+    <swrl:body rdf:parseType="Collection">
+      <swrl:ClassAtom>
+        <swrl:classPredicate rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+        <swrl:argument1>
+          <swrl:Variable rdf:about="urn:swrl:var#b"/>
+        </swrl:argument1>
+      </swrl:ClassAtom>
+      <swrl:IndividualPropertyAtom>
+        <swrl:propertyPredicate rdf:resource="http://example.org/marketing-research-ontology#usedForHorizon"/>
+        <swrl:argument1>
+          <swrl:Variable rdf:about="urn:swrl:var#b"/>
+        </swrl:argument1>
+        <swrl:argument2>
+          <swrl:Variable rdf:about="urn:swrl:var#h"/>
+        </swrl:argument2>
+      </swrl:IndividualPropertyAtom>
+      <swrl:DatavaluedPropertyAtom>
+        <swrl:propertyPredicate rdf:resource="http://example.org/marketing-research-ontology#hasTimeUpperBound"/>
+        <swrl:argument1>
+          <swrl:Variable rdf:about="urn:swrl:var#b"/>
+        </swrl:argument1>
+        <swrl:argument2>
+          <swrl:Variable rdf:about="urn:swrl:var#t1"/>
+        </swrl:argument2>
+      </swrl:DatavaluedPropertyAtom>
+      <swrl:ClassAtom>
+        <swrl:classPredicate rdf:resource="http://example.org/marketing-research-ontology#ForecastHorizon"/>
+        <swrl:argument1>
+          <swrl:Variable rdf:about="urn:swrl:var#h"/>
+        </swrl:argument1>
+      </swrl:ClassAtom>
+      <swrl:DatavaluedPropertyAtom>
+        <swrl:propertyPredicate rdf:resource="http://example.org/marketing-research-ontology#hasCutoffTime"/>
+        <swrl:argument1>
+          <swrl:Variable rdf:about="urn:swrl:var#h"/>
+        </swrl:argument1>
+        <swrl:argument2>
+          <swrl:Variable rdf:about="urn:swrl:var#t2"/>
+        </swrl:argument2>
+      </swrl:DatavaluedPropertyAtom>
+      <swrl:BuiltinAtom>
+        <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThan"/>
+        <swrl:arguments rdf:parseType="Collection">
+            <swrl:Variable rdf:about="urn:swrl:var#t1"/>
+            <swrl:Variable rdf:about="urn:swrl:var#t2"/>
+        </swrl:arguments>
+      </swrl:BuiltinAtom>
+    </swrl:body>
+    <swrl:head rdf:parseType="Collection">
+      <swrl:IndividualPropertyAtom>
+        <swrl:propertyPredicate rdf:resource="http://example.org/marketing-research-ontology#invalidFor"/>
+        <swrl:argument1>
+          <swrl:Variable rdf:about="urn:swrl:var#b"/>
+        </swrl:argument1>
+        <swrl:argument2>
+          <swrl:Variable rdf:about="urn:swrl:var#h"/>
+        </swrl:argument2>
+      </swrl:IndividualPropertyAtom>
+    </swrl:head>
+  </swrl:Imp>
+
+  <swrl:Imp rdf:about="http://example.org/marketing-research-ontology#Rule3_InapplicableMethodByGranularity">
+    <rdfs:label>Rule 3: inapplicable method by granularity</rdfs:label>
+    <rdfs:comment>Rule 3: Method(?m) ^ appliesTo(?m, ?d) ^ hasMinGranularity(?m, ?g_min) ^ Dataset(?d) ^ hasGranularity(?d, ?g_data) ^ TimeGranularity(?g_min) ^ TimeGranularity(?g_data) ^ hasRank(?g_min, ?rank_min) ^ hasRank(?g_data, ?rank_data) ^ swrlb:greaterThan(?rank_data, ?rank_min) -&gt; InapplicableMethod(?m, ?d)</rdfs:comment>
+    <swrl:body rdf:parseType="Collection">
+      <swrl:ClassAtom>
+        <swrl:classPredicate rdf:resource="http://example.org/marketing-research-ontology#Method"/>
+        <swrl:argument1>
+          <swrl:Variable rdf:about="urn:swrl:var#m"/>
+        </swrl:argument1>
+      </swrl:ClassAtom>
+      <swrl:IndividualPropertyAtom>
+        <swrl:propertyPredicate rdf:resource="http://example.org/marketing-research-ontology#appliesTo"/>
+        <swrl:argument1>
+          <swrl:Variable rdf:about="urn:swrl:var#m"/>
+        </swrl:argument1>
+        <swrl:argument2>
+          <swrl:Variable rdf:about="urn:swrl:var#d"/>
+        </swrl:argument2>
+      </swrl:IndividualPropertyAtom>
+      <swrl:IndividualPropertyAtom>
+        <swrl:propertyPredicate rdf:resource="http://example.org/marketing-research-ontology#hasMinGranularity"/>
+        <swrl:argument1>
+          <swrl:Variable rdf:about="urn:swrl:var#m"/>
+        </swrl:argument1>
+        <swrl:argument2>
+          <swrl:Variable rdf:about="urn:swrl:var#g_min"/>
+        </swrl:argument2>
+      </swrl:IndividualPropertyAtom>
+      <swrl:ClassAtom>
+        <swrl:classPredicate rdf:resource="http://example.org/marketing-research-ontology#Dataset"/>
+        <swrl:argument1>
+          <swrl:Variable rdf:about="urn:swrl:var#d"/>
+        </swrl:argument1>
+      </swrl:ClassAtom>
+      <swrl:IndividualPropertyAtom>
+        <swrl:propertyPredicate rdf:resource="http://example.org/marketing-research-ontology#hasGranularity"/>
+        <swrl:argument1>
+          <swrl:Variable rdf:about="urn:swrl:var#d"/>
+        </swrl:argument1>
+        <swrl:argument2>
+          <swrl:Variable rdf:about="urn:swrl:var#g_data"/>
+        </swrl:argument2>
+      </swrl:IndividualPropertyAtom>
+      <swrl:ClassAtom>
+        <swrl:classPredicate rdf:resource="http://example.org/marketing-research-ontology#TimeGranularity"/>
+        <swrl:argument1>
+          <swrl:Variable rdf:about="urn:swrl:var#g_min"/>
+        </swrl:argument1>
+      </swrl:ClassAtom>
+      <swrl:ClassAtom>
+        <swrl:classPredicate rdf:resource="http://example.org/marketing-research-ontology#TimeGranularity"/>
+        <swrl:argument1>
+          <swrl:Variable rdf:about="urn:swrl:var#g_data"/>
+        </swrl:argument1>
+      </swrl:ClassAtom>
+      <swrl:DatavaluedPropertyAtom>
+        <swrl:propertyPredicate rdf:resource="http://example.org/marketing-research-ontology#hasRank"/>
+        <swrl:argument1>
+          <swrl:Variable rdf:about="urn:swrl:var#g_min"/>
+        </swrl:argument1>
+        <swrl:argument2>
+          <swrl:Variable rdf:about="urn:swrl:var#rank_min"/>
+        </swrl:argument2>
+      </swrl:DatavaluedPropertyAtom>
+      <swrl:DatavaluedPropertyAtom>
+        <swrl:propertyPredicate rdf:resource="http://example.org/marketing-research-ontology#hasRank"/>
+        <swrl:argument1>
+          <swrl:Variable rdf:about="urn:swrl:var#g_data"/>
+        </swrl:argument1>
+        <swrl:argument2>
+          <swrl:Variable rdf:about="urn:swrl:var#rank_data"/>
+        </swrl:argument2>
+      </swrl:DatavaluedPropertyAtom>
+      <swrl:BuiltinAtom>
+        <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThan"/>
+        <swrl:arguments rdf:parseType="Collection">
+            <swrl:Variable rdf:about="urn:swrl:var#rank_data"/>
+            <swrl:Variable rdf:about="urn:swrl:var#rank_min"/>
+        </swrl:arguments>
+      </swrl:BuiltinAtom>
+    </swrl:body>
+    <swrl:head rdf:parseType="Collection">
+      <swrl:IndividualPropertyAtom>
+        <swrl:propertyPredicate rdf:resource="http://example.org/marketing-research-ontology#InapplicableMethod"/>
+        <swrl:argument1>
+          <swrl:Variable rdf:about="urn:swrl:var#m"/>
+        </swrl:argument1>
+        <swrl:argument2>
+          <swrl:Variable rdf:about="urn:swrl:var#d"/>
+        </swrl:argument2>
+      </swrl:IndividualPropertyAtom>
+    </swrl:head>
+  </swrl:Imp>
+
+</rdf:RDF>

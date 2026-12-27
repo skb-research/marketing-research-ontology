@@ -1,0 +1,21 @@
+# started=2026-09-06T19:41:46+03:00
+# command=<jdk>/bin/java.exe -Dlogback.configurationFile=<project>\temp\pellet-runtime\logback.xml -cp <project>\temp\pellet-runtime\build;<protege>\bundles\owlapi-osgidistribution.jar;<protege>\bundles\guava.jar;<protege>\bundles\slf4j-api.jar;<protege>\bundles\logback-classic.jar;<protege>\bundles\logback-core.jar;<protege>\bundles\jsr305.jar;<protege>\bundles\org.apache.servicemix.bundles.javax-inject.jar;<protege>\bundles\org.apache.servicemix.bundles.aopalliance.jar;<protege>\bundles\commons-io.jar;<project>\temp\pellet-runtime\owlapi-lib\caffeine-2.9.3.jar;<project>\temp\pellet-runtime\owlapi-lib\commons-codec-1.15.jar;<project>\temp\pellet-runtime\owlapi-lib\commons-io-2.11.0.jar;<project>\temp\pellet-runtime\owlapi-lib\commons-logging-1.2.jar;<project>\temp\pellet-runtime\owlapi-lib\hppcrt-0.7.5.jar;<project>\temp\pellet-runtime\owlapi-lib\httpclient-4.5.13.jar;<project>\temp\pellet-runtime\owlapi-lib\httpclient-cache-4.5.13.jar;<project>\temp\pellet-runtime\owlapi-lib\httpcore-4.4.5.jar;<project>\temp\pellet-runtime\owlapi-lib\jackson-annotations-2.12.6.jar;<project>\temp\pellet-runtime\owlapi-lib\jackson-core-2.12.6.jar;<project>\temp\pellet-runtime\owlapi-lib\jackson-databind-2.12.6.1.jar;<project>\temp\pellet-runtime\owlapi-lib\jsonld-java-0.12.0.jar;<project>\temp\pellet-runtime\owlapi-lib\jsr305-3.0.1.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-model-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-model-api-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-model-vocabulary-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-api-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-binary-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-datatypes-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-jsonld-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-languages-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-n3-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-nquads-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-ntriples-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-rdfjson-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-rdfxml-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-trig-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-trix-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-turtle-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-util-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\xz-1.6.jar;<project>\temp\pellet-runtime\pellet-lib\aterm-java-1.6.jar;<project>\temp\pellet-runtime\pellet-lib\jaxb-api.jar;<project>\temp\pellet-runtime\pellet-lib\jgrapht-jdk1.5.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-core.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-datatypes.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-el.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-modularity.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-owlapiv3.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-query.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-rules.jar;<project>\temp\pellet-runtime\pellet-lib\relaxngDatatype.jar;<project>\temp\pellet-runtime\pellet-lib\xsdlib.jar RunPelletCheck <project>\ontology\cases\mvp23_two_horizons.owl <project>\ontology\results\mvp23_two_horizons\inferred.owl
+# javac=<jdk>/bin/javac.exe
+# pelletPluginSha256=eece39453d69ee12c23bb463882dff72471869a7bcb6374f89d992b82d044f25
+# owlapiBundleSha256=79ddc9a912e2921e16de56901db51685e54770533250a1317ecf07b25e473630
+# exitCode=2
+input=<project>\ontology\cases\mvp23_two_horizons.owl
+inputSha256=80ece15156a4131da5881b1b902f59459e1e7520820075c7c34db137fb6df7fb
+ontologyIRI=Optional.of(http://example.org/marketing-research-ontology)
+versionIRI=Optional.absent()
+javaVersion=21.0.11 (Eclipse Adoptium)
+owlapiVersion=4.5.25.2023-02-15T19:15:49Z
+pelletVersion=2.3.0
+swrlRules=2
+logicalAxioms=136
+localIndividuals=35
+reasonerName=Pellet 2.3.0
+consistent=false
+consistencyMillis=211
+result=INCONSISTENT
+

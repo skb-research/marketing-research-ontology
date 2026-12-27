@@ -1,0 +1,425 @@
+# started=2026-09-06T15:30:16+03:00
+# command=<jdk>/bin/java.exe -Dlogback.configurationFile=<project>\temp\pellet-runtime\logback.xml -cp <project>\temp\pellet-runtime\build;<protege>\bundles\owlapi-osgidistribution.jar;<protege>\bundles\guava.jar;<protege>\bundles\slf4j-api.jar;<protege>\bundles\logback-classic.jar;<protege>\bundles\logback-core.jar;<protege>\bundles\jsr305.jar;<protege>\bundles\org.apache.servicemix.bundles.javax-inject.jar;<protege>\bundles\org.apache.servicemix.bundles.aopalliance.jar;<protege>\bundles\commons-io.jar;<project>\temp\pellet-runtime\owlapi-lib\caffeine-2.9.3.jar;<project>\temp\pellet-runtime\owlapi-lib\commons-codec-1.15.jar;<project>\temp\pellet-runtime\owlapi-lib\commons-io-2.11.0.jar;<project>\temp\pellet-runtime\owlapi-lib\commons-logging-1.2.jar;<project>\temp\pellet-runtime\owlapi-lib\hppcrt-0.7.5.jar;<project>\temp\pellet-runtime\owlapi-lib\httpclient-4.5.13.jar;<project>\temp\pellet-runtime\owlapi-lib\httpclient-cache-4.5.13.jar;<project>\temp\pellet-runtime\owlapi-lib\httpcore-4.4.5.jar;<project>\temp\pellet-runtime\owlapi-lib\jackson-annotations-2.12.6.jar;<project>\temp\pellet-runtime\owlapi-lib\jackson-core-2.12.6.jar;<project>\temp\pellet-runtime\owlapi-lib\jackson-databind-2.12.6.1.jar;<project>\temp\pellet-runtime\owlapi-lib\jsonld-java-0.12.0.jar;<project>\temp\pellet-runtime\owlapi-lib\jsr305-3.0.1.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-model-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-model-api-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-model-vocabulary-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-api-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-binary-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-datatypes-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-jsonld-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-languages-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-n3-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-nquads-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-ntriples-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-rdfjson-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-rdfxml-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-trig-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-trix-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-turtle-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-util-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\xz-1.6.jar;<project>\temp\pellet-runtime\pellet-lib\aterm-java-1.6.jar;<project>\temp\pellet-runtime\pellet-lib\jaxb-api.jar;<project>\temp\pellet-runtime\pellet-lib\jgrapht-jdk1.5.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-core.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-datatypes.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-el.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-modularity.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-owlapiv3.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-query.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-rules.jar;<project>\temp\pellet-runtime\pellet-lib\relaxngDatatype.jar;<project>\temp\pellet-runtime\pellet-lib\xsdlib.jar RunPelletCheck <project>\temp\scale\synthetic_100.owl <project>\temp\scale\scale_100_r2\inferred.owl
+# javac=<jdk>/bin/javac.exe
+# pelletPluginSha256=eece39453d69ee12c23bb463882dff72471869a7bcb6374f89d992b82d044f25
+# owlapiBundleSha256=79ddc9a912e2921e16de56901db51685e54770533250a1317ecf07b25e473630
+# exitCode=0
+input=<project>\temp\scale\synthetic_100.owl
+inputSha256=8615590ba6d3a04b4bf79a60129720d1010ade3a459bf11905d368bc4885197f
+ontologyIRI=Optional.of(http://example.org/marketing-research-ontology/scale)
+versionIRI=Optional.of(http://example.org/marketing-research-ontology/scale/100)
+javaVersion=21.0.11 (Eclipse Adoptium)
+owlapiVersion=4.5.25.2023-02-15T19:15:49Z
+pelletVersion=2.3.0
+swrlRules=2
+logicalAxioms=448
+localIndividuals=128
+reasonerName=Pellet 2.3.0
+consistent=true
+consistencyMillis=333
+precomputeMillis=60
+unsatisfiableClasses=0
+queryMillis=47
+prop b0 usedForHorizon h4
+prop b1 invalidFor h0
+prop b1 usedForHorizon h0
+prop b10 invalidFor h3
+prop b10 usedForHorizon h3
+prop b11 invalidFor h2
+prop b11 usedForHorizon h2
+prop b12 invalidFor h3
+prop b12 usedForHorizon h3
+prop b13 invalidFor h4
+prop b13 usedForHorizon h4
+prop b14 invalidFor h1
+prop b14 usedForHorizon h1
+prop b15 usedForHorizon h0
+prop b16 usedForHorizon h0
+prop b17 invalidFor h1
+prop b17 usedForHorizon h1
+prop b18 invalidFor h3
+prop b18 usedForHorizon h3
+prop b19 invalidFor h1
+prop b19 usedForHorizon h1
+prop b2 invalidFor h2
+prop b2 usedForHorizon h2
+prop b20 usedForHorizon h3
+prop b21 invalidFor h0
+prop b21 usedForHorizon h0
+prop b22 invalidFor h3
+prop b22 usedForHorizon h3
+prop b23 usedForHorizon h2
+prop b24 usedForHorizon h0
+prop b25 invalidFor h1
+prop b25 usedForHorizon h1
+prop b26 invalidFor h1
+prop b26 usedForHorizon h1
+prop b27 usedForHorizon h0
+prop b28 usedForHorizon h0
+prop b29 usedForHorizon h3
+prop b3 usedForHorizon h1
+prop b30 invalidFor h4
+prop b30 usedForHorizon h4
+prop b31 invalidFor h1
+prop b31 usedForHorizon h1
+prop b32 usedForHorizon h2
+prop b33 invalidFor h3
+prop b33 usedForHorizon h3
+prop b34 invalidFor h3
+prop b34 usedForHorizon h3
+prop b35 usedForHorizon h2
+prop b36 usedForHorizon h3
+prop b37 invalidFor h3
+prop b37 invalidFor h4
+prop b37 usedForHorizon h3
+prop b37 usedForHorizon h4
+prop b38 invalidFor h2
+prop b38 usedForHorizon h2
+prop b39 invalidFor h3
+prop b39 usedForHorizon h3
+prop b4 usedForHorizon h0
+prop b40 invalidFor h3
+prop b40 usedForHorizon h3
+prop b41 invalidFor h1
+prop b41 usedForHorizon h1
+prop b42 usedForHorizon h1
+prop b43 usedForHorizon h4
+prop b44 usedForHorizon h1
+prop b45 invalidFor h4
+prop b45 usedForHorizon h4
+prop b46 usedForHorizon h1
+prop b47 invalidFor h3
+prop b47 invalidFor h4
+prop b47 usedForHorizon h3
+prop b47 usedForHorizon h4
+prop b48 invalidFor h3
+prop b48 usedForHorizon h3
+prop b49 invalidFor h3
+prop b49 usedForHorizon h3
+prop b5 usedForHorizon h3
+prop b50 invalidFor h3
+prop b50 usedForHorizon h3
+prop b51 usedForHorizon h1
+prop b52 invalidFor h1
+prop b52 usedForHorizon h1
+prop b53 invalidFor h3
+prop b53 usedForHorizon h3
+prop b54 invalidFor h2
+prop b54 usedForHorizon h2
+prop b55 invalidFor h4
+prop b55 usedForHorizon h4
+prop b56 invalidFor h4
+prop b56 usedForHorizon h4
+prop b57 invalidFor h3
+prop b57 usedForHorizon h3
+prop b58 usedForHorizon h0
+prop b59 usedForHorizon h2
+prop b6 invalidFor h4
+prop b6 usedForHorizon h4
+prop b60 usedForHorizon h0
+prop b61 invalidFor h3
+prop b61 usedForHorizon h3
+prop b62 invalidFor h2
+prop b62 usedForHorizon h2
+prop b63 usedForHorizon h2
+prop b64 usedForHorizon h2
+prop b65 usedForHorizon h2
+prop b66 invalidFor h0
+prop b66 usedForHorizon h0
+prop b67 usedForHorizon h2
+prop b68 invalidFor h4
+prop b68 usedForHorizon h4
+prop b69 usedForHorizon h2
+prop b7 usedForHorizon h1
+prop b70 invalidFor h2
+prop b70 usedForHorizon h2
+prop b71 invalidFor h4
+prop b71 usedForHorizon h4
+prop b72 invalidFor h4
+prop b72 usedForHorizon h4
+prop b73 usedForHorizon h0
+prop b74 invalidFor h0
+prop b74 usedForHorizon h0
+prop b75 invalidFor h0
+prop b75 usedForHorizon h0
+prop b76 invalidFor h0
+prop b76 usedForHorizon h0
+prop b77 invalidFor h4
+prop b77 usedForHorizon h4
+prop b78 usedForHorizon h0
+prop b79 usedForHorizon h2
+prop b8 usedForHorizon h0
+prop b80 invalidFor h3
+prop b80 usedForHorizon h0
+prop b80 usedForHorizon h3
+prop b81 invalidFor h4
+prop b81 usedForHorizon h4
+prop b82 usedForHorizon h2
+prop b83 invalidFor h3
+prop b83 usedForHorizon h3
+prop b84 usedForHorizon h3
+prop b85 usedForHorizon h2
+prop b86 usedForHorizon h3
+prop b87 usedForHorizon h1
+prop b88 invalidFor h2
+prop b88 usedForHorizon h2
+prop b89 invalidFor h4
+prop b89 usedForHorizon h4
+prop b9 invalidFor h4
+prop b9 usedForHorizon h4
+prop b90 invalidFor h2
+prop b90 usedForHorizon h2
+prop b91 invalidFor h1
+prop b91 usedForHorizon h1
+prop b92 usedForHorizon h1
+prop b93 invalidFor h4
+prop b93 usedForHorizon h4
+prop b94 invalidFor h4
+prop b94 usedForHorizon h4
+prop b95 usedForHorizon h0
+prop b96 invalidFor h4
+prop b96 usedForHorizon h4
+prop b97 usedForHorizon h2
+prop b98 usedForHorizon h3
+prop b99 invalidFor h4
+prop b99 usedForHorizon h4
+prop d0 hasGranularity gday
+prop d1 hasGranularity gweek
+prop d2 hasGranularity gmonth
+prop d3 hasGranularity gmonth
+prop d4 hasGranularity gmonth
+prop d5 hasGranularity gweek
+prop d6 hasGranularity gweek
+prop d7 hasGranularity gmonth
+prop d8 hasGranularity gmonth
+prop d9 hasGranularity gmonth
+prop m0 appliesTo d0
+prop m0 appliesTo d5
+prop m0 hasMinGranularity gmonth
+prop m1 appliesTo d2
+prop m1 appliesTo d6
+prop m1 hasMinGranularity gmonth
+prop m2 appliesTo d2
+prop m2 appliesTo d6
+prop m2 hasMinGranularity gmonth
+prop m3 InapplicableMethod d7
+prop m3 InapplicableMethod d8
+prop m3 appliesTo d7
+prop m3 appliesTo d8
+prop m3 hasMinGranularity gweek
+prop m4 InapplicableMethod d8
+prop m4 appliesTo d5
+prop m4 appliesTo d8
+prop m4 hasMinGranularity gweek
+prop m5 InapplicableMethod d6
+prop m5 InapplicableMethod d7
+prop m5 appliesTo d6
+prop m5 appliesTo d7
+prop m5 hasMinGranularity gday
+prop m6 InapplicableMethod d1
+prop m6 InapplicableMethod d9
+prop m6 appliesTo d1
+prop m6 appliesTo d9
+prop m6 hasMinGranularity gday
+prop m7 appliesTo d2
+prop m7 appliesTo d8
+prop m7 hasMinGranularity gmonth
+prop m8 InapplicableMethod d2
+prop m8 InapplicableMethod d5
+prop m8 appliesTo d2
+prop m8 appliesTo d5
+prop m8 hasMinGranularity gday
+prop m9 InapplicableMethod d9
+prop m9 appliesTo d0
+prop m9 appliesTo d9
+prop m9 hasMinGranularity gweek
+type b0 JEPAFeatureBlock
+type b1 InvalidFeature
+type b1 JEPAFeatureBlock
+type b10 InvalidFeature
+type b10 JEPAFeatureBlock
+type b11 InvalidFeature
+type b11 JEPAFeatureBlock
+type b12 InvalidFeature
+type b12 JEPAFeatureBlock
+type b13 InvalidFeature
+type b13 JEPAFeatureBlock
+type b14 InvalidFeature
+type b14 JEPAFeatureBlock
+type b15 JEPAFeatureBlock
+type b16 JEPAFeatureBlock
+type b17 InvalidFeature
+type b17 JEPAFeatureBlock
+type b18 InvalidFeature
+type b18 JEPAFeatureBlock
+type b19 InvalidFeature
+type b19 JEPAFeatureBlock
+type b2 InvalidFeature
+type b2 JEPAFeatureBlock
+type b20 JEPAFeatureBlock
+type b21 InvalidFeature
+type b21 JEPAFeatureBlock
+type b22 InvalidFeature
+type b22 JEPAFeatureBlock
+type b23 JEPAFeatureBlock
+type b24 JEPAFeatureBlock
+type b25 InvalidFeature
+type b25 JEPAFeatureBlock
+type b26 InvalidFeature
+type b26 JEPAFeatureBlock
+type b27 JEPAFeatureBlock
+type b28 JEPAFeatureBlock
+type b29 JEPAFeatureBlock
+type b3 JEPAFeatureBlock
+type b30 InvalidFeature
+type b30 JEPAFeatureBlock
+type b31 InvalidFeature
+type b31 JEPAFeatureBlock
+type b32 JEPAFeatureBlock
+type b33 InvalidFeature
+type b33 JEPAFeatureBlock
+type b34 InvalidFeature
+type b34 JEPAFeatureBlock
+type b35 JEPAFeatureBlock
+type b36 JEPAFeatureBlock
+type b37 InvalidFeature
+type b37 JEPAFeatureBlock
+type b38 InvalidFeature
+type b38 JEPAFeatureBlock
+type b39 InvalidFeature
+type b39 JEPAFeatureBlock
+type b4 JEPAFeatureBlock
+type b40 InvalidFeature
+type b40 JEPAFeatureBlock
+type b41 InvalidFeature
+type b41 JEPAFeatureBlock
+type b42 JEPAFeatureBlock
+type b43 JEPAFeatureBlock
+type b44 JEPAFeatureBlock
+type b45 InvalidFeature
+type b45 JEPAFeatureBlock
+type b46 JEPAFeatureBlock
+type b47 InvalidFeature
+type b47 JEPAFeatureBlock
+type b48 InvalidFeature
+type b48 JEPAFeatureBlock
+type b49 InvalidFeature
+type b49 JEPAFeatureBlock
+type b5 JEPAFeatureBlock
+type b50 InvalidFeature
+type b50 JEPAFeatureBlock
+type b51 JEPAFeatureBlock
+type b52 InvalidFeature
+type b52 JEPAFeatureBlock
+type b53 InvalidFeature
+type b53 JEPAFeatureBlock
+type b54 InvalidFeature
+type b54 JEPAFeatureBlock
+type b55 InvalidFeature
+type b55 JEPAFeatureBlock
+type b56 InvalidFeature
+type b56 JEPAFeatureBlock
+type b57 InvalidFeature
+type b57 JEPAFeatureBlock
+type b58 JEPAFeatureBlock
+type b59 JEPAFeatureBlock
+type b6 InvalidFeature
+type b6 JEPAFeatureBlock
+type b60 JEPAFeatureBlock
+type b61 InvalidFeature
+type b61 JEPAFeatureBlock
+type b62 InvalidFeature
+type b62 JEPAFeatureBlock
+type b63 JEPAFeatureBlock
+type b64 JEPAFeatureBlock
+type b65 JEPAFeatureBlock
+type b66 InvalidFeature
+type b66 JEPAFeatureBlock
+type b67 JEPAFeatureBlock
+type b68 InvalidFeature
+type b68 JEPAFeatureBlock
+type b69 JEPAFeatureBlock
+type b7 JEPAFeatureBlock
+type b70 InvalidFeature
+type b70 JEPAFeatureBlock
+type b71 InvalidFeature
+type b71 JEPAFeatureBlock
+type b72 InvalidFeature
+type b72 JEPAFeatureBlock
+type b73 JEPAFeatureBlock
+type b74 InvalidFeature
+type b74 JEPAFeatureBlock
+type b75 InvalidFeature
+type b75 JEPAFeatureBlock
+type b76 InvalidFeature
+type b76 JEPAFeatureBlock
+type b77 InvalidFeature
+type b77 JEPAFeatureBlock
+type b78 JEPAFeatureBlock
+type b79 JEPAFeatureBlock
+type b8 JEPAFeatureBlock
+type b80 InvalidFeature
+type b80 JEPAFeatureBlock
+type b81 InvalidFeature
+type b81 JEPAFeatureBlock
+type b82 JEPAFeatureBlock
+type b83 InvalidFeature
+type b83 JEPAFeatureBlock
+type b84 JEPAFeatureBlock
+type b85 JEPAFeatureBlock
+type b86 JEPAFeatureBlock
+type b87 JEPAFeatureBlock
+type b88 InvalidFeature
+type b88 JEPAFeatureBlock
+type b89 InvalidFeature
+type b89 JEPAFeatureBlock
+type b9 InvalidFeature
+type b9 JEPAFeatureBlock
+type b90 InvalidFeature
+type b90 JEPAFeatureBlock
+type b91 InvalidFeature
+type b91 JEPAFeatureBlock
+type b92 JEPAFeatureBlock
+type b93 InvalidFeature
+type b93 JEPAFeatureBlock
+type b94 InvalidFeature
+type b94 JEPAFeatureBlock
+type b95 JEPAFeatureBlock
+type b96 InvalidFeature
+type b96 JEPAFeatureBlock
+type b97 JEPAFeatureBlock
+type b98 JEPAFeatureBlock
+type b99 InvalidFeature
+type b99 JEPAFeatureBlock
+type d0 Dataset
+type d1 Dataset
+type d2 Dataset
+type d3 Dataset
+type d4 Dataset
+type d5 Dataset
+type d6 Dataset
+type d7 Dataset
+type d8 Dataset
+type d9 Dataset
+type gday TimeGranularity
+type gmonth TimeGranularity
+type gweek TimeGranularity
+type h0 ForecastHorizon
+type h1 ForecastHorizon
+type h2 ForecastHorizon
+type h3 ForecastHorizon
+type h4 ForecastHorizon
+type m0 Method
+type m1 Method
+type m2 Method
+type m3 Method
+type m4 Method
+type m5 Method
+type m6 Method
+type m7 Method
+type m8 Method
+type m9 Method
+inferredAxioms=635
+inferredOutput=<project>\temp\scale\scale_100_r2\inferred.owl
+result=OK
+

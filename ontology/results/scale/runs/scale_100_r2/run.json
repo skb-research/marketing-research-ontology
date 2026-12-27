@@ -1,0 +1,31 @@
+{
+  "started": "2026-09-06T15:30:16+03:00",
+  "input": "temp\\scale\\synthetic_100.owl",
+  "inputSha256": "8615590ba6d3a04b4bf79a60129720d1010ade3a459bf11905d368bc4885197f",
+  "pelletPluginSha256": "eece39453d69ee12c23bb463882dff72471869a7bcb6374f89d992b82d044f25",
+  "owlapiBundleSha256": "79ddc9a912e2921e16de56901db51685e54770533250a1317ecf07b25e473630",
+  "exitCode": 0,
+  "log": "temp\\scale\\scale_100_r2\\pellet.log",
+  "inferred": null,
+  "parsed": {
+    "input": "<project>\\temp\\scale\\synthetic_100.owl",
+    "inputSha256": "8615590ba6d3a04b4bf79a60129720d1010ade3a459bf11905d368bc4885197f",
+    "ontologyIRI": "Optional.of(http://example.org/marketing-research-ontology/scale)",
+    "versionIRI": "Optional.of(http://example.org/marketing-research-ontology/scale/100)",
+    "javaVersion": "21.0.11 (Eclipse Adoptium)",
+    "owlapiVersion": "4.5.25.2023-02-15T19:15:49Z",
+    "pelletVersion": "2.3.0",
+    "swrlRules": "2",
+    "logicalAxioms": "448",
+    "localIndividuals": "128",
+    "reasonerName": "Pellet 2.3.0",
+    "consistent": "true",
+    "consistencyMillis": "333",
+    "precomputeMillis": "60",
+    "unsatisfiableClasses": "0",
+    "queryMillis": "47",
+    "inferredAxioms": "635",
+    "inferredOutput": "<project>\\temp\\scale\\scale_100_r2\\inferred.owl",
+    "result": "OK"
+  }
+}

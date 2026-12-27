@@ -1,0 +1,239 @@
+{
+  "name": "marketing-research-ontology",
+  "ontologyIRI": "http://example.org/marketing-research-ontology",
+  "versionIRI": "http://example.org/marketing-research-ontology/rev1",
+  "license": "CC BY 4.0",
+  "exportedAt": "2026-12-27T19:28:15+05:00",
+  "redaction": {
+    "applied": true,
+    "rules": [
+      "Use <project>, <protege>, <home> and <jdk> for machine-specific locations.",
+      "Remove internal review references from notes, comments and metadata.",
+      "Update SHA-256 references after path substitution and metadata cleanup. Preserve scientific inputs, graph contents, measurements and conclusions."
+    ],
+    "editedFiles": {
+      "README.md": {
+        "originalSha256": "07a08c871dd50d4005cf6ee8e2b9564e68606c35102fde7efb994b6b35d510c3",
+        "releaseSha256": "9fc3927c63cf07c535cc1a70ba80474850c610d55a4a959fe07c0a043c4fcfff"
+      },
+      "docs/revision/COMPETENCY_QUESTIONS.md": {
+        "originalSha256": "4956819a7ad65ef160e2e7e6006274dd110066fd5585e9d75240dc8be4ebd471",
+        "releaseSha256": "7e7cd891fc383a81016513858fd5bee2a1520500b644b571835f853c59eed0bc"
+      },
+      "docs/revision/RULE_CONTRACT.md": {
+        "originalSha256": "adadd4ee09e9b96146a61fe3c6cdcb96b9092aff9fc8ba9ae8f38eab510a3ac3",
+        "releaseSha256": "df2ad0a1b2a33902532dbfc88068cc57e516092eb09b060c9d9992b3f483feb5"
+      },
+      "ontology/cases/expected_outcomes.json": {
+        "originalSha256": "808b1bc6e988c63fd2a0d1d6d9145ca78856ededec34bbfd0074d6db64ecce31",
+        "releaseSha256": "f16029c45508f726c97d93e46c126c135ae26d5fb8cc5548082f46adad88e0cb"
+      },
+      "ontology/marketing_research_ontology_23_notes.md": {
+        "originalSha256": "f3c5765c189f091d0fef2e1b92eee3994e29d8c5292cdd0efc252bc12a50194b",
+        "releaseSha256": "95a38f96a037e9c1c361e2446157272223eeeab1a1d0692298cca7194e152636"
+      },
+      "ontology/results/mvp23_baseline/pellet.log": {
+        "originalSha256": "ca015464ac64ec12d251b0c831a41dfadd5e805a03cf63bdac140c52b6a55a52",
+        "releaseSha256": "6d45e72062a5cc310bed2cfdb8a2432307e8788332cee614a12805e521ef8e1c"
+      },
+      "ontology/results/mvp23_baseline/run.json": {
+        "originalSha256": "c6787cdf0a365ffa07bcf8440b17874da814da13fa3e317be8a0f7183e779f52",
+        "releaseSha256": "dc2447b6ec5ce0e299d57cf6d2b023036495497a113adc8716c95fb5a54d771a"
+      },
+      "ontology/results/mvp23_two_horizons/pellet.log": {
+        "originalSha256": "ad8b404872326c37a8dc40e1c344db235ce2cc1c87fe2d70e7d66a559a600496",
+        "releaseSha256": "375d4a79d5de00f2fe73d0d0725f16b155565033ce02f2cb0646ef4afb58d4c9"
+      },
+      "ontology/results/mvp23_two_horizons/run.json": {
+        "originalSha256": "b26adbcd1ff5b8e02f3c70bac09ea76bb0cdcead44fed1387600c38b193edf00",
+        "releaseSha256": "20969d3387916a4322dc18f60e40da99b912de5ef0babfb2eaf448752cdabd77"
+      },
+      "ontology/results/rev1_cases/case_evaluation.json": {
+        "originalSha256": "a0961ea72506e32bcd18a7688b7ab6b7d398c1753d80e960e86b9d6370032a3d",
+        "releaseSha256": "43802aa100557d2b38d1afa8b08750980e3c620318a6f0a160a36073cf0fc66d"
+      },
+      "ontology/results/rev1_cases/case_evaluation.md": {
+        "originalSha256": "f2e6440ad4d6eda7bc2d6c9f562a3f9569f6d230f2508545daf98ad8ed26edcd",
+        "releaseSha256": "f2e6440ad4d6eda7bc2d6c9f562a3f9569f6d230f2508545daf98ad8ed26edcd"
+      },
+      "ontology/results/rev1_cases/pellet.log": {
+        "originalSha256": "d00f860f8ef3c0445dca8deb0e429c9f3d2e6e90a4bb0bdec52af0aa0697038f",
+        "releaseSha256": "22272417186a9a0f537a1246f08038649e3d8110ed89381c10cbf2ff2224ed86"
+      },
+      "ontology/results/rev1_cases/run.json": {
+        "originalSha256": "47dc1c622a89b5d7dc736b179d7a718f027bb882cca43065ef3d01b184d2ef73",
+        "releaseSha256": "a3aaefb98cbc401bb250a0f9e8ab68bf8e7a08fe62659f08e763bd4dfa6c1ab4"
+      },
+      "ontology/results/rev1_demo/pellet.log": {
+        "originalSha256": "c423eabf987485970e6abd074dfd228ea77af7dab02c20f19087aa2e2e79433f",
+        "releaseSha256": "299b6b164c3366c024159a1695dfd923484fe37738fdaf91364bb6e8e21f144d"
+      },
+      "ontology/results/rev1_demo/run.json": {
+        "originalSha256": "77da7b00444d4893c9e5276c67b653342332f432c9f69d65345bdbd8b2f01861",
+        "releaseSha256": "a16333529d3122d172cb770d6a31a87660fdbbc3a7cfa1a8ee80478c6209de17"
+      },
+      "ontology/results/scale/runs/scale_10000_r0/pellet.log": {
+        "originalSha256": "10e0a435f9a161724c83e3da791a0bcd8b6504cb652f7b1e907a3fcc7a4a48f1",
+        "releaseSha256": "7f189687d30c0790e8ac088a332728a3e4b0c0894be19f1508498182c0d1b683"
+      },
+      "ontology/results/scale/runs/scale_10000_r0/run.json": {
+        "originalSha256": "dee86fa2e7dd895a61700cf2ca341ef60b3019e69566237688058834a54d2a5f",
+        "releaseSha256": "995f71bab348b2f0ccab7cf4b5f2160b00008cd855e230e48fb4b0538db463fa"
+      },
+      "ontology/results/scale/runs/scale_10000_r1/pellet.log": {
+        "originalSha256": "f9811d5f1c6e74a93723952efb80520a85b116eb1ab171460ed69bb53f07c8db",
+        "releaseSha256": "16b424e42861ec4fa678596ebe3706f2ff9f1c287e69e6b8b22c626420b7d4f4"
+      },
+      "ontology/results/scale/runs/scale_10000_r1/run.json": {
+        "originalSha256": "dd7d23d9dc000ac43d264da30c0e1cc609fe67b09b5d970332e69f71504709ce",
+        "releaseSha256": "72979b0ae6f7583ea5d5f74b6770fbf1e170bee53be24ffba095c7b681ead8db"
+      },
+      "ontology/results/scale/runs/scale_10000_r2/pellet.log": {
+        "originalSha256": "42e00b036ce61a9256157a53a6ff34deed96196feb1f794b4be8f748e043df42",
+        "releaseSha256": "81d827464c1031f392d5e4262af89df6668b3c50233ec10ee3cf54c4df87d3dc"
+      },
+      "ontology/results/scale/runs/scale_10000_r2/run.json": {
+        "originalSha256": "57b5889cc23e574b4758355d75aabfc27943fe963c36d3cdf1fb62b47c61ce11",
+        "releaseSha256": "a7d69d57af90c369e378fcd7a7906af8d374b598b24187ba439034e1d04af277"
+      },
+      "ontology/results/scale/runs/scale_1000_r0/pellet.log": {
+        "originalSha256": "05af108eeabdbd901b28f1fdf1f37fcf1c3f2c9afd13dd109382b841b10d8589",
+        "releaseSha256": "78ee08df99b9c2335a8b6a13ae22cadb6c484f59b3f9a13b2d395a2d39c97195"
+      },
+      "ontology/results/scale/runs/scale_1000_r0/run.json": {
+        "originalSha256": "27527e99247689fca38d8915a4efa1f2ec3009c250243bb425be81e84d19398e",
+        "releaseSha256": "ee5b89ac7196be80e7631fa13a5987c090e3d74aac8ea14b4cc894cd016ae726"
+      },
+      "ontology/results/scale/runs/scale_1000_r1/pellet.log": {
+        "originalSha256": "409b873a1f73f35cc23b60d84c9058d927ea5fce21c86789de5574c6c8f402af",
+        "releaseSha256": "92c692f5480c485a6a76520950028267f18052ae25607ddff5e5dcd3b857ebfd"
+      },
+      "ontology/results/scale/runs/scale_1000_r1/run.json": {
+        "originalSha256": "629c8e5ef1b809c69d05099c12de0d28a742725176f99c92e2125b4623859f9d",
+        "releaseSha256": "03875e744a06eaf00412b6a639b4ef226c96fa5cd88075d45fff45f50fb21f18"
+      },
+      "ontology/results/scale/runs/scale_1000_r2/pellet.log": {
+        "originalSha256": "cbdd534a26a490ae8377fd9fe159eb206a74010024a5d9b96497172c75e36e6b",
+        "releaseSha256": "ec19a8b54a7b59bdf7d089e5394574540ee6540b96793e9e3af58354d458cf7b"
+      },
+      "ontology/results/scale/runs/scale_1000_r2/run.json": {
+        "originalSha256": "ecc1b0f68d24d284c4b1b865612f1f2c20daeff2ac7f39a5fc8259d81c94782f",
+        "releaseSha256": "ebcf514a632f2e0994de0c9c0d6b3ec69457a1338ed63925e0de45f671ddd616"
+      },
+      "ontology/results/scale/runs/scale_100_r0/pellet.log": {
+        "originalSha256": "ff8fd7ccfc84738b81bbdf36d92c6cefdfa7eefcb12ce158a6bf9f78a9a92ce6",
+        "releaseSha256": "ce9b97ebf194dd64683fd769af174ff037d2cec284e8b7c659e51c9b8b5846ee"
+      },
+      "ontology/results/scale/runs/scale_100_r0/run.json": {
+        "originalSha256": "3ad66ff81c67e2bc0ad1e787075cbe1a3709ff9738f9a4141db236efb812da2b",
+        "releaseSha256": "4e6c75374004530125b42151b1188af0eebb6119eaca24d2e20c0d32164c7002"
+      },
+      "ontology/results/scale/runs/scale_100_r1/pellet.log": {
+        "originalSha256": "97400efa4970a2cc43168f832d88f7b54a861cd563462fe71bab12fd87a371df",
+        "releaseSha256": "51f827cd62701a52538bcd6daab3c646ecefa88b2c65f617392f7014e28d3c3b"
+      },
+      "ontology/results/scale/runs/scale_100_r1/run.json": {
+        "originalSha256": "b393e51815d5eb02b4bec779fb233840d450ffc063dcda185afcc5254ab93f39",
+        "releaseSha256": "ce847e2e515c7607ae439fc5862df02df2814a2bd6e064e028a7195d5c03f168"
+      },
+      "ontology/results/scale/runs/scale_100_r2/pellet.log": {
+        "originalSha256": "739b6651d7a7334f4b39ebb62b6571a3f9896110f3ad8b35febd8571484ba467",
+        "releaseSha256": "65f7c5a07995bde682f857cf68e8e6aead407267879fe29e885f2907b69db963"
+      },
+      "ontology/results/scale/runs/scale_100_r2/run.json": {
+        "originalSha256": "04d908486bf4386a0a67ec7241c0480ac2c6294a80221ff945a42c8d49e5f3de",
+        "releaseSha256": "661d6b197778430ab839bba717ccb11a7e2b23332fec77575c407c0c7f0f7009"
+      },
+      "ontology/results/scale/series.json": {
+        "originalSha256": "9c1fa7867ed3cb3954812b899b35570f65b598a7ed2c59ff817e8d3e43214b41",
+        "releaseSha256": "eb3a8873020eb33e14b7ac48c3b6b9c0aa4e32a92fa4a2aeec21a3cb2f93ad1a"
+      },
+      "ontology/scripts/evaluate_cases.py": {
+        "originalSha256": "858b5e307e8137dff2e1e92a3f3f86f7342f45e5d1ce048fe6b9ae723d007d11",
+        "releaseSha256": "1f313142d3cc8b726d1ebd3c8cf8b925d49d13beffbc88002751217ab5bd0e70"
+      },
+      "ontology/scripts/run_pellet_check.py": {
+        "originalSha256": "65f7f53af3a3a8e3d173b97fbf8cca43ba813a2a35b31ac37690e0d500dfc9f9",
+        "releaseSha256": "059a6cd952250376c0d2ff89d1e80a4223a5ae7d0a50ef48b506aa52d08755a3"
+      },
+      "ontology/scripts/scale_series.py": {
+        "originalSha256": "f3cbdc7b95429fef57b592ac66704a91c62816c5ccb0b5bc92d2b39012cad551",
+        "releaseSha256": "f02f4eca0938d3c0aed2bb7f7e689e32709e7d65793703013f8cf853a37d246d"
+      },
+      "tests/test_ontology_rev1_contract.py": {
+        "originalSha256": "a4f0ab6f7b47ec9f3dc879b30753b2e98652c33e583d787d567d99a9f0c3a522",
+        "releaseSha256": "daca29fbd69a5de4f59477d17f36dc843cbe86ebbfe3c1ed85dbacf091b48395"
+      }
+    }
+  },
+  "fileCount": 66,
+  "files": {
+    ".gitattributes": "f1d1fe7beb45a1ca0d4a7160da775a8dfba588801208a44315703f1e121a9e3c",
+    ".gitignore": "40d67d09ec66e1219b33eeafcfc08097b09ed91e58c1f995e4adfda6ad487dae",
+    "LICENSE": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "README.md": "9fc3927c63cf07c535cc1a70ba80474850c610d55a4a959fe07c0a043c4fcfff",
+    "docs/revision/COMPETENCY_QUESTIONS.md": "7e7cd891fc383a81016513858fd5bee2a1520500b644b571835f853c59eed0bc",
+    "docs/revision/RULE_CONTRACT.md": "df2ad0a1b2a33902532dbfc88068cc57e516092eb09b060c9d9992b3f483feb5",
+    "ontology/cases/expected_outcomes.json": "f16029c45508f726c97d93e46c126c135ae26d5fb8cc5548082f46adad88e0cb",
+    "ontology/cases/mvp23_two_horizons.owl": "80ece15156a4131da5881b1b902f59459e1e7520820075c7c34db137fb6df7fb",
+    "ontology/marketing_research_ontology_23.owl": "86753ef6661e149d97eaf34dba18ba3f6392c2b713b5a734190fc035f3060ac1",
+    "ontology/marketing_research_ontology_23_notes.md": "95a38f96a037e9c1c361e2446157272223eeeab1a1d0692298cca7194e152636",
+    "ontology/marketing_research_ontology_rev1.owl": "913ef39e706ad865eaf4934c8e84df25baeed51f1ee676625a539f15940b2e27",
+    "ontology/marketing_research_ontology_rev1_cases.owl": "0d053e7aee83f9865ceb9fbea5a1050a2cc1bda4637b8c914f3e26c1c8da6f35",
+    "ontology/marketing_research_ontology_rev1_notes.md": "f22a6c147b9722c9758a9266cb967282805b8bbe8e9299f56eaf0d50265afeb2",
+    "ontology/results/mvp23_baseline/inferred.owl": "663b46e2a53f5410cab66003823abc0a3252131b25607afa8b1398090ce46631",
+    "ontology/results/mvp23_baseline/pellet.log": "6d45e72062a5cc310bed2cfdb8a2432307e8788332cee614a12805e521ef8e1c",
+    "ontology/results/mvp23_baseline/run.json": "dc2447b6ec5ce0e299d57cf6d2b023036495497a113adc8716c95fb5a54d771a",
+    "ontology/results/mvp23_two_horizons/pellet.log": "375d4a79d5de00f2fe73d0d0725f16b155565033ce02f2cb0646ef4afb58d4c9",
+    "ontology/results/mvp23_two_horizons/run.json": "20969d3387916a4322dc18f60e40da99b912de5ef0babfb2eaf448752cdabd77",
+    "ontology/results/rev1_cases/case_evaluation.json": "43802aa100557d2b38d1afa8b08750980e3c620318a6f0a160a36073cf0fc66d",
+    "ontology/results/rev1_cases/case_evaluation.md": "f2e6440ad4d6eda7bc2d6c9f562a3f9569f6d230f2508545daf98ad8ed26edcd",
+    "ontology/results/rev1_cases/inferred.owl": "77b37e2c11638e2052eb5dd8c453d30c6ba9fe0c62c699a5a64dcb6d05c5f334",
+    "ontology/results/rev1_cases/pellet.log": "22272417186a9a0f537a1246f08038649e3d8110ed89381c10cbf2ff2224ed86",
+    "ontology/results/rev1_cases/run.json": "a3aaefb98cbc401bb250a0f9e8ab68bf8e7a08fe62659f08e763bd4dfa6c1ab4",
+    "ontology/results/rev1_demo/cq_results.json": "c2dc48495b089e88156b4027d1aed243701a3f0782afada14359718622ee98b9",
+    "ontology/results/rev1_demo/inferred.owl": "ca865df15fc34706d17ad5777d35c5dcc886b98d8346f280cdbdb5f0e144a9ae",
+    "ontology/results/rev1_demo/pellet.log": "299b6b164c3366c024159a1695dfd923484fe37738fdaf91364bb6e8e21f144d",
+    "ontology/results/rev1_demo/run.json": "a16333529d3122d172cb770d6a31a87660fdbbc3a7cfa1a8ee80478c6209de17",
+    "ontology/results/scale/runs/scale_10000_r0/pellet.log": "7f189687d30c0790e8ac088a332728a3e4b0c0894be19f1508498182c0d1b683",
+    "ontology/results/scale/runs/scale_10000_r0/run.json": "995f71bab348b2f0ccab7cf4b5f2160b00008cd855e230e48fb4b0538db463fa",
+    "ontology/results/scale/runs/scale_10000_r1/pellet.log": "16b424e42861ec4fa678596ebe3706f2ff9f1c287e69e6b8b22c626420b7d4f4",
+    "ontology/results/scale/runs/scale_10000_r1/run.json": "72979b0ae6f7583ea5d5f74b6770fbf1e170bee53be24ffba095c7b681ead8db",
+    "ontology/results/scale/runs/scale_10000_r2/pellet.log": "81d827464c1031f392d5e4262af89df6668b3c50233ec10ee3cf54c4df87d3dc",
+    "ontology/results/scale/runs/scale_10000_r2/run.json": "a7d69d57af90c369e378fcd7a7906af8d374b598b24187ba439034e1d04af277",
+    "ontology/results/scale/runs/scale_1000_r0/pellet.log": "78ee08df99b9c2335a8b6a13ae22cadb6c484f59b3f9a13b2d395a2d39c97195",
+    "ontology/results/scale/runs/scale_1000_r0/run.json": "ee5b89ac7196be80e7631fa13a5987c090e3d74aac8ea14b4cc894cd016ae726",
+    "ontology/results/scale/runs/scale_1000_r1/pellet.log": "92c692f5480c485a6a76520950028267f18052ae25607ddff5e5dcd3b857ebfd",
+    "ontology/results/scale/runs/scale_1000_r1/run.json": "03875e744a06eaf00412b6a639b4ef226c96fa5cd88075d45fff45f50fb21f18",
+    "ontology/results/scale/runs/scale_1000_r2/pellet.log": "ec19a8b54a7b59bdf7d089e5394574540ee6540b96793e9e3af58354d458cf7b",
+    "ontology/results/scale/runs/scale_1000_r2/run.json": "ebcf514a632f2e0994de0c9c0d6b3ec69457a1338ed63925e0de45f671ddd616",
+    "ontology/results/scale/runs/scale_100_r0/pellet.log": "ce9b97ebf194dd64683fd769af174ff037d2cec284e8b7c659e51c9b8b5846ee",
+    "ontology/results/scale/runs/scale_100_r0/run.json": "4e6c75374004530125b42151b1188af0eebb6119eaca24d2e20c0d32164c7002",
+    "ontology/results/scale/runs/scale_100_r1/pellet.log": "51f827cd62701a52538bcd6daab3c646ecefa88b2c65f617392f7014e28d3c3b",
+    "ontology/results/scale/runs/scale_100_r1/run.json": "ce847e2e515c7607ae439fc5862df02df2814a2bd6e064e028a7195d5c03f168",
+    "ontology/results/scale/runs/scale_100_r2/pellet.log": "65f7c5a07995bde682f857cf68e8e6aead407267879fe29e885f2907b69db963",
+    "ontology/results/scale/runs/scale_100_r2/run.json": "661d6b197778430ab839bba717ccb11a7e2b23332fec77575c407c0c7f0f7009",
+    "ontology/results/scale/series.json": "eb3a8873020eb33e14b7ac48c3b6b9c0aa4e32a92fa4a2aeec21a3cb2f93ad1a",
+    "ontology/results/scale/series.md": "cf15eaa9cc17e425215f7a295375bb932527a3437746d012299d67a0245961a6",
+    "ontology/scripts/RunPelletCheck.java": "e65b9f4d27547781cb15c337937eb7bf5a6db5cf8712724d76c343f5c10e6055",
+    "ontology/scripts/evaluate_cases.py": "1f313142d3cc8b726d1ebd3c8cf8b925d49d13beffbc88002751217ab5bd0e70",
+    "ontology/scripts/generate_marketing_research_ontology_rev1.py": "db0025328a455a6ac296904924f02209bd29ff704fc97f2f0606e817c678a892",
+    "ontology/scripts/make_mvp23_two_horizons.py": "aaea53e08b1750093500aea2e54fbe4ca0caf66d4f0361c1a73eaa3f8f891f59",
+    "ontology/scripts/run_cq_queries.py": "ce5876aa77a3e4ad1cd3e3226d7057600c25f292b7c69550876ff21971528176",
+    "ontology/scripts/run_pellet_check.py": "059a6cd952250376c0d2ff89d1e80a4223a5ae7d0a50ef48b506aa52d08755a3",
+    "ontology/scripts/scale_series.py": "f02f4eca0938d3c0aed2bb7f7e689e32709e7d65793703013f8cf853a37d246d",
+    "queries/rev1_count_named_classes.rq": "2ea3d10e1037f9365a0668b3371698bcbc9dff628ae6e7c30d0d792da82630f1",
+    "queries/rev1_cq1_sources_for_hypothesis.rq": "3e280ac6a31194317943f9cbcb2a968a99a1829333bb49ade44cf74d10243655",
+    "queries/rev1_cq2_factors_for_kpi.rq": "068567a04bb87c455a77ec4d6df400870bdf97080674da7b2e59e1efe8a5eb92",
+    "queries/rev1_cq3_invalid_feature_blocks.rq": "9ecb18f1f7424bfa46cc37663e04121670b88ea3f833d5f44874f43762bcd10e",
+    "queries/rev1_cq4_inapplicable_methods.rq": "c44fb53a2a7cf15addcbf048c2807b1a8c8b0c095db165d262913adf626ada6d",
+    "queries/rev1_cq5_decision_chain.rq": "602abd059b9dcad455b881d49add09aeed4a68cdcfb2d56f7c2c1c8075eafdef",
+    "queries/rev1_cq6_incomplete_decisions.rq": "0a7a2ec5d1de2488cd91fc1615814e7d81fb9cb48fd1a6ca4ecd5664bb89ce91",
+    "queries/rev1_cq7_approved_blocks_with_violation.rq": "2c8473ff66e326641bce415ff02d31fe5b93334c84c71d954d933c74a846ac99",
+    "queries/rev1_cq8_feature_blocks_by_indicator.rq": "6214e64a43419c8cd7dbfce1bffa44133c63e004e02deed82bdf64d9894e8add",
+    "queries/rev1_cq9_datetime_literals_with_offset.rq": "3fdb8008ac4e7f47356abb541db1bc366daa63ac82895d873f28b54b9de93f2f",
+    "requirements-ontology.txt": "708f247b52f0f37b4a30f355dc423547098c354ae6f8ac20307475c39396694e",
+    "tests/test_ontology_rev1_contract.py": "daca29fbd69a5de4f59477d17f36dc843cbe86ebbfe3c1ed85dbacf091b48395"
+  },
+  "releaseTag": "v1.0.2-rev1"
+}

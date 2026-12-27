@@ -1,0 +1,9 @@
+PREFIX : <http://example.org/marketing-research-ontology#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+# CQ9: temporal convention check: dateTime literals carrying a zone offset are outside the contract
+SELECT ?subject ?property ?value WHERE {
+  ?subject ?property ?value .
+  FILTER(datatype(?value) = xsd:dateTime && REGEX(STR(?value), "(Z|[+-][0-9]{2}:[0-9]{2})$"))
+}
+ORDER BY ?subject ?property

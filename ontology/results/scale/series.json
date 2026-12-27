@@ -1,0 +1,225 @@
+{
+  "started": "2026-09-06T15:30:13+03:00",
+  "seed": 20260906,
+  "repeats": 3,
+  "timeout_s": 900,
+  "runs": [
+    {
+      "blocks": 100,
+      "planted": {
+        "invalidFor": 60,
+        "InapplicableMethod": 10,
+        "blocks": 100,
+        "horizons": 5,
+        "methods": 10,
+        "datasets": 10,
+        "individuals": 128
+      },
+      "repeats": [
+        {
+          "repeat": 0,
+          "exit_code": 0,
+          "consistent": "true",
+          "consistencyMillis": "315",
+          "precomputeMillis": "42",
+          "queryMillis": "38",
+          "logicalAxioms": "448",
+          "inferredAxioms": "635",
+          "observed_invalidFor": 60,
+          "observed_InapplicableMethod": 10,
+          "log": "runs/scale_100_r0/pellet.log",
+          "run_json": "runs/scale_100_r0/run.json",
+          "log_sha256": "ce9b97ebf194dd64683fd769af174ff037d2cec284e8b7c659e51c9b8b5846ee",
+          "inputSha256": "8615590ba6d3a04b4bf79a60129720d1010ade3a459bf11905d368bc4885197f"
+        },
+        {
+          "repeat": 1,
+          "exit_code": 0,
+          "consistent": "true",
+          "consistencyMillis": "271",
+          "precomputeMillis": "41",
+          "queryMillis": "38",
+          "logicalAxioms": "448",
+          "inferredAxioms": "635",
+          "observed_invalidFor": 60,
+          "observed_InapplicableMethod": 10,
+          "log": "runs/scale_100_r1/pellet.log",
+          "run_json": "runs/scale_100_r1/run.json",
+          "log_sha256": "51f827cd62701a52538bcd6daab3c646ecefa88b2c65f617392f7014e28d3c3b",
+          "inputSha256": "8615590ba6d3a04b4bf79a60129720d1010ade3a459bf11905d368bc4885197f"
+        },
+        {
+          "repeat": 2,
+          "exit_code": 0,
+          "consistent": "true",
+          "consistencyMillis": "333",
+          "precomputeMillis": "60",
+          "queryMillis": "47",
+          "logicalAxioms": "448",
+          "inferredAxioms": "635",
+          "observed_invalidFor": 60,
+          "observed_InapplicableMethod": 10,
+          "log": "runs/scale_100_r2/pellet.log",
+          "run_json": "runs/scale_100_r2/run.json",
+          "log_sha256": "65f7c5a07995bde682f857cf68e8e6aead407267879fe29e885f2907b69db963",
+          "inputSha256": "8615590ba6d3a04b4bf79a60129720d1010ade3a459bf11905d368bc4885197f"
+        }
+      ],
+      "median_consistencyMillis": 315,
+      "median_precomputeMillis": 42,
+      "median_queryMillis": 38,
+      "sanity_invalidFor_matches": true,
+      "sanity_inapplicable_matches": true,
+      "input_sha256": "8615590ba6d3a04b4bf79a60129720d1010ade3a459bf11905d368bc4885197f"
+    },
+    {
+      "blocks": 1000,
+      "planted": {
+        "invalidFor": 565,
+        "InapplicableMethod": 55,
+        "blocks": 1000,
+        "horizons": 50,
+        "methods": 100,
+        "datasets": 100,
+        "individuals": 1253
+      },
+      "repeats": [
+        {
+          "repeat": 0,
+          "exit_code": 0,
+          "consistent": "true",
+          "consistencyMillis": "798",
+          "precomputeMillis": "69",
+          "queryMillis": "204",
+          "logicalAxioms": "3820",
+          "inferredAxioms": "6171",
+          "observed_invalidFor": 565,
+          "observed_InapplicableMethod": 55,
+          "log": "runs/scale_1000_r0/pellet.log",
+          "run_json": "runs/scale_1000_r0/run.json",
+          "log_sha256": "78ee08df99b9c2335a8b6a13ae22cadb6c484f59b3f9a13b2d395a2d39c97195",
+          "inputSha256": "31431bc978a67cd19ed65581f6e14b8b4e9e94be50916f0b5b02772e52cf6df6"
+        },
+        {
+          "repeat": 1,
+          "exit_code": 0,
+          "consistent": "true",
+          "consistencyMillis": "870",
+          "precomputeMillis": "68",
+          "queryMillis": "223",
+          "logicalAxioms": "3820",
+          "inferredAxioms": "6171",
+          "observed_invalidFor": 565,
+          "observed_InapplicableMethod": 55,
+          "log": "runs/scale_1000_r1/pellet.log",
+          "run_json": "runs/scale_1000_r1/run.json",
+          "log_sha256": "92c692f5480c485a6a76520950028267f18052ae25607ddff5e5dcd3b857ebfd",
+          "inputSha256": "31431bc978a67cd19ed65581f6e14b8b4e9e94be50916f0b5b02772e52cf6df6"
+        },
+        {
+          "repeat": 2,
+          "exit_code": 0,
+          "consistent": "true",
+          "consistencyMillis": "809",
+          "precomputeMillis": "66",
+          "queryMillis": "177",
+          "logicalAxioms": "3820",
+          "inferredAxioms": "6171",
+          "observed_invalidFor": 565,
+          "observed_InapplicableMethod": 55,
+          "log": "runs/scale_1000_r2/pellet.log",
+          "run_json": "runs/scale_1000_r2/run.json",
+          "log_sha256": "ec19a8b54a7b59bdf7d089e5394574540ee6540b96793e9e3af58354d458cf7b",
+          "inputSha256": "31431bc978a67cd19ed65581f6e14b8b4e9e94be50916f0b5b02772e52cf6df6"
+        }
+      ],
+      "median_consistencyMillis": 809,
+      "median_precomputeMillis": 68,
+      "median_queryMillis": 204,
+      "sanity_invalidFor_matches": true,
+      "sanity_inapplicable_matches": true,
+      "input_sha256": "31431bc978a67cd19ed65581f6e14b8b4e9e94be50916f0b5b02772e52cf6df6"
+    },
+    {
+      "blocks": 10000,
+      "planted": {
+        "invalidFor": 5306,
+        "InapplicableMethod": 679,
+        "blocks": 10000,
+        "horizons": 500,
+        "methods": 1000,
+        "datasets": 1000,
+        "individuals": 12503
+      },
+      "repeats": [
+        {
+          "repeat": 0,
+          "exit_code": 0,
+          "consistent": "true",
+          "consistencyMillis": "10958",
+          "precomputeMillis": "158",
+          "queryMillis": "999",
+          "logicalAxioms": "37569",
+          "inferredAxioms": "61094",
+          "observed_invalidFor": 5306,
+          "observed_InapplicableMethod": 679,
+          "log": "runs/scale_10000_r0/pellet.log",
+          "run_json": "runs/scale_10000_r0/run.json",
+          "log_sha256": "7f189687d30c0790e8ac088a332728a3e4b0c0894be19f1508498182c0d1b683",
+          "inputSha256": "b4d1751541f0cb34d85ca29396b8a7596d37a80f1ed0fc7e4ae33fc5d6d53eb2"
+        },
+        {
+          "repeat": 1,
+          "exit_code": 0,
+          "consistent": "true",
+          "consistencyMillis": "10977",
+          "precomputeMillis": "144",
+          "queryMillis": "891",
+          "logicalAxioms": "37569",
+          "inferredAxioms": "61094",
+          "observed_invalidFor": 5306,
+          "observed_InapplicableMethod": 679,
+          "log": "runs/scale_10000_r1/pellet.log",
+          "run_json": "runs/scale_10000_r1/run.json",
+          "log_sha256": "16b424e42861ec4fa678596ebe3706f2ff9f1c287e69e6b8b22c626420b7d4f4",
+          "inputSha256": "b4d1751541f0cb34d85ca29396b8a7596d37a80f1ed0fc7e4ae33fc5d6d53eb2"
+        },
+        {
+          "repeat": 2,
+          "exit_code": 0,
+          "consistent": "true",
+          "consistencyMillis": "9768",
+          "precomputeMillis": "153",
+          "queryMillis": "1231",
+          "logicalAxioms": "37569",
+          "inferredAxioms": "61094",
+          "observed_invalidFor": 5306,
+          "observed_InapplicableMethod": 679,
+          "log": "runs/scale_10000_r2/pellet.log",
+          "run_json": "runs/scale_10000_r2/run.json",
+          "log_sha256": "81d827464c1031f392d5e4262af89df6668b3c50233ec10ee3cf54c4df87d3dc",
+          "inputSha256": "b4d1751541f0cb34d85ca29396b8a7596d37a80f1ed0fc7e4ae33fc5d6d53eb2"
+        }
+      ],
+      "median_consistencyMillis": 10958,
+      "median_precomputeMillis": 153,
+      "median_queryMillis": 999,
+      "sanity_invalidFor_matches": true,
+      "sanity_inapplicable_matches": true,
+      "input_sha256": "b4d1751541f0cb34d85ca29396b8a7596d37a80f1ed0fc7e4ae33fc5d6d53eb2"
+    }
+  ],
+  "environment": {
+    "platform": "Windows-10-10.0.19045-SP0",
+    "machine": "AMD64",
+    "cpu_count": 8,
+    "python": "3.12.10",
+    "generator_sha256": "db0025328a455a6ac296904924f02209bd29ff704fc97f2f0606e817c678a892"
+  },
+  "measured_phases": {
+    "consistencyMillis": "createReasoner + isConsistent",
+    "precomputeMillis": "class hierarchy, class assertions, object property assertions",
+    "queryMillis": "getTypes/getObjectPropertyValues for all local individuals"
+  },
+  "evidence": "per-repeat pellet.log and run.json under runs/; synthetic inputs regenerated from seed (verify with --verify-inputs); inferred.owl not kept"
+}

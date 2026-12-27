@@ -1,0 +1,664 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://example.org/marketing-research-ontology/inferred#"
+     xml:base="http://example.org/marketing-research-ontology/inferred"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:marketing-research-ontology="http://example.org/marketing-research-ontology#">
+    <owl:Ontology rdf:about="http://example.org/marketing-research-ontology/inferred"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#InapplicableMethod -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#InapplicableMethod"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#affects -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#affects"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#appliesTo -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#appliesTo"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#derivedFrom -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#derivedFrom"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#hasGoal -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#hasGoal"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#hasGranularity -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#hasGranularity"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#hasMinGranularity -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#hasMinGranularity"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#implements -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#implements"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#justifies -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#justifies"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#materializes -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#materializes"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#measures -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#measures"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#operationalizedBy -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#operationalizedBy"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#tests -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#tests"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#hasCutoffTime -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/marketing-research-ontology#hasCutoffTime"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#hasRank -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/marketing-research-ontology#hasRank"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#hasTimeLowerBound -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/marketing-research-ontology#hasTimeLowerBound"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#hasTimeUpperBound -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/marketing-research-ontology#hasTimeUpperBound"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#hasUnit -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/marketing-research-ontology#hasUnit"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#hasWindowDays -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/marketing-research-ontology#hasWindowDays"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#Action -->
+
+    <owl:Class rdf:about="http://example.org/marketing-research-ontology#Action"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#BuyerPersona -->
+
+    <owl:Class rdf:about="http://example.org/marketing-research-ontology#BuyerPersona"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#Campaign -->
+
+    <owl:Class rdf:about="http://example.org/marketing-research-ontology#Campaign"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#Channel -->
+
+    <owl:Class rdf:about="http://example.org/marketing-research-ontology#Channel"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#CustomerSegment -->
+
+    <owl:Class rdf:about="http://example.org/marketing-research-ontology#CustomerSegment"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#DataSource -->
+
+    <owl:Class rdf:about="http://example.org/marketing-research-ontology#DataSource"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#Dataset -->
+
+    <owl:Class rdf:about="http://example.org/marketing-research-ontology#Dataset"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#Decision -->
+
+    <owl:Class rdf:about="http://example.org/marketing-research-ontology#Decision"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#Factor -->
+
+    <owl:Class rdf:about="http://example.org/marketing-research-ontology#Factor"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#ForecastHorizon -->
+
+    <owl:Class rdf:about="http://example.org/marketing-research-ontology#ForecastHorizon"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#Hypothesis -->
+
+    <owl:Class rdf:about="http://example.org/marketing-research-ontology#Hypothesis"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#Indicator -->
+
+    <owl:Class rdf:about="http://example.org/marketing-research-ontology#Indicator"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#Insight -->
+
+    <owl:Class rdf:about="http://example.org/marketing-research-ontology#Insight"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#InvalidFeature -->
+
+    <owl:Class rdf:about="http://example.org/marketing-research-ontology#InvalidFeature"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#JEPAFeatureBlock -->
+
+    <owl:Class rdf:about="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#KPI -->
+
+    <owl:Class rdf:about="http://example.org/marketing-research-ontology#KPI"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#Method -->
+
+    <owl:Class rdf:about="http://example.org/marketing-research-ontology#Method"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#Product -->
+
+    <owl:Class rdf:about="http://example.org/marketing-research-ontology#Product"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#ResearchGoal -->
+
+    <owl:Class rdf:about="http://example.org/marketing-research-ontology#ResearchGoal"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#ResearchProject -->
+
+    <owl:Class rdf:about="http://example.org/marketing-research-ontology#ResearchProject"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#TimeGranularity -->
+
+    <owl:Class rdf:about="http://example.org/marketing-research-ontology#TimeGranularity"/>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#ValidFeature -->
+
+    <owl:Class rdf:about="http://example.org/marketing-research-ontology#ValidFeature"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#Action_RunTargetedCampaign -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#Action_RunTargetedCampaign">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Action"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#BudgetLevel -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#BudgetLevel">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Factor"/>
+        <marketing-research-ontology:affects rdf:resource="http://example.org/marketing-research-ontology#KPI_Profitability"/>
+        <marketing-research-ontology:affects rdf:resource="http://example.org/marketing-research-ontology#KPI_SalesVolume"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#CRM_Loyalty_DB -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#CRM_Loyalty_DB">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#DataSource"/>
+        <marketing-research-ontology:materializes rdf:resource="http://example.org/marketing-research-ontology#DS_Trans_Daily"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#Camp_TypeB_Jan -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#Camp_TypeB_Jan">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Campaign"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#CampaignBudget -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#CampaignBudget">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Indicator"/>
+        <marketing-research-ontology:derivedFrom rdf:resource="http://example.org/marketing-research-ontology#DS_Trans_Daily"/>
+        <marketing-research-ontology:measures rdf:resource="http://example.org/marketing-research-ontology#BudgetLevel"/>
+        <marketing-research-ontology:hasUnit>monetary_value</marketing-research-ontology:hasUnit>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#Channel_Web -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#Channel_Web">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Channel"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#CompetitorPrice -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#CompetitorPrice">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Indicator"/>
+        <marketing-research-ontology:derivedFrom rdf:resource="http://example.org/marketing-research-ontology#DS_Trans_Daily"/>
+        <marketing-research-ontology:measures rdf:resource="http://example.org/marketing-research-ontology#PriceAttractiveness"/>
+        <marketing-research-ontology:hasUnit>monetary_value</marketing-research-ontology:hasUnit>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#CouponRedemptionRate -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#CouponRedemptionRate">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Indicator"/>
+        <marketing-research-ontology:derivedFrom rdf:resource="http://example.org/marketing-research-ontology#DS_Trans_Daily"/>
+        <marketing-research-ontology:measures rdf:resource="http://example.org/marketing-research-ontology#Loyalty"/>
+        <marketing-research-ontology:hasUnit>ratio</marketing-research-ontology:hasUnit>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#DS_Survey_Monthly -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#DS_Survey_Monthly">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Dataset"/>
+        <marketing-research-ontology:hasGranularity rdf:resource="http://example.org/marketing-research-ontology#month"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#DS_Trans_Daily -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#DS_Trans_Daily">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Dataset"/>
+        <marketing-research-ontology:hasGranularity rdf:resource="http://example.org/marketing-research-ontology#day"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#Decision_TargetedPromoIncrease -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#Decision_TargetedPromoIncrease">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Decision"/>
+        <marketing-research-ontology:implements rdf:resource="http://example.org/marketing-research-ontology#Action_RunTargetedCampaign"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#ERP_Sales_DB -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#ERP_Sales_DB">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#DataSource"/>
+        <marketing-research-ontology:materializes rdf:resource="http://example.org/marketing-research-ontology#DS_Trans_Daily"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#FCM_Adaptive -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#FCM_Adaptive">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Method"/>
+        <marketing-research-ontology:appliesTo rdf:resource="http://example.org/marketing-research-ontology#DS_Trans_Daily"/>
+        <marketing-research-ontology:hasMinGranularity rdf:resource="http://example.org/marketing-research-ontology#week"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#ForecastHorizon_2021_01_31 -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#ForecastHorizon_2021_01_31">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#ForecastHorizon"/>
+        <marketing-research-ontology:hasCutoffTime rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-01-31T23:59:59</marketing-research-ontology:hasCutoffTime>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#Household_1042 -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#Household_1042">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#BuyerPersona"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#Hypothesis_H1 -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#Hypothesis_H1">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Hypothesis"/>
+        <marketing-research-ontology:operationalizedBy rdf:resource="http://example.org/marketing-research-ontology#SalesAmount"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#Insight_PromoSalesImpact -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#Insight_PromoSalesImpact">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Insight"/>
+        <marketing-research-ontology:justifies rdf:resource="http://example.org/marketing-research-ontology#Decision_TargetedPromoIncrease"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#JEPA_Weekly -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#JEPA_Weekly">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Method"/>
+        <marketing-research-ontology:InapplicableMethod rdf:resource="http://example.org/marketing-research-ontology#DS_Survey_Monthly"/>
+        <marketing-research-ontology:appliesTo rdf:resource="http://example.org/marketing-research-ontology#DS_Survey_Monthly"/>
+        <marketing-research-ontology:appliesTo rdf:resource="http://example.org/marketing-research-ontology#DS_Trans_Daily"/>
+        <marketing-research-ontology:hasMinGranularity rdf:resource="http://example.org/marketing-research-ontology#week"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#KPI_Profitability -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#KPI_Profitability">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#KPI"/>
+        <marketing-research-ontology:hasUnit>ratio</marketing-research-ontology:hasUnit>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#KPI_SalesVolume -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#KPI_SalesVolume">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#KPI"/>
+        <marketing-research-ontology:hasUnit>monetary_value</marketing-research-ontology:hasUnit>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#Loyalty -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#Loyalty">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Factor"/>
+        <marketing-research-ontology:affects rdf:resource="http://example.org/marketing-research-ontology#KPI_SalesVolume"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#PriceAttractiveness -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#PriceAttractiveness">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Factor"/>
+        <marketing-research-ontology:affects rdf:resource="http://example.org/marketing-research-ontology#KPI_SalesVolume"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#Prod_4721 -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#Prod_4721">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Product"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#ResearchGoal_ExplainSalesVolume -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#ResearchGoal_ExplainSalesVolume">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#ResearchGoal"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#ResearchProject_RetailMarketing_Study -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#ResearchProject_RetailMarketing_Study">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#ResearchProject"/>
+        <marketing-research-ontology:hasGoal rdf:resource="http://example.org/marketing-research-ontology#ResearchGoal_ExplainSalesVolume"/>
+        <marketing-research-ontology:tests rdf:resource="http://example.org/marketing-research-ontology#Hypothesis_H1"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#SalesAmount -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#SalesAmount">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Indicator"/>
+        <marketing-research-ontology:derivedFrom rdf:resource="http://example.org/marketing-research-ontology#DS_Trans_Daily"/>
+        <marketing-research-ontology:hasUnit>monetary_value</marketing-research-ontology:hasUnit>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#Segment_HighIncome -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#Segment_HighIncome">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#CustomerSegment"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#block_c14 -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#block_c14">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#ValidFeature"/>
+        <marketing-research-ontology:hasTimeLowerBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-01-08T00:00:00</marketing-research-ontology:hasTimeLowerBound>
+        <marketing-research-ontology:hasTimeUpperBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-01-21T23:59:59</marketing-research-ontology:hasTimeUpperBound>
+        <marketing-research-ontology:hasWindowDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</marketing-research-ontology:hasWindowDays>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#block_d7 -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#block_d7">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#ValidFeature"/>
+        <marketing-research-ontology:hasTimeLowerBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-01-08T00:00:00</marketing-research-ontology:hasTimeLowerBound>
+        <marketing-research-ontology:hasTimeUpperBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-01-14T23:59:59</marketing-research-ontology:hasTimeUpperBound>
+        <marketing-research-ontology:hasWindowDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</marketing-research-ontology:hasWindowDays>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#block_future_budget -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#block_future_budget">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#InvalidFeature"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+        <marketing-research-ontology:hasTimeLowerBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-02-01T00:00:00</marketing-research-ontology:hasTimeLowerBound>
+        <marketing-research-ontology:hasTimeUpperBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-02-07T23:59:59</marketing-research-ontology:hasTimeUpperBound>
+        <marketing-research-ontology:hasWindowDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</marketing-research-ontology:hasWindowDays>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#block_w4 -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#block_w4">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#ValidFeature"/>
+        <marketing-research-ontology:hasTimeLowerBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-01-01T00:00:00</marketing-research-ontology:hasTimeLowerBound>
+        <marketing-research-ontology:hasTimeUpperBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-01-28T23:59:59</marketing-research-ontology:hasTimeUpperBound>
+        <marketing-research-ontology:hasWindowDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">30</marketing-research-ontology:hasWindowDays>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#day -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#day">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#TimeGranularity"/>
+        <marketing-research-ontology:hasRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</marketing-research-ontology:hasRank>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#month -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#month">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#TimeGranularity"/>
+        <marketing-research-ontology:hasRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</marketing-research-ontology:hasRank>
+    </owl:Thing>
+    
+
+
+    <!-- http://example.org/marketing-research-ontology#week -->
+
+    <owl:Thing rdf:about="http://example.org/marketing-research-ontology#week">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://example.org/marketing-research-ontology#TimeGranularity"/>
+        <marketing-research-ontology:hasRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</marketing-research-ontology:hasRank>
+    </owl:Thing>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.25.2023-02-15T19:15:49Z) https://github.com/owlcs/owlapi -->
+

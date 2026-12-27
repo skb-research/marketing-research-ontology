@@ -1,0 +1,200 @@
+# started=2026-09-06T19:41:49+03:00
+# command=<jdk>/bin/java.exe -Dlogback.configurationFile=<project>\temp\pellet-runtime\logback.xml -cp <project>\temp\pellet-runtime\build;<protege>\bundles\owlapi-osgidistribution.jar;<protege>\bundles\guava.jar;<protege>\bundles\slf4j-api.jar;<protege>\bundles\logback-classic.jar;<protege>\bundles\logback-core.jar;<protege>\bundles\jsr305.jar;<protege>\bundles\org.apache.servicemix.bundles.javax-inject.jar;<protege>\bundles\org.apache.servicemix.bundles.aopalliance.jar;<protege>\bundles\commons-io.jar;<project>\temp\pellet-runtime\owlapi-lib\caffeine-2.9.3.jar;<project>\temp\pellet-runtime\owlapi-lib\commons-codec-1.15.jar;<project>\temp\pellet-runtime\owlapi-lib\commons-io-2.11.0.jar;<project>\temp\pellet-runtime\owlapi-lib\commons-logging-1.2.jar;<project>\temp\pellet-runtime\owlapi-lib\hppcrt-0.7.5.jar;<project>\temp\pellet-runtime\owlapi-lib\httpclient-4.5.13.jar;<project>\temp\pellet-runtime\owlapi-lib\httpclient-cache-4.5.13.jar;<project>\temp\pellet-runtime\owlapi-lib\httpcore-4.4.5.jar;<project>\temp\pellet-runtime\owlapi-lib\jackson-annotations-2.12.6.jar;<project>\temp\pellet-runtime\owlapi-lib\jackson-core-2.12.6.jar;<project>\temp\pellet-runtime\owlapi-lib\jackson-databind-2.12.6.1.jar;<project>\temp\pellet-runtime\owlapi-lib\jsonld-java-0.12.0.jar;<project>\temp\pellet-runtime\owlapi-lib\jsr305-3.0.1.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-model-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-model-api-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-model-vocabulary-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-api-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-binary-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-datatypes-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-jsonld-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-languages-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-n3-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-nquads-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-ntriples-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-rdfjson-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-rdfxml-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-trig-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-trix-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-turtle-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-util-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\xz-1.6.jar;<project>\temp\pellet-runtime\pellet-lib\aterm-java-1.6.jar;<project>\temp\pellet-runtime\pellet-lib\jaxb-api.jar;<project>\temp\pellet-runtime\pellet-lib\jgrapht-jdk1.5.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-core.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-datatypes.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-el.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-modularity.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-owlapiv3.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-query.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-rules.jar;<project>\temp\pellet-runtime\pellet-lib\relaxngDatatype.jar;<project>\temp\pellet-runtime\pellet-lib\xsdlib.jar RunPelletCheck <project>\ontology\marketing_research_ontology_rev1_cases.owl <project>\ontology\results\rev1_cases\inferred.owl
+# javac=<jdk>/bin/javac.exe
+# pelletPluginSha256=eece39453d69ee12c23bb463882dff72471869a7bcb6374f89d992b82d044f25
+# owlapiBundleSha256=79ddc9a912e2921e16de56901db51685e54770533250a1317ecf07b25e473630
+# exitCode=0
+input=<project>\ontology\marketing_research_ontology_rev1_cases.owl
+inputSha256=0d053e7aee83f9865ceb9fbea5a1050a2cc1bda4637b8c914f3e26c1c8da6f35
+ontologyIRI=Optional.of(http://example.org/marketing-research-ontology/rev1-cases)
+versionIRI=Optional.of(http://example.org/marketing-research-ontology/rev1-cases/rev1)
+javaVersion=21.0.11 (Eclipse Adoptium)
+owlapiVersion=4.5.25.2023-02-15T19:15:49Z
+pelletVersion=2.3.0
+swrlRules=2
+logicalAxioms=270
+localIndividuals=71
+reasonerName=Pellet 2.3.0
+consistent=true
+consistencyMillis=225
+precomputeMillis=41
+unsatisfiableClasses=0
+queryMillis=36
+prop blk_after invalidFor H_late
+prop blk_after usedForHorizon H_late
+prop blk_after_1s invalidFor H_late
+prop blk_after_1s usedForHorizon H_late
+prop blk_approved_leak invalidFor H_late
+prop blk_approved_leak usedForHorizon H_late
+prop blk_before usedForHorizon H_late
+prop blk_equal usedForHorizon H_late
+prop blk_horizon_nocutoff usedForHorizon H_nocutoff
+prop blk_late_only usedForHorizon H_late
+prop blk_no_upper usedForHorizon H_late
+prop blk_offset_literal invalidFor H_late
+prop blk_offset_literal usedForHorizon H_late
+prop blk_two_contexts invalidFor H_early
+prop blk_two_contexts usedForHorizon H_early
+prop blk_two_contexts usedForHorizon H_late
+prop dec_full evaluatedBy kpi_case
+prop dec_full implements act_case
+prop dec_mismatch_dataset evaluatedBy kpi_case
+prop dec_mismatch_dataset implements act_case
+prop dec_mismatch_kpi evaluatedBy kpi_other
+prop dec_mismatch_kpi implements act_case
+prop dec_no_action evaluatedBy kpi_case
+prop dec_no_dataset evaluatedBy kpi_case
+prop dec_no_dataset implements act_case
+prop dec_no_hypothesis evaluatedBy kpi_case
+prop dec_no_hypothesis implements act_case
+prop dec_no_insight evaluatedBy kpi_case
+prop dec_no_insight implements act_case
+prop dec_no_kpi implements act_case
+prop dec_no_method evaluatedBy kpi_case
+prop dec_no_method implements act_case
+prop dec_no_source evaluatedBy kpi_case
+prop dec_no_source implements act_case
+prop ds_day hasGranularity g_day
+prop ds_month hasGranularity g_month
+prop ds_norank hasGranularity g_norank
+prop ds_week hasGranularity g_week
+prop ds_week2 hasGranularity g_week2
+prop fac_case affects kpi_case
+prop hyp_case operationalizedBy ind_case
+prop hyp_nosource operationalizedBy ind_nosource
+prop ind_case derivedFrom ds_case
+prop ind_case measures fac_case
+prop ind_nosource derivedFrom ds_nosource
+prop ind_nosource measures fac_case
+prop ins_full addresses hyp_case
+prop ins_full justifies dec_full
+prop ins_full producedBy m_case
+prop ins_mismatch_ds addresses hyp_case
+prop ins_mismatch_ds justifies dec_mismatch_dataset
+prop ins_mismatch_ds producedBy m_other
+prop ins_mismatch_kpi addresses hyp_case
+prop ins_mismatch_kpi justifies dec_mismatch_kpi
+prop ins_mismatch_kpi producedBy m_case
+prop ins_no_action addresses hyp_case
+prop ins_no_action justifies dec_no_action
+prop ins_no_action producedBy m_case
+prop ins_no_dataset addresses hyp_case
+prop ins_no_dataset justifies dec_no_dataset
+prop ins_no_dataset producedBy m_no_dataset
+prop ins_no_hypothesis justifies dec_no_hypothesis
+prop ins_no_hypothesis producedBy m_case
+prop ins_no_kpi addresses hyp_case
+prop ins_no_kpi justifies dec_no_kpi
+prop ins_no_kpi producedBy m_case
+prop ins_no_method addresses hyp_case
+prop ins_no_method justifies dec_no_method
+prop ins_no_source addresses hyp_nosource
+prop ins_no_source justifies dec_no_source
+prop ins_no_source producedBy m_nosource
+prop m_case appliesTo ds_case
+prop m_month_on_week appliesTo ds_week
+prop m_month_on_week hasMinGranularity g_month
+prop m_nomin_on_month appliesTo ds_month
+prop m_nosource appliesTo ds_nosource
+prop m_other appliesTo ds_other
+prop m_week_no_applies hasMinGranularity g_week
+prop m_week_on_day appliesTo ds_day
+prop m_week_on_day hasMinGranularity g_week
+prop m_week_on_month InapplicableMethod ds_month
+prop m_week_on_month appliesTo ds_month
+prop m_week_on_month hasMinGranularity g_week
+prop m_week_on_nogran appliesTo ds_nogran
+prop m_week_on_nogran hasMinGranularity g_week
+prop m_week_on_norank appliesTo ds_norank
+prop m_week_on_norank hasMinGranularity g_week
+prop m_week_on_week appliesTo ds_week
+prop m_week_on_week hasMinGranularity g_week
+prop m_week_on_week2 appliesTo ds_week2
+prop m_week_on_week2 hasMinGranularity g_week
+prop m_week_two_ds InapplicableMethod ds_month
+prop m_week_two_ds appliesTo ds_day
+prop m_week_two_ds appliesTo ds_month
+prop m_week_two_ds hasMinGranularity g_week
+prop src_case materializes ds_case
+prop src_other materializes ds_other
+type H_early ForecastHorizon
+type H_late ForecastHorizon
+type H_nocutoff ForecastHorizon
+type act_case Action
+type blk_after InvalidFeature
+type blk_after JEPAFeatureBlock
+type blk_after_1s InvalidFeature
+type blk_after_1s JEPAFeatureBlock
+type blk_approved_leak InvalidFeature
+type blk_approved_leak JEPAFeatureBlock
+type blk_approved_leak ValidFeature
+type blk_before JEPAFeatureBlock
+type blk_equal JEPAFeatureBlock
+type blk_horizon_nocutoff JEPAFeatureBlock
+type blk_late_only JEPAFeatureBlock
+type blk_no_horizon JEPAFeatureBlock
+type blk_no_upper JEPAFeatureBlock
+type blk_offset_literal InvalidFeature
+type blk_offset_literal JEPAFeatureBlock
+type blk_two_contexts InvalidFeature
+type blk_two_contexts JEPAFeatureBlock
+type dec_full Decision
+type dec_mismatch_dataset Decision
+type dec_mismatch_kpi Decision
+type dec_no_action Decision
+type dec_no_dataset Decision
+type dec_no_hypothesis Decision
+type dec_no_insight Decision
+type dec_no_kpi Decision
+type dec_no_method Decision
+type dec_no_source Decision
+type ds_case Dataset
+type ds_day Dataset
+type ds_month Dataset
+type ds_nogran Dataset
+type ds_norank Dataset
+type ds_nosource Dataset
+type ds_other Dataset
+type ds_week Dataset
+type ds_week2 Dataset
+type fac_case Factor
+type g_day TimeGranularity
+type g_month TimeGranularity
+type g_norank TimeGranularity
+type g_week TimeGranularity
+type g_week2 TimeGranularity
+type hyp_case Hypothesis
+type hyp_nosource Hypothesis
+type ind_case Indicator
+type ind_nosource Indicator
+type ins_full Insight
+type ins_mismatch_ds Insight
+type ins_mismatch_kpi Insight
+type ins_no_action Insight
+type ins_no_dataset Insight
+type ins_no_hypothesis Insight
+type ins_no_kpi Insight
+type ins_no_method Insight
+type ins_no_source Insight
+type kpi_case KPI
+type kpi_other KPI
+type m_case Method
+type m_month_on_week Method
+type m_no_dataset Method
+type m_nomin_on_month Method
+type m_nosource Method
+type m_other Method
+type m_week_no_applies Method
+type m_week_on_day Method
+type m_week_on_month Method
+type m_week_on_nogran Method
+type m_week_on_norank Method
+type m_week_on_week Method
+type m_week_on_week2 Method
+type m_week_two_ds Method
+type src_case DataSource
+type src_other DataSource
+inferredAxioms=284
+inferredOutput=<project>\ontology\results\rev1_cases\inferred.owl
+result=OK
+

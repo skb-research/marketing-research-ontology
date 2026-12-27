@@ -1,0 +1,9 @@
+PREFIX : <http://example.org/marketing-research-ontology#>
+
+# CQ1: data sources used to test hypothesis H1
+SELECT DISTINCT ?source WHERE {
+  :Hypothesis_H1 :operationalizedBy ?indicator .
+  ?indicator :derivedFrom ?dataset .
+  ?source :materializes ?dataset .
+}
+ORDER BY ?source

@@ -1,0 +1,799 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xml:base="http://example.org/marketing-research-ontology"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+  xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+  xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
+  xmlns:mr="http://example.org/marketing-research-ontology#">
+  <owl:Ontology rdf:about="http://example.org/marketing-research-ontology">
+    <rdfs:label>Marketing Research Ontology MVP-23</rdfs:label>
+    <rdfs:comment>OWL MVP generated from PRD-23 and functional specification for Protégé 5.6.1.</rdfs:comment>
+    <owl:versionInfo>mvp-23</owl:versionInfo>
+  </owl:Ontology>
+
+  <owl:AnnotationProperty rdf:about="http://example.org/marketing-research-ontology#hasFCMConcept">
+    <rdfs:comment>map_NCC: Indicator/Factor/KPI -&gt; FCM concept</rdfs:comment>
+  </owl:AnnotationProperty>
+
+  <owl:AnnotationProperty rdf:about="http://example.org/marketing-research-ontology#generatesFeatureBlock">
+    <rdfs:comment>map_JEPA: Indicator -&gt; JEPAFeatureBlock</rdfs:comment>
+  </owl:AnnotationProperty>
+
+  <owl:AnnotationProperty rdf:about="http://example.org/marketing-research-ontology#sourceDocument">
+    <rdfs:comment>source document or requirement reference</rdfs:comment>
+  </owl:AnnotationProperty>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#ResearchProject">
+    <rdfs:label>ResearchProject</rdfs:label>
+    <rdfs:comment>исследовательский layer: контейнер исследования.</rdfs:comment>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#6</mr:sourceDocument>
+    <rdfs:subClassOf>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://example.org/marketing-research-ontology#hasGoal"/>
+        <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+        <owl:onClass rdf:resource="http://example.org/marketing-research-ontology#ResearchGoal"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#ResearchGoal">
+    <rdfs:label>ResearchGoal</rdfs:label>
+    <rdfs:comment>исследовательский layer: цель исследования.</rdfs:comment>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#6</mr:sourceDocument>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#Hypothesis">
+    <rdfs:label>Hypothesis</rdfs:label>
+    <rdfs:comment>исследовательский layer: проверяемое утверждение.</rdfs:comment>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#6</mr:sourceDocument>
+    <rdfs:subClassOf>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://example.org/marketing-research-ontology#operationalizedBy"/>
+        <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+        <owl:onClass rdf:resource="http://example.org/marketing-research-ontology#Indicator"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#DataSource">
+    <rdfs:label>DataSource</rdfs:label>
+    <rdfs:comment>данные layer: источник наблюдений.</rdfs:comment>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#6</mr:sourceDocument>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#Dataset">
+    <rdfs:label>Dataset</rdfs:label>
+    <rdfs:comment>данные layer: подготовленный набор данных.</rdfs:comment>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#6</mr:sourceDocument>
+    <rdfs:subClassOf>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://example.org/marketing-research-ontology#hasGranularity"/>
+        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+        <owl:onClass rdf:resource="http://example.org/marketing-research-ontology#TimeGranularity"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#Indicator">
+    <rdfs:label>Indicator</rdfs:label>
+    <rdfs:comment>данные layer: измеряемая переменная.</rdfs:comment>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#6</mr:sourceDocument>
+    <rdfs:subClassOf>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://example.org/marketing-research-ontology#derivedFrom"/>
+        <owl:someValuesFrom rdf:resource="http://example.org/marketing-research-ontology#Dataset"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+    <rdfs:subClassOf>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://example.org/marketing-research-ontology#measures"/>
+        <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+        <owl:onClass rdf:resource="http://example.org/marketing-research-ontology#Factor"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#Factor">
+    <rdfs:label>Factor</rdfs:label>
+    <rdfs:comment>аналитический layer: причинный или объясняющий фактор.</rdfs:comment>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#6</mr:sourceDocument>
+    <rdfs:subClassOf>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://example.org/marketing-research-ontology#affects"/>
+        <owl:someValuesFrom rdf:resource="http://example.org/marketing-research-ontology#KPI"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#KPI">
+    <rdfs:label>KPI</rdfs:label>
+    <rdfs:comment>управленческий layer: ключевой показатель эффективности.</rdfs:comment>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#6</mr:sourceDocument>
+    <rdfs:subClassOf>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://example.org/marketing-research-ontology#hasUnit"/>
+        <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#Method">
+    <rdfs:label>Method</rdfs:label>
+    <rdfs:comment>аналитический layer: аналитическая процедура или модель.</rdfs:comment>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#6</mr:sourceDocument>
+    <rdfs:subClassOf>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://example.org/marketing-research-ontology#hasMinGranularity"/>
+        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+        <owl:onClass rdf:resource="http://example.org/marketing-research-ontology#TimeGranularity"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#Insight">
+    <rdfs:label>Insight</rdfs:label>
+    <rdfs:comment>аналитический layer: аналитический вывод.</rdfs:comment>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#6</mr:sourceDocument>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#Decision">
+    <rdfs:label>Decision</rdfs:label>
+    <rdfs:comment>управленческий layer: управленческое решение.</rdfs:comment>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#6</mr:sourceDocument>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#BuyerPersona">
+    <rdfs:label>BuyerPersona</rdfs:label>
+    <rdfs:comment>предметный layer: формализованный профиль клиента.</rdfs:comment>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#6</mr:sourceDocument>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#ValidFeature">
+    <rdfs:label>ValidFeature</rdfs:label>
+    <rdfs:comment>аналитический layer: корректный признаковый блок.</rdfs:comment>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#6</mr:sourceDocument>
+    <rdfs:subClassOf rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+    <owl:disjointWith rdf:resource="http://example.org/marketing-research-ontology#InvalidFeature"/>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#InvalidFeature">
+    <rdfs:label>InvalidFeature</rdfs:label>
+    <rdfs:comment>аналитический layer: некорректный признаковый блок.</rdfs:comment>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#6</mr:sourceDocument>
+    <rdfs:subClassOf rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#TimeInterval">
+    <rdfs:label>TimeInterval</rdfs:label>
+    <rdfs:comment>данные layer: длительность временного окна.</rdfs:comment>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#6</mr:sourceDocument>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#TimeGranularity">
+    <rdfs:label>TimeGranularity</rdfs:label>
+    <rdfs:comment>данные layer: уровень временной детализации.</rdfs:comment>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#6</mr:sourceDocument>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#ForecastHorizon">
+    <rdfs:label>ForecastHorizon</rdfs:label>
+    <rdfs:comment>данные layer: горизонт прогноза и cutoff.</rdfs:comment>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#6</mr:sourceDocument>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#Action">
+    <rdfs:label>Action</rdfs:label>
+    <rdfs:comment>управленческий layer: действие, реализующее решение.</rdfs:comment>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#6</mr:sourceDocument>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#Campaign">
+    <rdfs:label>Campaign</rdfs:label>
+    <rdfs:comment>предметный layer: маркетинговая кампания.</rdfs:comment>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#6</mr:sourceDocument>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#CustomerSegment">
+    <rdfs:label>CustomerSegment</rdfs:label>
+    <rdfs:comment>предметный layer: сегмент клиентов.</rdfs:comment>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#6</mr:sourceDocument>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#Product">
+    <rdfs:label>Product</rdfs:label>
+    <rdfs:comment>предметный layer: товар или товарная категория.</rdfs:comment>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#6</mr:sourceDocument>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#Channel">
+    <rdfs:label>Channel</rdfs:label>
+    <rdfs:comment>предметный layer: канал взаимодействия.</rdfs:comment>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#6</mr:sourceDocument>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://example.org/marketing-research-ontology#JEPAFeatureBlock">
+    <rdfs:label>JEPAFeatureBlock</rdfs:label>
+    <rdfs:label>FeatureBlock</rdfs:label>
+    <rdfs:comment>аналитический layer: блок признаков для JEPA.</rdfs:comment>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#6</mr:sourceDocument>
+    <rdfs:subClassOf>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://example.org/marketing-research-ontology#hasTimeUpperBound"/>
+        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+        <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+  </owl:Class>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#hasGoal">
+    <rdfs:label>hasGoal</rdfs:label>
+    <rdfs:comment>проект имеет цель.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#ResearchProject"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#ResearchGoal"/>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#7</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#tests">
+    <rdfs:label>tests</rdfs:label>
+    <rdfs:comment>проект проверяет гипотезу.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#ResearchProject"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#Hypothesis"/>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#7</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#materializes">
+    <rdfs:label>materializes</rdfs:label>
+    <rdfs:comment>источник материализуется в набор данных.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#DataSource"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#Dataset"/>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#7</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#derivedFrom">
+    <rdfs:label>derivedFrom</rdfs:label>
+    <rdfs:comment>индикатор получен из набора данных.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#Indicator"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#Dataset"/>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#7</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#operationalizedBy">
+    <rdfs:label>operationalizedBy</rdfs:label>
+    <rdfs:comment>гипотеза операционализируется индикатором.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#Hypothesis"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#Indicator"/>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#7</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#measures">
+    <rdfs:label>measures</rdfs:label>
+    <rdfs:comment>индикатор измеряет фактор.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#Indicator"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#Factor"/>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#7</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#affects">
+    <rdfs:label>affects</rdfs:label>
+    <rdfs:comment>фактор влияет на KPI.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#Factor"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#KPI"/>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#7</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#appliesTo">
+    <rdfs:label>appliesTo</rdfs:label>
+    <rdfs:comment>метод применяется к набору данных.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#Method"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#Dataset"/>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#7</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#hasGranularity">
+    <rdfs:label>hasGranularity</rdfs:label>
+    <rdfs:comment>датасет имеет гранулярность.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#Dataset"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#TimeGranularity"/>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#7</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#hasMinGranularity">
+    <rdfs:label>hasMinGranularity</rdfs:label>
+    <rdfs:comment>метод требует минимальную гранулярность.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#Method"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#TimeGranularity"/>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#7</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#justifies">
+    <rdfs:label>justifies</rdfs:label>
+    <rdfs:comment>вывод обосновывает решение.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#Insight"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#Decision"/>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#7</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#implements">
+    <rdfs:label>implements</rdfs:label>
+    <rdfs:comment>решение реализуется действием.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#Decision"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#Action"/>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#7</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://example.org/marketing-research-ontology#InapplicableMethod">
+    <rdfs:label>InapplicableMethod</rdfs:label>
+    <rdfs:comment>выводимое отношение неприменимости метода к набору данных.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#Method"/>
+    <rdfs:range rdf:resource="http://example.org/marketing-research-ontology#Dataset"/>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#7</mr:sourceDocument>
+  </owl:ObjectProperty>
+
+  <owl:DatatypeProperty rdf:about="http://example.org/marketing-research-ontology#hasRank">
+    <rdfs:label>hasRank</rdfs:label>
+    <rdfs:comment>ранг гранулярности.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#TimeGranularity"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#8</mr:sourceDocument>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://example.org/marketing-research-ontology#hasTimeUpperBound">
+    <rdfs:label>hasTimeUpperBound</rdfs:label>
+    <rdfs:comment>верхняя временная граница признака.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#8</mr:sourceDocument>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://example.org/marketing-research-ontology#hasTimeLowerBound">
+    <rdfs:label>hasTimeLowerBound</rdfs:label>
+    <rdfs:comment>нижняя временная граница признака.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#8</mr:sourceDocument>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://example.org/marketing-research-ontology#hasCutoffTime">
+    <rdfs:label>hasCutoffTime</rdfs:label>
+    <rdfs:comment>cutoff прогноза.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/marketing-research-ontology#ForecastHorizon"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#8</mr:sourceDocument>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://example.org/marketing-research-ontology#hasWindowDays">
+    <rdfs:label>hasWindowDays</rdfs:label>
+    <rdfs:comment>длительность окна в днях для TimeInterval или JEPAFeatureBlock.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#8</mr:sourceDocument>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://example.org/marketing-research-ontology#hasUnit">
+    <rdfs:label>hasUnit</rdfs:label>
+    <rdfs:comment>единица измерения KPI или Indicator.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#8</mr:sourceDocument>
+  </owl:DatatypeProperty>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#ResearchProject_RetailMarketing_Study">
+    <rdfs:label>ResearchProject_RetailMarketing_Study</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#ResearchProject"/>
+    <mr:hasGoal rdf:resource="http://example.org/marketing-research-ontology#ResearchGoal_ExplainSalesVolume"/>
+    <mr:tests rdf:resource="http://example.org/marketing-research-ontology#Hypothesis_H1"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#ResearchGoal_ExplainSalesVolume">
+    <rdfs:label>ResearchGoal_ExplainSalesVolume</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#ResearchGoal"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#Hypothesis_H1">
+    <rdfs:label>Hypothesis_H1</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Hypothesis"/>
+    <mr:operationalizedBy rdf:resource="http://example.org/marketing-research-ontology#SalesAmount"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#Household_1042">
+    <rdfs:label>Household_1042</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#BuyerPersona"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#Segment_HighIncome">
+    <rdfs:label>Segment_HighIncome</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#CustomerSegment"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#Prod_4721">
+    <rdfs:label>Prod_4721</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Product"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#Channel_Web">
+    <rdfs:label>Channel_Web</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Channel"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#Camp_TypeB_Jan">
+    <rdfs:label>Camp_TypeB_Jan</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Campaign"/>
+    <rdfs:comment>Campaign example from dunnhumby campaign table; used as a marketing contact context for DS_Trans_Daily.</rdfs:comment>
+    <mr:sourceDocument>src/adaptive_ncc_sales_forecasting_annotated_summary.md</mr:sourceDocument>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#ERP_Sales_DB">
+    <rdfs:label>ERP_Sales_DB</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#DataSource"/>
+    <mr:materializes rdf:resource="http://example.org/marketing-research-ontology#DS_Trans_Daily"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#CRM_Loyalty_DB">
+    <rdfs:label>CRM_Loyalty_DB</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#DataSource"/>
+    <mr:materializes rdf:resource="http://example.org/marketing-research-ontology#DS_Trans_Daily"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#DS_Trans_Daily">
+    <rdfs:label>DS_Trans_Daily</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Dataset"/>
+    <mr:hasGranularity rdf:resource="http://example.org/marketing-research-ontology#day"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#DS_Survey_Monthly">
+    <rdfs:label>DS_Survey_Monthly</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Dataset"/>
+    <mr:hasGranularity rdf:resource="http://example.org/marketing-research-ontology#month"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#SalesAmount">
+    <rdfs:label>SalesAmount</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Indicator"/>
+    <mr:derivedFrom rdf:resource="http://example.org/marketing-research-ontology#DS_Trans_Daily"/>
+    <mr:hasUnit rdf:datatype="http://www.w3.org/2001/XMLSchema#string">monetary_value</mr:hasUnit>
+    <mr:generatesFeatureBlock>block_d7</mr:generatesFeatureBlock>
+    <mr:generatesFeatureBlock>block_w4</mr:generatesFeatureBlock>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#CouponRedemptionRate">
+    <rdfs:label>CouponRedemptionRate</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Indicator"/>
+    <mr:derivedFrom rdf:resource="http://example.org/marketing-research-ontology#DS_Trans_Daily"/>
+    <mr:measures rdf:resource="http://example.org/marketing-research-ontology#Loyalty"/>
+    <mr:hasUnit rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ratio</mr:hasUnit>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#CampaignBudget">
+    <rdfs:label>CampaignBudget</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Indicator"/>
+    <mr:derivedFrom rdf:resource="http://example.org/marketing-research-ontology#DS_Trans_Daily"/>
+    <mr:measures rdf:resource="http://example.org/marketing-research-ontology#BudgetLevel"/>
+    <mr:hasUnit rdf:datatype="http://www.w3.org/2001/XMLSchema#string">monetary_value</mr:hasUnit>
+    <mr:hasFCMConcept>BudgetLevel</mr:hasFCMConcept>
+    <mr:generatesFeatureBlock>block_future_budget</mr:generatesFeatureBlock>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#CompetitorPrice">
+    <rdfs:label>CompetitorPrice</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Indicator"/>
+    <mr:derivedFrom rdf:resource="http://example.org/marketing-research-ontology#DS_Trans_Daily"/>
+    <mr:measures rdf:resource="http://example.org/marketing-research-ontology#PriceAttractiveness"/>
+    <mr:hasUnit rdf:datatype="http://www.w3.org/2001/XMLSchema#string">monetary_value</mr:hasUnit>
+    <mr:generatesFeatureBlock>block_c14</mr:generatesFeatureBlock>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#BudgetLevel">
+    <rdfs:label>BudgetLevel</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Factor"/>
+    <mr:affects rdf:resource="http://example.org/marketing-research-ontology#KPI_SalesVolume"/>
+    <mr:affects rdf:resource="http://example.org/marketing-research-ontology#KPI_Profitability"/>
+    <mr:hasFCMConcept>BudgetLevel</mr:hasFCMConcept>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#Loyalty">
+    <rdfs:label>Loyalty</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Factor"/>
+    <mr:affects rdf:resource="http://example.org/marketing-research-ontology#KPI_SalesVolume"/>
+    <mr:hasFCMConcept>Loyalty</mr:hasFCMConcept>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#PriceAttractiveness">
+    <rdfs:label>PriceAttractiveness</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Factor"/>
+    <mr:affects rdf:resource="http://example.org/marketing-research-ontology#KPI_SalesVolume"/>
+    <mr:hasFCMConcept>PriceAttractiveness</mr:hasFCMConcept>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#KPI_SalesVolume">
+    <rdfs:label>KPI_SalesVolume</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#KPI"/>
+    <mr:hasUnit rdf:datatype="http://www.w3.org/2001/XMLSchema#string">monetary_value</mr:hasUnit>
+    <mr:hasFCMConcept>SalesVolume</mr:hasFCMConcept>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#KPI_Profitability">
+    <rdfs:label>KPI_Profitability</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#KPI"/>
+    <mr:hasUnit rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ratio</mr:hasUnit>
+    <mr:hasFCMConcept>Profitability</mr:hasFCMConcept>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#day">
+    <rdfs:label>day</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#TimeGranularity"/>
+    <mr:hasRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</mr:hasRank>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#week">
+    <rdfs:label>week</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#TimeGranularity"/>
+    <mr:hasRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</mr:hasRank>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#month">
+    <rdfs:label>month</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#TimeGranularity"/>
+    <mr:hasRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</mr:hasRank>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#ForecastHorizon_2021_01_31">
+    <rdfs:label>ForecastHorizon_2021_01_31</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#ForecastHorizon"/>
+    <mr:hasCutoffTime rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-01-31T23:59:59</mr:hasCutoffTime>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#block_d7">
+    <rdfs:label>block_d7</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#ValidFeature"/>
+    <mr:hasTimeLowerBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-01-08T00:00:00</mr:hasTimeLowerBound>
+    <mr:hasTimeUpperBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-01-14T23:59:59</mr:hasTimeUpperBound>
+    <mr:hasWindowDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</mr:hasWindowDays>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#block_w4">
+    <rdfs:label>block_w4</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#ValidFeature"/>
+    <mr:hasTimeLowerBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-01-01T00:00:00</mr:hasTimeLowerBound>
+    <mr:hasTimeUpperBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-01-28T23:59:59</mr:hasTimeUpperBound>
+    <mr:hasWindowDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">30</mr:hasWindowDays>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#block_c14">
+    <rdfs:label>block_c14</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#ValidFeature"/>
+    <mr:hasTimeLowerBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-01-08T00:00:00</mr:hasTimeLowerBound>
+    <mr:hasTimeUpperBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-01-21T23:59:59</mr:hasTimeUpperBound>
+    <mr:hasWindowDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</mr:hasWindowDays>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#block_future_budget">
+    <rdfs:label>block_future_budget</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+    <mr:hasTimeLowerBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-02-01T00:00:00</mr:hasTimeLowerBound>
+    <mr:hasTimeUpperBound rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-02-07T23:59:59</mr:hasTimeUpperBound>
+    <mr:hasWindowDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</mr:hasWindowDays>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#FCM_Adaptive">
+    <rdfs:label>FCM_Adaptive</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Method"/>
+    <mr:hasMinGranularity rdf:resource="http://example.org/marketing-research-ontology#week"/>
+    <mr:appliesTo rdf:resource="http://example.org/marketing-research-ontology#DS_Trans_Daily"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#JEPA_Weekly">
+    <rdfs:label>JEPA_Weekly</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Method"/>
+    <mr:hasMinGranularity rdf:resource="http://example.org/marketing-research-ontology#week"/>
+    <mr:appliesTo rdf:resource="http://example.org/marketing-research-ontology#DS_Trans_Daily"/>
+    <mr:appliesTo rdf:resource="http://example.org/marketing-research-ontology#DS_Survey_Monthly"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#Insight_PromoSalesImpact">
+    <rdfs:label>Insight_PromoSalesImpact</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Insight"/>
+    <mr:justifies rdf:resource="http://example.org/marketing-research-ontology#Decision_TargetedPromoIncrease"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#Decision_TargetedPromoIncrease">
+    <rdfs:label>Decision_TargetedPromoIncrease</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Decision"/>
+    <mr:implements rdf:resource="http://example.org/marketing-research-ontology#Action_RunTargetedCampaign"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#Action_RunTargetedCampaign">
+    <rdfs:label>Action_RunTargetedCampaign</rdfs:label>
+    <mr:sourceDocument>docs/functional_spec_ontological_model_protege_23_classes.md#10-11</mr:sourceDocument>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#Action"/>
+  </owl:NamedIndividual>
+
+  <owl:NamedIndividual rdf:about="http://example.org/marketing-research-ontology#ForecastHorizon_2021_01_15">
+    <rdfs:label>ForecastHorizon_2021_01_15</rdfs:label>
+    <rdfs:comment>Ablation only: second horizon with an earlier cutoff added to the unchanged MVP-23 ABox.</rdfs:comment>
+    <rdf:type rdf:resource="http://example.org/marketing-research-ontology#ForecastHorizon"/>
+    <mr:hasCutoffTime rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-01-15T23:59:59</mr:hasCutoffTime>
+  </owl:NamedIndividual>
+
+  <swrl:Imp rdf:about="http://example.org/marketing-research-ontology#Rule2_InvalidFeatureAfterCutoff">
+    <rdfs:label>Rule 2: temporal invalid feature</rdfs:label>
+    <rdfs:comment>Rule 2: JEPAFeatureBlock(?b) ^ hasTimeUpperBound(?b, ?t1) ^ ForecastHorizon(?h) ^ hasCutoffTime(?h, ?t2) ^ swrlb:greaterThan(?t1, ?t2) -&gt; InvalidFeature(?b)</rdfs:comment>
+    <swrl:body rdf:parseType="Collection">
+      <swrl:ClassAtom>
+        <swrl:classPredicate rdf:resource="http://example.org/marketing-research-ontology#JEPAFeatureBlock"/>
+        <swrl:argument1>
+          <swrl:Variable rdf:about="urn:swrl:var#b"/>
+        </swrl:argument1>
+      </swrl:ClassAtom>
+      <swrl:DatavaluedPropertyAtom>
+        <swrl:propertyPredicate rdf:resource="http://example.org/marketing-research-ontology#hasTimeUpperBound"/>
+        <swrl:argument1>
+          <swrl:Variable rdf:about="urn:swrl:var#b"/>
+        </swrl:argument1>
+        <swrl:argument2>
+          <swrl:Variable rdf:about="urn:swrl:var#t1"/>
+        </swrl:argument2>
+      </swrl:DatavaluedPropertyAtom>
+      <swrl:ClassAtom>
+        <swrl:classPredicate rdf:resource="http://example.org/marketing-research-ontology#ForecastHorizon"/>
+        <swrl:argument1>
+          <swrl:Variable rdf:about="urn:swrl:var#h"/>
+        </swrl:argument1>
+      </swrl:ClassAtom>
+      <swrl:DatavaluedPropertyAtom>
+        <swrl:propertyPredicate rdf:resource="http://example.org/marketing-research-ontology#hasCutoffTime"/>
+        <swrl:argument1>
+          <swrl:Variable rdf:about="urn:swrl:var#h"/>
+        </swrl:argument1>
+        <swrl:argument2>
+          <swrl:Variable rdf:about="urn:swrl:var#t2"/>
+        </swrl:argument2>
+      </swrl:DatavaluedPropertyAtom>
+      <swrl:BuiltinAtom>
+        <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThan"/>
+        <swrl:arguments rdf:parseType="Collection">
+            <swrl:Variable rdf:about="urn:swrl:var#t1"/>
+            <swrl:Variable rdf:about="urn:swrl:var#t2"/>
+        </swrl:arguments>
+      </swrl:BuiltinAtom>
+    </swrl:body>
+    <swrl:head rdf:parseType="Collection">
+      <swrl:ClassAtom>
+        <swrl:classPredicate rdf:resource="http://example.org/marketing-research-ontology#InvalidFeature"/>
+        <swrl:argument1>
+          <swrl:Variable rdf:about="urn:swrl:var#b"/>
+        </swrl:argument1>
+      </swrl:ClassAtom>
+    </swrl:head>
+  </swrl:Imp>
+
+  <swrl:Imp rdf:about="http://example.org/marketing-research-ontology#Rule3_InapplicableMethodByGranularity">
+    <rdfs:label>Rule 3: inapplicable method by granularity</rdfs:label>
+    <rdfs:comment>Rule 3: Method(?m) ^ appliesTo(?m, ?d) ^ hasMinGranularity(?m, ?g_min) ^ Dataset(?d) ^ hasGranularity(?d, ?g_data) ^ TimeGranularity(?g_min) ^ TimeGranularity(?g_data) ^ hasRank(?g_min, ?rank_min) ^ hasRank(?g_data, ?rank_data) ^ swrlb:greaterThan(?rank_data, ?rank_min) -&gt; InapplicableMethod(?m, ?d)</rdfs:comment>
+    <swrl:body rdf:parseType="Collection">
+      <swrl:ClassAtom>
+        <swrl:classPredicate rdf:resource="http://example.org/marketing-research-ontology#Method"/>
+        <swrl:argument1>
+          <swrl:Variable rdf:about="urn:swrl:var#m"/>
+        </swrl:argument1>
+      </swrl:ClassAtom>
+      <swrl:IndividualPropertyAtom>
+        <swrl:propertyPredicate rdf:resource="http://example.org/marketing-research-ontology#appliesTo"/>
+        <swrl:argument1>
+          <swrl:Variable rdf:about="urn:swrl:var#m"/>
+        </swrl:argument1>
+        <swrl:argument2>
+          <swrl:Variable rdf:about="urn:swrl:var#d"/>
+        </swrl:argument2>
+      </swrl:IndividualPropertyAtom>
+      <swrl:IndividualPropertyAtom>
+        <swrl:propertyPredicate rdf:resource="http://example.org/marketing-research-ontology#hasMinGranularity"/>
+        <swrl:argument1>
+          <swrl:Variable rdf:about="urn:swrl:var#m"/>
+        </swrl:argument1>
+        <swrl:argument2>
+          <swrl:Variable rdf:about="urn:swrl:var#g_min"/>
+        </swrl:argument2>
+      </swrl:IndividualPropertyAtom>
+      <swrl:ClassAtom>
+        <swrl:classPredicate rdf:resource="http://example.org/marketing-research-ontology#Dataset"/>
+        <swrl:argument1>
+          <swrl:Variable rdf:about="urn:swrl:var#d"/>
+        </swrl:argument1>
+      </swrl:ClassAtom>
+      <swrl:IndividualPropertyAtom>
+        <swrl:propertyPredicate rdf:resource="http://example.org/marketing-research-ontology#hasGranularity"/>
+        <swrl:argument1>
+          <swrl:Variable rdf:about="urn:swrl:var#d"/>
+        </swrl:argument1>
+        <swrl:argument2>
+          <swrl:Variable rdf:about="urn:swrl:var#g_data"/>
+        </swrl:argument2>
+      </swrl:IndividualPropertyAtom>
+      <swrl:ClassAtom>
+        <swrl:classPredicate rdf:resource="http://example.org/marketing-research-ontology#TimeGranularity"/>
+        <swrl:argument1>
+          <swrl:Variable rdf:about="urn:swrl:var#g_min"/>
+        </swrl:argument1>
+      </swrl:ClassAtom>
+      <swrl:ClassAtom>
+        <swrl:classPredicate rdf:resource="http://example.org/marketing-research-ontology#TimeGranularity"/>
+        <swrl:argument1>
+          <swrl:Variable rdf:about="urn:swrl:var#g_data"/>
+        </swrl:argument1>
+      </swrl:ClassAtom>
+      <swrl:DatavaluedPropertyAtom>
+        <swrl:propertyPredicate rdf:resource="http://example.org/marketing-research-ontology#hasRank"/>
+        <swrl:argument1>
+          <swrl:Variable rdf:about="urn:swrl:var#g_min"/>
+        </swrl:argument1>
+        <swrl:argument2>
+          <swrl:Variable rdf:about="urn:swrl:var#rank_min"/>
+        </swrl:argument2>
+      </swrl:DatavaluedPropertyAtom>
+      <swrl:DatavaluedPropertyAtom>
+        <swrl:propertyPredicate rdf:resource="http://example.org/marketing-research-ontology#hasRank"/>
+        <swrl:argument1>
+          <swrl:Variable rdf:about="urn:swrl:var#g_data"/>
+        </swrl:argument1>
+        <swrl:argument2>
+          <swrl:Variable rdf:about="urn:swrl:var#rank_data"/>
+        </swrl:argument2>
+      </swrl:DatavaluedPropertyAtom>
+      <swrl:BuiltinAtom>
+        <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThan"/>
+        <swrl:arguments rdf:parseType="Collection">
+            <swrl:Variable rdf:about="urn:swrl:var#rank_data"/>
+            <swrl:Variable rdf:about="urn:swrl:var#rank_min"/>
+        </swrl:arguments>
+      </swrl:BuiltinAtom>
+    </swrl:body>
+    <swrl:head rdf:parseType="Collection">
+      <swrl:IndividualPropertyAtom>
+        <swrl:propertyPredicate rdf:resource="http://example.org/marketing-research-ontology#InapplicableMethod"/>
+        <swrl:argument1>
+          <swrl:Variable rdf:about="urn:swrl:var#m"/>
+        </swrl:argument1>
+        <swrl:argument2>
+          <swrl:Variable rdf:about="urn:swrl:var#d"/>
+        </swrl:argument2>
+      </swrl:IndividualPropertyAtom>
+    </swrl:head>
+  </swrl:Imp>
+
+</rdf:RDF>

@@ -1,0 +1,7 @@
+PREFIX : <http://example.org/marketing-research-ontology#>
+
+# CQ8: map_JEPA as graph edges: which indicator generates which feature block
+SELECT ?indicator ?block WHERE {
+  ?indicator :generatesFeatureBlock ?block .
+}
+ORDER BY ?indicator ?block

@@ -1,0 +1,29 @@
+PREFIX : <http://example.org/marketing-research-ontology#>
+
+# CQ6: decisions whose justification chain is incomplete (closed-world check by query).
+# "completeChain" = no complete consistent chain in the sense of CQ5 exists for the decision
+# (authoritative completeness verdict); the other rows are local diagnostics naming a missing edge
+# of the decision or of one of its justifying insights.
+SELECT DISTINCT ?decision ?missing WHERE {
+  { ?decision a :Decision .
+    FILTER NOT EXISTS {
+      ?decision :implements ?a0 ; :evaluatedBy ?k0 .
+      ?i0 :justifies ?decision ; :producedBy ?m0 ; :addresses ?h0 .
+      ?m0 :appliesTo ?d0 . ?s0 :materializes ?d0 .
+      ?h0 :operationalizedBy ?ind0 . ?ind0 :derivedFrom ?d0 ; :measures ?f0 . ?f0 :affects ?k0 .
+    }
+    BIND("completeChain" AS ?missing) }
+  UNION
+  { ?decision a :Decision . FILTER NOT EXISTS { ?i :justifies ?decision } BIND("justifies" AS ?missing) }
+  UNION
+  { ?decision a :Decision . FILTER NOT EXISTS { ?decision :implements ?a } BIND("implements" AS ?missing) }
+  UNION
+  { ?decision a :Decision . FILTER NOT EXISTS { ?decision :evaluatedBy ?k } BIND("evaluatedBy" AS ?missing) }
+  UNION
+  { ?decision a :Decision . ?i2 :justifies ?decision . FILTER NOT EXISTS { ?i2 :producedBy ?m } BIND("producedBy" AS ?missing) }
+  UNION
+  { ?decision a :Decision . ?i3 :justifies ?decision . FILTER NOT EXISTS { ?i3 :addresses ?h } BIND("addresses" AS ?missing) }
+  UNION
+  { ?decision a :Decision . ?i4 :justifies ?decision . ?i4 :producedBy ?m2 . FILTER NOT EXISTS { ?m2 :appliesTo ?d } BIND("appliesTo" AS ?missing) }
+}
+ORDER BY ?decision ?missing

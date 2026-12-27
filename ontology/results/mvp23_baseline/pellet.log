@@ -1,0 +1,90 @@
+# started=2026-09-06T19:41:45+03:00
+# command=<jdk>/bin/java.exe -Dlogback.configurationFile=<project>\temp\pellet-runtime\logback.xml -cp <project>\temp\pellet-runtime\build;<protege>\bundles\owlapi-osgidistribution.jar;<protege>\bundles\guava.jar;<protege>\bundles\slf4j-api.jar;<protege>\bundles\logback-classic.jar;<protege>\bundles\logback-core.jar;<protege>\bundles\jsr305.jar;<protege>\bundles\org.apache.servicemix.bundles.javax-inject.jar;<protege>\bundles\org.apache.servicemix.bundles.aopalliance.jar;<protege>\bundles\commons-io.jar;<project>\temp\pellet-runtime\owlapi-lib\caffeine-2.9.3.jar;<project>\temp\pellet-runtime\owlapi-lib\commons-codec-1.15.jar;<project>\temp\pellet-runtime\owlapi-lib\commons-io-2.11.0.jar;<project>\temp\pellet-runtime\owlapi-lib\commons-logging-1.2.jar;<project>\temp\pellet-runtime\owlapi-lib\hppcrt-0.7.5.jar;<project>\temp\pellet-runtime\owlapi-lib\httpclient-4.5.13.jar;<project>\temp\pellet-runtime\owlapi-lib\httpclient-cache-4.5.13.jar;<project>\temp\pellet-runtime\owlapi-lib\httpcore-4.4.5.jar;<project>\temp\pellet-runtime\owlapi-lib\jackson-annotations-2.12.6.jar;<project>\temp\pellet-runtime\owlapi-lib\jackson-core-2.12.6.jar;<project>\temp\pellet-runtime\owlapi-lib\jackson-databind-2.12.6.1.jar;<project>\temp\pellet-runtime\owlapi-lib\jsonld-java-0.12.0.jar;<project>\temp\pellet-runtime\owlapi-lib\jsr305-3.0.1.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-model-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-model-api-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-model-vocabulary-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-api-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-binary-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-datatypes-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-jsonld-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-languages-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-n3-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-nquads-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-ntriples-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-rdfjson-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-rdfxml-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-trig-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-trix-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-turtle-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-util-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\xz-1.6.jar;<project>\temp\pellet-runtime\pellet-lib\aterm-java-1.6.jar;<project>\temp\pellet-runtime\pellet-lib\jaxb-api.jar;<project>\temp\pellet-runtime\pellet-lib\jgrapht-jdk1.5.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-core.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-datatypes.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-el.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-modularity.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-owlapiv3.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-query.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-rules.jar;<project>\temp\pellet-runtime\pellet-lib\relaxngDatatype.jar;<project>\temp\pellet-runtime\pellet-lib\xsdlib.jar RunPelletCheck <project>\ontology\marketing_research_ontology_23.owl <project>\ontology\results\mvp23_baseline\inferred.owl
+# javac=<jdk>/bin/javac.exe
+# pelletPluginSha256=eece39453d69ee12c23bb463882dff72471869a7bcb6374f89d992b82d044f25
+# owlapiBundleSha256=79ddc9a912e2921e16de56901db51685e54770533250a1317ecf07b25e473630
+# exitCode=0
+input=<project>\ontology\marketing_research_ontology_23.owl
+inputSha256=86753ef6661e149d97eaf34dba18ba3f6392c2b713b5a734190fc035f3060ac1
+ontologyIRI=Optional.of(http://example.org/marketing-research-ontology)
+versionIRI=Optional.absent()
+javaVersion=21.0.11 (Eclipse Adoptium)
+owlapiVersion=4.5.25.2023-02-15T19:15:49Z
+pelletVersion=2.3.0
+swrlRules=2
+logicalAxioms=134
+localIndividuals=34
+reasonerName=Pellet 2.3.0
+consistent=true
+consistencyMillis=183
+precomputeMillis=36
+unsatisfiableClasses=0
+queryMillis=16
+prop BudgetLevel affects KPI_Profitability
+prop BudgetLevel affects KPI_SalesVolume
+prop CRM_Loyalty_DB materializes DS_Trans_Daily
+prop CampaignBudget derivedFrom DS_Trans_Daily
+prop CampaignBudget measures BudgetLevel
+prop CompetitorPrice derivedFrom DS_Trans_Daily
+prop CompetitorPrice measures PriceAttractiveness
+prop CouponRedemptionRate derivedFrom DS_Trans_Daily
+prop CouponRedemptionRate measures Loyalty
+prop DS_Survey_Monthly hasGranularity month
+prop DS_Trans_Daily hasGranularity day
+prop Decision_TargetedPromoIncrease implements Action_RunTargetedCampaign
+prop ERP_Sales_DB materializes DS_Trans_Daily
+prop FCM_Adaptive appliesTo DS_Trans_Daily
+prop FCM_Adaptive hasMinGranularity week
+prop Hypothesis_H1 operationalizedBy SalesAmount
+prop Insight_PromoSalesImpact justifies Decision_TargetedPromoIncrease
+prop JEPA_Weekly InapplicableMethod DS_Survey_Monthly
+prop JEPA_Weekly appliesTo DS_Survey_Monthly
+prop JEPA_Weekly appliesTo DS_Trans_Daily
+prop JEPA_Weekly hasMinGranularity week
+prop Loyalty affects KPI_SalesVolume
+prop PriceAttractiveness affects KPI_SalesVolume
+prop ResearchProject_RetailMarketing_Study hasGoal ResearchGoal_ExplainSalesVolume
+prop ResearchProject_RetailMarketing_Study tests Hypothesis_H1
+prop SalesAmount derivedFrom DS_Trans_Daily
+type Action_RunTargetedCampaign Action
+type BudgetLevel Factor
+type CRM_Loyalty_DB DataSource
+type Camp_TypeB_Jan Campaign
+type CampaignBudget Indicator
+type Channel_Web Channel
+type CompetitorPrice Indicator
+type CouponRedemptionRate Indicator
+type DS_Survey_Monthly Dataset
+type DS_Trans_Daily Dataset
+type Decision_TargetedPromoIncrease Decision
+type ERP_Sales_DB DataSource
+type FCM_Adaptive Method
+type ForecastHorizon_2021_01_31 ForecastHorizon
+type Household_1042 BuyerPersona
+type Hypothesis_H1 Hypothesis
+type Insight_PromoSalesImpact Insight
+type JEPA_Weekly Method
+type KPI_Profitability KPI
+type KPI_SalesVolume KPI
+type Loyalty Factor
+type PriceAttractiveness Factor
+type Prod_4721 Product
+type ResearchGoal_ExplainSalesVolume ResearchGoal
+type ResearchProject_RetailMarketing_Study ResearchProject
+type SalesAmount Indicator
+type Segment_HighIncome CustomerSegment
+type block_c14 JEPAFeatureBlock
+type block_c14 ValidFeature
+type block_d7 JEPAFeatureBlock
+type block_d7 ValidFeature
+type block_future_budget InvalidFeature
+type block_future_budget JEPAFeatureBlock
+type block_w4 JEPAFeatureBlock
+type block_w4 ValidFeature
+type day TimeGranularity
+type month TimeGranularity
+type week TimeGranularity
+inferredAxioms=120
+inferredOutput=<project>\ontology\results\mvp23_baseline\inferred.owl
+result=OK
+

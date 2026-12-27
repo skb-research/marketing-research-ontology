@@ -1,0 +1,7 @@
+PREFIX : <http://example.org/marketing-research-ontology#>
+
+# CQ3: feature blocks violating temporal correctness, with the horizon they violate (rule 2, requires inference)
+SELECT ?block ?horizon WHERE {
+  ?block :invalidFor ?horizon .
+}
+ORDER BY ?block ?horizon

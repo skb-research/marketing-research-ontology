@@ -1,0 +1,3891 @@
+# started=2026-09-06T15:30:20+03:00
+# command=<jdk>/bin/java.exe -Dlogback.configurationFile=<project>\temp\pellet-runtime\logback.xml -cp <project>\temp\pellet-runtime\build;<protege>\bundles\owlapi-osgidistribution.jar;<protege>\bundles\guava.jar;<protege>\bundles\slf4j-api.jar;<protege>\bundles\logback-classic.jar;<protege>\bundles\logback-core.jar;<protege>\bundles\jsr305.jar;<protege>\bundles\org.apache.servicemix.bundles.javax-inject.jar;<protege>\bundles\org.apache.servicemix.bundles.aopalliance.jar;<protege>\bundles\commons-io.jar;<project>\temp\pellet-runtime\owlapi-lib\caffeine-2.9.3.jar;<project>\temp\pellet-runtime\owlapi-lib\commons-codec-1.15.jar;<project>\temp\pellet-runtime\owlapi-lib\commons-io-2.11.0.jar;<project>\temp\pellet-runtime\owlapi-lib\commons-logging-1.2.jar;<project>\temp\pellet-runtime\owlapi-lib\hppcrt-0.7.5.jar;<project>\temp\pellet-runtime\owlapi-lib\httpclient-4.5.13.jar;<project>\temp\pellet-runtime\owlapi-lib\httpclient-cache-4.5.13.jar;<project>\temp\pellet-runtime\owlapi-lib\httpcore-4.4.5.jar;<project>\temp\pellet-runtime\owlapi-lib\jackson-annotations-2.12.6.jar;<project>\temp\pellet-runtime\owlapi-lib\jackson-core-2.12.6.jar;<project>\temp\pellet-runtime\owlapi-lib\jackson-databind-2.12.6.1.jar;<project>\temp\pellet-runtime\owlapi-lib\jsonld-java-0.12.0.jar;<project>\temp\pellet-runtime\owlapi-lib\jsr305-3.0.1.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-model-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-model-api-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-model-vocabulary-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-api-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-binary-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-datatypes-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-jsonld-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-languages-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-n3-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-nquads-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-ntriples-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-rdfjson-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-rdfxml-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-trig-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-trix-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-rio-turtle-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\rdf4j-util-3.7.7.jar;<project>\temp\pellet-runtime\owlapi-lib\xz-1.6.jar;<project>\temp\pellet-runtime\pellet-lib\aterm-java-1.6.jar;<project>\temp\pellet-runtime\pellet-lib\jaxb-api.jar;<project>\temp\pellet-runtime\pellet-lib\jgrapht-jdk1.5.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-core.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-datatypes.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-el.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-modularity.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-owlapiv3.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-query.jar;<project>\temp\pellet-runtime\pellet-lib\pellet-rules.jar;<project>\temp\pellet-runtime\pellet-lib\relaxngDatatype.jar;<project>\temp\pellet-runtime\pellet-lib\xsdlib.jar RunPelletCheck <project>\temp\scale\synthetic_1000.owl <project>\temp\scale\scale_1000_r1\inferred.owl
+# javac=<jdk>/bin/javac.exe
+# pelletPluginSha256=eece39453d69ee12c23bb463882dff72471869a7bcb6374f89d992b82d044f25
+# owlapiBundleSha256=79ddc9a912e2921e16de56901db51685e54770533250a1317ecf07b25e473630
+# exitCode=0
+input=<project>\temp\scale\synthetic_1000.owl
+inputSha256=31431bc978a67cd19ed65581f6e14b8b4e9e94be50916f0b5b02772e52cf6df6
+ontologyIRI=Optional.of(http://example.org/marketing-research-ontology/scale)
+versionIRI=Optional.of(http://example.org/marketing-research-ontology/scale/1000)
+javaVersion=21.0.11 (Eclipse Adoptium)
+owlapiVersion=4.5.25.2023-02-15T19:15:49Z
+pelletVersion=2.3.0
+swrlRules=2
+logicalAxioms=3820
+localIndividuals=1253
+reasonerName=Pellet 2.3.0
+consistent=true
+consistencyMillis=870
+precomputeMillis=68
+unsatisfiableClasses=0
+queryMillis=223
+prop b0 invalidFor h41
+prop b0 usedForHorizon h41
+prop b1 usedForHorizon h5
+prop b10 usedForHorizon h10
+prop b100 invalidFor h13
+prop b100 usedForHorizon h13
+prop b101 invalidFor h14
+prop b101 usedForHorizon h14
+prop b102 invalidFor h20
+prop b102 usedForHorizon h20
+prop b103 usedForHorizon h35
+prop b104 usedForHorizon h27
+prop b105 invalidFor h10
+prop b105 usedForHorizon h10
+prop b106 invalidFor h4
+prop b106 usedForHorizon h4
+prop b107 usedForHorizon h46
+prop b108 invalidFor h26
+prop b108 invalidFor h39
+prop b108 usedForHorizon h26
+prop b108 usedForHorizon h39
+prop b109 invalidFor h40
+prop b109 usedForHorizon h40
+prop b11 invalidFor h4
+prop b11 usedForHorizon h4
+prop b110 usedForHorizon h30
+prop b111 invalidFor h48
+prop b111 usedForHorizon h48
+prop b112 invalidFor h26
+prop b112 usedForHorizon h26
+prop b113 invalidFor h36
+prop b113 usedForHorizon h36
+prop b114 invalidFor h2
+prop b114 usedForHorizon h2
+prop b115 invalidFor h34
+prop b115 usedForHorizon h34
+prop b116 usedForHorizon h22
+prop b117 usedForHorizon h24
+prop b118 invalidFor h33
+prop b118 usedForHorizon h33
+prop b119 invalidFor h29
+prop b119 usedForHorizon h29
+prop b12 invalidFor h4
+prop b12 usedForHorizon h4
+prop b120 usedForHorizon h43
+prop b121 usedForHorizon h21
+prop b122 invalidFor h48
+prop b122 usedForHorizon h48
+prop b123 invalidFor h42
+prop b123 usedForHorizon h42
+prop b124 invalidFor h36
+prop b124 usedForHorizon h36
+prop b125 usedForHorizon h28
+prop b126 usedForHorizon h47
+prop b127 invalidFor h45
+prop b127 usedForHorizon h45
+prop b128 invalidFor h19
+prop b128 usedForHorizon h19
+prop b129 usedForHorizon h33
+prop b13 invalidFor h46
+prop b13 usedForHorizon h46
+prop b130 invalidFor h4
+prop b130 usedForHorizon h4
+prop b131 invalidFor h23
+prop b131 usedForHorizon h23
+prop b132 usedForHorizon h4
+prop b133 usedForHorizon h2
+prop b134 invalidFor h33
+prop b134 usedForHorizon h33
+prop b135 usedForHorizon h2
+prop b136 usedForHorizon h2
+prop b137 usedForHorizon h5
+prop b138 usedForHorizon h38
+prop b139 usedForHorizon h12
+prop b14 usedForHorizon h47
+prop b140 invalidFor h31
+prop b140 usedForHorizon h31
+prop b141 invalidFor h20
+prop b141 usedForHorizon h20
+prop b142 invalidFor h13
+prop b142 usedForHorizon h13
+prop b143 invalidFor h44
+prop b143 usedForHorizon h44
+prop b144 usedForHorizon h18
+prop b145 invalidFor h1
+prop b145 usedForHorizon h1
+prop b146 usedForHorizon h29
+prop b147 usedForHorizon h39
+prop b148 usedForHorizon h24
+prop b149 usedForHorizon h43
+prop b15 usedForHorizon h5
+prop b15 usedForHorizon h6
+prop b150 usedForHorizon h0
+prop b151 invalidFor h20
+prop b151 usedForHorizon h20
+prop b152 invalidFor h37
+prop b152 usedForHorizon h37
+prop b153 invalidFor h8
+prop b153 usedForHorizon h8
+prop b154 usedForHorizon h16
+prop b155 invalidFor h22
+prop b155 usedForHorizon h22
+prop b156 usedForHorizon h6
+prop b157 usedForHorizon h5
+prop b158 usedForHorizon h49
+prop b159 invalidFor h36
+prop b159 usedForHorizon h36
+prop b16 invalidFor h23
+prop b16 usedForHorizon h23
+prop b160 invalidFor h49
+prop b160 usedForHorizon h49
+prop b161 invalidFor h44
+prop b161 usedForHorizon h44
+prop b162 invalidFor h13
+prop b162 usedForHorizon h13
+prop b163 usedForHorizon h17
+prop b164 invalidFor h19
+prop b164 usedForHorizon h19
+prop b165 invalidFor h5
+prop b165 usedForHorizon h5
+prop b166 invalidFor h36
+prop b166 usedForHorizon h36
+prop b167 usedForHorizon h12
+prop b168 invalidFor h9
+prop b168 usedForHorizon h9
+prop b169 invalidFor h31
+prop b169 usedForHorizon h31
+prop b17 invalidFor h33
+prop b17 usedForHorizon h33
+prop b170 invalidFor h29
+prop b170 usedForHorizon h29
+prop b171 usedForHorizon h7
+prop b172 invalidFor h48
+prop b172 usedForHorizon h48
+prop b173 invalidFor h20
+prop b173 usedForHorizon h20
+prop b174 usedForHorizon h30
+prop b175 invalidFor h21
+prop b175 usedForHorizon h21
+prop b176 usedForHorizon h16
+prop b177 invalidFor h44
+prop b177 usedForHorizon h44
+prop b178 usedForHorizon h43
+prop b179 usedForHorizon h47
+prop b18 invalidFor h12
+prop b18 usedForHorizon h12
+prop b180 invalidFor h8
+prop b180 usedForHorizon h8
+prop b181 invalidFor h11
+prop b181 usedForHorizon h11
+prop b182 usedForHorizon h13
+prop b183 usedForHorizon h8
+prop b184 invalidFor h36
+prop b184 usedForHorizon h36
+prop b185 usedForHorizon h21
+prop b186 usedForHorizon h41
+prop b187 usedForHorizon h9
+prop b188 invalidFor h41
+prop b188 usedForHorizon h41
+prop b189 invalidFor h32
+prop b189 usedForHorizon h32
+prop b19 invalidFor h20
+prop b19 usedForHorizon h20
+prop b190 usedForHorizon h47
+prop b191 usedForHorizon h45
+prop b192 invalidFor h14
+prop b192 usedForHorizon h14
+prop b193 invalidFor h10
+prop b193 usedForHorizon h10
+prop b194 usedForHorizon h37
+prop b195 invalidFor h2
+prop b195 usedForHorizon h2
+prop b196 usedForHorizon h8
+prop b197 usedForHorizon h31
+prop b198 usedForHorizon h48
+prop b199 invalidFor h25
+prop b199 usedForHorizon h25
+prop b2 invalidFor h32
+prop b2 usedForHorizon h32
+prop b20 invalidFor h25
+prop b20 usedForHorizon h25
+prop b200 invalidFor h39
+prop b200 usedForHorizon h39
+prop b201 invalidFor h35
+prop b201 usedForHorizon h35
+prop b202 invalidFor h13
+prop b202 usedForHorizon h13
+prop b203 invalidFor h10
+prop b203 usedForHorizon h10
+prop b204 usedForHorizon h6
+prop b205 invalidFor h9
+prop b205 usedForHorizon h9
+prop b206 invalidFor h16
+prop b206 usedForHorizon h16
+prop b206 usedForHorizon h2
+prop b207 usedForHorizon h20
+prop b208 invalidFor h49
+prop b208 usedForHorizon h49
+prop b209 invalidFor h6
+prop b209 usedForHorizon h6
+prop b21 invalidFor h46
+prop b21 usedForHorizon h46
+prop b210 usedForHorizon h19
+prop b211 invalidFor h13
+prop b211 usedForHorizon h13
+prop b212 usedForHorizon h42
+prop b213 invalidFor h29
+prop b213 usedForHorizon h29
+prop b214 usedForHorizon h29
+prop b215 invalidFor h44
+prop b215 usedForHorizon h44
+prop b216 usedForHorizon h9
+prop b217 invalidFor h34
+prop b217 usedForHorizon h34
+prop b218 usedForHorizon h21
+prop b219 invalidFor h32
+prop b219 usedForHorizon h32
+prop b22 invalidFor h49
+prop b22 usedForHorizon h49
+prop b220 usedForHorizon h48
+prop b221 usedForHorizon h17
+prop b222 usedForHorizon h30
+prop b223 usedForHorizon h20
+prop b224 invalidFor h1
+prop b224 usedForHorizon h1
+prop b225 invalidFor h27
+prop b225 usedForHorizon h27
+prop b226 invalidFor h23
+prop b226 usedForHorizon h23
+prop b227 usedForHorizon h9
+prop b228 invalidFor h7
+prop b228 usedForHorizon h7
+prop b229 invalidFor h31
+prop b229 usedForHorizon h31
+prop b23 usedForHorizon h32
+prop b230 usedForHorizon h38
+prop b231 usedForHorizon h11
+prop b232 invalidFor h45
+prop b232 usedForHorizon h45
+prop b233 usedForHorizon h2
+prop b234 invalidFor h27
+prop b234 usedForHorizon h27
+prop b235 invalidFor h13
+prop b235 usedForHorizon h13
+prop b236 usedForHorizon h37
+prop b237 usedForHorizon h34
+prop b238 invalidFor h11
+prop b238 usedForHorizon h11
+prop b239 invalidFor h23
+prop b239 usedForHorizon h23
+prop b24 invalidFor h35
+prop b24 usedForHorizon h24
+prop b24 usedForHorizon h35
+prop b240 invalidFor h14
+prop b240 usedForHorizon h14
+prop b241 invalidFor h36
+prop b241 usedForHorizon h36
+prop b242 invalidFor h16
+prop b242 usedForHorizon h16
+prop b243 invalidFor h13
+prop b243 usedForHorizon h13
+prop b244 invalidFor h14
+prop b244 usedForHorizon h14
+prop b245 invalidFor h4
+prop b245 usedForHorizon h4
+prop b246 usedForHorizon h14
+prop b247 invalidFor h36
+prop b247 usedForHorizon h36
+prop b248 usedForHorizon h22
+prop b249 invalidFor h9
+prop b249 usedForHorizon h9
+prop b25 invalidFor h21
+prop b25 usedForHorizon h21
+prop b250 usedForHorizon h12
+prop b250 usedForHorizon h17
+prop b251 invalidFor h38
+prop b251 usedForHorizon h38
+prop b252 invalidFor h13
+prop b252 usedForHorizon h13
+prop b253 invalidFor h16
+prop b253 usedForHorizon h16
+prop b254 usedForHorizon h9
+prop b255 invalidFor h19
+prop b255 usedForHorizon h19
+prop b256 invalidFor h24
+prop b256 usedForHorizon h24
+prop b257 usedForHorizon h10
+prop b258 usedForHorizon h0
+prop b259 invalidFor h37
+prop b259 usedForHorizon h37
+prop b26 invalidFor h31
+prop b26 usedForHorizon h31
+prop b260 invalidFor h17
+prop b260 usedForHorizon h17
+prop b261 usedForHorizon h38
+prop b262 invalidFor h44
+prop b262 usedForHorizon h44
+prop b263 usedForHorizon h23
+prop b264 invalidFor h49
+prop b264 usedForHorizon h49
+prop b265 usedForHorizon h40
+prop b266 usedForHorizon h23
+prop b267 invalidFor h37
+prop b267 usedForHorizon h37
+prop b268 usedForHorizon h35
+prop b269 usedForHorizon h13
+prop b27 usedForHorizon h29
+prop b270 invalidFor h17
+prop b270 invalidFor h34
+prop b270 usedForHorizon h17
+prop b270 usedForHorizon h34
+prop b271 usedForHorizon h0
+prop b272 usedForHorizon h17
+prop b273 usedForHorizon h10
+prop b274 usedForHorizon h9
+prop b275 usedForHorizon h7
+prop b276 invalidFor h0
+prop b276 usedForHorizon h0
+prop b277 invalidFor h1
+prop b277 usedForHorizon h1
+prop b278 invalidFor h18
+prop b278 usedForHorizon h18
+prop b279 invalidFor h5
+prop b279 usedForHorizon h5
+prop b28 invalidFor h8
+prop b28 usedForHorizon h8
+prop b280 invalidFor h46
+prop b280 usedForHorizon h46
+prop b281 invalidFor h13
+prop b281 invalidFor h49
+prop b281 usedForHorizon h13
+prop b281 usedForHorizon h49
+prop b282 invalidFor h18
+prop b282 usedForHorizon h18
+prop b283 usedForHorizon h25
+prop b284 usedForHorizon h49
+prop b285 usedForHorizon h35
+prop b286 usedForHorizon h17
+prop b287 invalidFor h9
+prop b287 usedForHorizon h9
+prop b288 invalidFor h45
+prop b288 usedForHorizon h45
+prop b289 invalidFor h33
+prop b289 usedForHorizon h33
+prop b29 invalidFor h48
+prop b29 usedForHorizon h48
+prop b290 invalidFor h43
+prop b290 usedForHorizon h43
+prop b291 invalidFor h28
+prop b291 usedForHorizon h28
+prop b292 usedForHorizon h9
+prop b293 invalidFor h25
+prop b293 usedForHorizon h25
+prop b294 usedForHorizon h40
+prop b295 invalidFor h43
+prop b295 usedForHorizon h43
+prop b296 usedForHorizon h38
+prop b297 usedForHorizon h0
+prop b298 usedForHorizon h27
+prop b299 usedForHorizon h30
+prop b3 usedForHorizon h16
+prop b30 invalidFor h37
+prop b30 usedForHorizon h37
+prop b300 invalidFor h18
+prop b300 usedForHorizon h18
+prop b301 usedForHorizon h37
+prop b302 invalidFor h28
+prop b302 usedForHorizon h28
+prop b303 invalidFor h25
+prop b303 usedForHorizon h25
+prop b304 invalidFor h14
+prop b304 invalidFor h48
+prop b304 usedForHorizon h14
+prop b304 usedForHorizon h48
+prop b305 usedForHorizon h9
+prop b306 invalidFor h34
+prop b306 usedForHorizon h34
+prop b307 invalidFor h40
+prop b307 usedForHorizon h40
+prop b308 invalidFor h49
+prop b308 usedForHorizon h49
+prop b309 invalidFor h0
+prop b309 usedForHorizon h0
+prop b31 usedForHorizon h31
+prop b310 invalidFor h47
+prop b310 usedForHorizon h47
+prop b311 invalidFor h8
+prop b311 usedForHorizon h8
+prop b312 invalidFor h38
+prop b312 usedForHorizon h38
+prop b313 invalidFor h13
+prop b313 usedForHorizon h13
+prop b314 invalidFor h47
+prop b314 usedForHorizon h47
+prop b315 usedForHorizon h3
+prop b316 usedForHorizon h1
+prop b317 usedForHorizon h44
+prop b318 usedForHorizon h18
+prop b319 invalidFor h31
+prop b319 usedForHorizon h31
+prop b32 invalidFor h5
+prop b32 usedForHorizon h5
+prop b320 usedForHorizon h39
+prop b321 invalidFor h17
+prop b321 usedForHorizon h17
+prop b322 usedForHorizon h1
+prop b323 usedForHorizon h2
+prop b324 usedForHorizon h35
+prop b325 usedForHorizon h33
+prop b326 invalidFor h0
+prop b326 usedForHorizon h0
+prop b327 usedForHorizon h15
+prop b328 usedForHorizon h7
+prop b329 usedForHorizon h22
+prop b33 invalidFor h38
+prop b33 usedForHorizon h38
+prop b330 usedForHorizon h30
+prop b331 invalidFor h12
+prop b331 usedForHorizon h12
+prop b332 invalidFor h16
+prop b332 usedForHorizon h16
+prop b333 usedForHorizon h2
+prop b334 usedForHorizon h20
+prop b335 usedForHorizon h22
+prop b336 usedForHorizon h21
+prop b337 invalidFor h45
+prop b337 usedForHorizon h45
+prop b338 invalidFor h27
+prop b338 usedForHorizon h27
+prop b339 usedForHorizon h30
+prop b34 usedForHorizon h8
+prop b340 invalidFor h8
+prop b340 usedForHorizon h8
+prop b341 invalidFor h33
+prop b341 usedForHorizon h33
+prop b342 usedForHorizon h24
+prop b343 invalidFor h0
+prop b343 usedForHorizon h0
+prop b344 invalidFor h13
+prop b344 usedForHorizon h13
+prop b345 usedForHorizon h48
+prop b346 usedForHorizon h32
+prop b347 invalidFor h34
+prop b347 usedForHorizon h34
+prop b348 invalidFor h21
+prop b348 usedForHorizon h21
+prop b349 invalidFor h46
+prop b349 usedForHorizon h46
+prop b35 invalidFor h45
+prop b35 usedForHorizon h45
+prop b350 usedForHorizon h29
+prop b351 invalidFor h21
+prop b351 usedForHorizon h21
+prop b352 usedForHorizon h27
+prop b353 usedForHorizon h12
+prop b354 invalidFor h25
+prop b354 usedForHorizon h25
+prop b355 invalidFor h12
+prop b355 usedForHorizon h12
+prop b356 invalidFor h37
+prop b356 usedForHorizon h37
+prop b357 usedForHorizon h10
+prop b358 invalidFor h33
+prop b358 usedForHorizon h33
+prop b359 invalidFor h7
+prop b359 usedForHorizon h7
+prop b36 usedForHorizon h29
+prop b360 invalidFor h45
+prop b360 usedForHorizon h13
+prop b360 usedForHorizon h45
+prop b361 invalidFor h17
+prop b361 usedForHorizon h17
+prop b362 usedForHorizon h17
+prop b363 invalidFor h41
+prop b363 usedForHorizon h41
+prop b364 invalidFor h12
+prop b364 usedForHorizon h12
+prop b365 invalidFor h25
+prop b365 usedForHorizon h25
+prop b366 usedForHorizon h0
+prop b367 usedForHorizon h10
+prop b367 usedForHorizon h16
+prop b368 invalidFor h9
+prop b368 usedForHorizon h9
+prop b369 invalidFor h4
+prop b369 usedForHorizon h4
+prop b37 invalidFor h46
+prop b37 usedForHorizon h46
+prop b370 invalidFor h39
+prop b370 usedForHorizon h39
+prop b371 invalidFor h12
+prop b371 usedForHorizon h12
+prop b372 invalidFor h23
+prop b372 usedForHorizon h23
+prop b373 invalidFor h11
+prop b373 usedForHorizon h11
+prop b374 usedForHorizon h31
+prop b375 invalidFor h36
+prop b375 usedForHorizon h36
+prop b376 usedForHorizon h24
+prop b377 invalidFor h21
+prop b377 usedForHorizon h21
+prop b378 invalidFor h44
+prop b378 usedForHorizon h44
+prop b379 invalidFor h21
+prop b379 usedForHorizon h21
+prop b38 usedForHorizon h35
+prop b380 usedForHorizon h15
+prop b381 invalidFor h47
+prop b381 usedForHorizon h47
+prop b382 invalidFor h15
+prop b382 usedForHorizon h15
+prop b383 invalidFor h13
+prop b383 invalidFor h21
+prop b383 usedForHorizon h13
+prop b383 usedForHorizon h21
+prop b384 usedForHorizon h1
+prop b385 usedForHorizon h17
+prop b386 invalidFor h45
+prop b386 usedForHorizon h45
+prop b387 invalidFor h35
+prop b387 usedForHorizon h35
+prop b388 usedForHorizon h18
+prop b389 invalidFor h19
+prop b389 invalidFor h27
+prop b389 usedForHorizon h19
+prop b389 usedForHorizon h27
+prop b39 usedForHorizon h23
+prop b390 usedForHorizon h5
+prop b391 usedForHorizon h5
+prop b392 usedForHorizon h27
+prop b393 invalidFor h19
+prop b393 usedForHorizon h19
+prop b394 invalidFor h5
+prop b394 usedForHorizon h5
+prop b395 usedForHorizon h0
+prop b396 invalidFor h45
+prop b396 usedForHorizon h45
+prop b397 usedForHorizon h39
+prop b398 usedForHorizon h39
+prop b399 usedForHorizon h29
+prop b4 usedForHorizon h48
+prop b40 invalidFor h4
+prop b40 invalidFor h7
+prop b40 usedForHorizon h4
+prop b40 usedForHorizon h7
+prop b400 usedForHorizon h41
+prop b401 invalidFor h37
+prop b401 usedForHorizon h37
+prop b402 usedForHorizon h0
+prop b403 invalidFor h24
+prop b403 usedForHorizon h24
+prop b404 usedForHorizon h34
+prop b405 usedForHorizon h42
+prop b406 invalidFor h3
+prop b406 usedForHorizon h3
+prop b407 invalidFor h29
+prop b407 usedForHorizon h29
+prop b408 invalidFor h31
+prop b408 usedForHorizon h31
+prop b409 invalidFor h0
+prop b409 invalidFor h11
+prop b409 usedForHorizon h0
+prop b409 usedForHorizon h11
+prop b41 invalidFor h12
+prop b41 usedForHorizon h12
+prop b410 usedForHorizon h17
+prop b411 usedForHorizon h10
+prop b412 usedForHorizon h28
+prop b413 invalidFor h6
+prop b413 usedForHorizon h6
+prop b414 invalidFor h13
+prop b414 usedForHorizon h13
+prop b415 invalidFor h12
+prop b415 usedForHorizon h12
+prop b416 invalidFor h33
+prop b416 usedForHorizon h33
+prop b417 usedForHorizon h49
+prop b418 invalidFor h1
+prop b418 usedForHorizon h1
+prop b419 usedForHorizon h10
+prop b42 invalidFor h26
+prop b42 usedForHorizon h26
+prop b420 usedForHorizon h0
+prop b421 usedForHorizon h37
+prop b422 invalidFor h15
+prop b422 usedForHorizon h15
+prop b423 usedForHorizon h18
+prop b424 invalidFor h48
+prop b424 usedForHorizon h48
+prop b425 invalidFor h26
+prop b425 usedForHorizon h18
+prop b425 usedForHorizon h26
+prop b426 invalidFor h10
+prop b426 usedForHorizon h10
+prop b427 invalidFor h26
+prop b427 usedForHorizon h26
+prop b428 usedForHorizon h41
+prop b429 invalidFor h3
+prop b429 usedForHorizon h3
+prop b43 invalidFor h19
+prop b43 usedForHorizon h19
+prop b430 invalidFor h35
+prop b430 usedForHorizon h35
+prop b431 usedForHorizon h38
+prop b432 usedForHorizon h41
+prop b433 usedForHorizon h28
+prop b434 usedForHorizon h37
+prop b435 usedForHorizon h31
+prop b436 invalidFor h12
+prop b436 usedForHorizon h12
+prop b437 usedForHorizon h46
+prop b438 invalidFor h23
+prop b438 usedForHorizon h23
+prop b439 usedForHorizon h0
+prop b44 invalidFor h34
+prop b44 usedForHorizon h34
+prop b440 invalidFor h16
+prop b440 usedForHorizon h16
+prop b441 invalidFor h45
+prop b441 usedForHorizon h45
+prop b442 invalidFor h23
+prop b442 usedForHorizon h23
+prop b443 invalidFor h13
+prop b443 usedForHorizon h13
+prop b444 invalidFor h20
+prop b444 usedForHorizon h20
+prop b445 usedForHorizon h49
+prop b446 invalidFor h19
+prop b446 usedForHorizon h19
+prop b447 invalidFor h39
+prop b447 usedForHorizon h39
+prop b448 usedForHorizon h47
+prop b449 invalidFor h4
+prop b449 invalidFor h46
+prop b449 usedForHorizon h4
+prop b449 usedForHorizon h46
+prop b45 usedForHorizon h37
+prop b450 usedForHorizon h49
+prop b451 invalidFor h18
+prop b451 usedForHorizon h18
+prop b452 usedForHorizon h2
+prop b452 usedForHorizon h39
+prop b453 usedForHorizon h33
+prop b454 invalidFor h2
+prop b454 usedForHorizon h2
+prop b455 invalidFor h36
+prop b455 usedForHorizon h36
+prop b456 invalidFor h45
+prop b456 usedForHorizon h45
+prop b457 usedForHorizon h24
+prop b458 invalidFor h47
+prop b458 usedForHorizon h47
+prop b459 invalidFor h29
+prop b459 usedForHorizon h29
+prop b46 invalidFor h28
+prop b46 usedForHorizon h28
+prop b460 usedForHorizon h25
+prop b461 invalidFor h4
+prop b461 usedForHorizon h4
+prop b462 usedForHorizon h3
+prop b463 invalidFor h48
+prop b463 usedForHorizon h48
+prop b464 invalidFor h15
+prop b464 usedForHorizon h15
+prop b465 invalidFor h19
+prop b465 usedForHorizon h19
+prop b466 usedForHorizon h38
+prop b467 usedForHorizon h36
+prop b468 invalidFor h26
+prop b468 usedForHorizon h26
+prop b469 usedForHorizon h28
+prop b47 usedForHorizon h2
+prop b470 usedForHorizon h39
+prop b471 invalidFor h33
+prop b471 usedForHorizon h33
+prop b472 usedForHorizon h20
+prop b473 invalidFor h42
+prop b473 usedForHorizon h42
+prop b474 invalidFor h12
+prop b474 usedForHorizon h12
+prop b475 usedForHorizon h40
+prop b476 invalidFor h34
+prop b476 usedForHorizon h34
+prop b477 usedForHorizon h31
+prop b478 invalidFor h17
+prop b478 usedForHorizon h17
+prop b479 invalidFor h37
+prop b479 usedForHorizon h37
+prop b48 usedForHorizon h18
+prop b480 usedForHorizon h33
+prop b481 invalidFor h44
+prop b481 usedForHorizon h44
+prop b482 usedForHorizon h22
+prop b482 usedForHorizon h30
+prop b483 invalidFor h46
+prop b483 usedForHorizon h46
+prop b484 invalidFor h13
+prop b484 usedForHorizon h13
+prop b485 usedForHorizon h24
+prop b486 usedForHorizon h18
+prop b487 invalidFor h32
+prop b487 usedForHorizon h32
+prop b488 invalidFor h5
+prop b488 usedForHorizon h5
+prop b489 invalidFor h29
+prop b489 usedForHorizon h29
+prop b49 invalidFor h7
+prop b49 usedForHorizon h7
+prop b490 usedForHorizon h27
+prop b491 invalidFor h8
+prop b491 usedForHorizon h8
+prop b492 invalidFor h7
+prop b492 usedForHorizon h7
+prop b493 usedForHorizon h6
+prop b494 invalidFor h11
+prop b494 usedForHorizon h11
+prop b495 usedForHorizon h2
+prop b496 usedForHorizon h4
+prop b497 invalidFor h28
+prop b497 usedForHorizon h28
+prop b498 usedForHorizon h41
+prop b499 usedForHorizon h5
+prop b5 invalidFor h22
+prop b5 usedForHorizon h22
+prop b50 invalidFor h28
+prop b50 usedForHorizon h28
+prop b500 usedForHorizon h11
+prop b501 invalidFor h43
+prop b501 usedForHorizon h43
+prop b502 invalidFor h45
+prop b502 usedForHorizon h45
+prop b503 invalidFor h23
+prop b503 usedForHorizon h23
+prop b504 usedForHorizon h0
+prop b505 usedForHorizon h15
+prop b506 invalidFor h19
+prop b506 usedForHorizon h19
+prop b507 usedForHorizon h4
+prop b508 invalidFor h19
+prop b508 usedForHorizon h19
+prop b509 usedForHorizon h25
+prop b51 invalidFor h16
+prop b51 usedForHorizon h16
+prop b510 invalidFor h48
+prop b510 usedForHorizon h48
+prop b511 usedForHorizon h18
+prop b511 usedForHorizon h48
+prop b512 invalidFor h23
+prop b512 usedForHorizon h23
+prop b513 usedForHorizon h48
+prop b514 usedForHorizon h1
+prop b515 usedForHorizon h21
+prop b516 invalidFor h47
+prop b516 usedForHorizon h47
+prop b517 usedForHorizon h20
+prop b518 usedForHorizon h2
+prop b519 invalidFor h36
+prop b519 usedForHorizon h36
+prop b52 usedForHorizon h20
+prop b520 invalidFor h3
+prop b520 usedForHorizon h3
+prop b521 usedForHorizon h3
+prop b522 invalidFor h3
+prop b522 usedForHorizon h3
+prop b523 usedForHorizon h23
+prop b524 usedForHorizon h8
+prop b525 invalidFor h48
+prop b525 usedForHorizon h48
+prop b526 invalidFor h4
+prop b526 usedForHorizon h4
+prop b527 usedForHorizon h27
+prop b528 invalidFor h36
+prop b528 invalidFor h8
+prop b528 usedForHorizon h36
+prop b528 usedForHorizon h8
+prop b529 usedForHorizon h49
+prop b53 usedForHorizon h21
+prop b530 invalidFor h44
+prop b530 usedForHorizon h44
+prop b531 invalidFor h36
+prop b531 usedForHorizon h36
+prop b532 invalidFor h6
+prop b532 usedForHorizon h6
+prop b533 invalidFor h16
+prop b533 usedForHorizon h16
+prop b534 invalidFor h46
+prop b534 usedForHorizon h46
+prop b535 invalidFor h34
+prop b535 usedForHorizon h34
+prop b536 invalidFor h42
+prop b536 usedForHorizon h42
+prop b537 invalidFor h28
+prop b537 usedForHorizon h28
+prop b538 invalidFor h3
+prop b538 usedForHorizon h3
+prop b539 invalidFor h22
+prop b539 usedForHorizon h22
+prop b54 usedForHorizon h18
+prop b540 invalidFor h26
+prop b540 usedForHorizon h26
+prop b540 usedForHorizon h28
+prop b541 invalidFor h25
+prop b541 usedForHorizon h25
+prop b542 usedForHorizon h7
+prop b543 usedForHorizon h36
+prop b544 invalidFor h32
+prop b544 usedForHorizon h32
+prop b545 usedForHorizon h38
+prop b546 usedForHorizon h29
+prop b547 invalidFor h29
+prop b547 usedForHorizon h29
+prop b548 invalidFor h4
+prop b548 usedForHorizon h4
+prop b549 invalidFor h7
+prop b549 usedForHorizon h7
+prop b55 invalidFor h1
+prop b55 usedForHorizon h1
+prop b550 invalidFor h13
+prop b550 usedForHorizon h13
+prop b551 usedForHorizon h34
+prop b552 invalidFor h44
+prop b552 usedForHorizon h44
+prop b553 usedForHorizon h25
+prop b554 usedForHorizon h44
+prop b555 invalidFor h49
+prop b555 usedForHorizon h49
+prop b556 usedForHorizon h39
+prop b557 usedForHorizon h23
+prop b558 usedForHorizon h39
+prop b559 usedForHorizon h27
+prop b56 invalidFor h16
+prop b56 usedForHorizon h16
+prop b560 invalidFor h3
+prop b560 usedForHorizon h3
+prop b561 usedForHorizon h43
+prop b562 invalidFor h26
+prop b562 usedForHorizon h26
+prop b563 invalidFor h46
+prop b563 usedForHorizon h46
+prop b564 usedForHorizon h22
+prop b565 usedForHorizon h28
+prop b566 usedForHorizon h12
+prop b566 usedForHorizon h35
+prop b567 usedForHorizon h28
+prop b568 invalidFor h7
+prop b568 usedForHorizon h7
+prop b569 usedForHorizon h4
+prop b57 invalidFor h32
+prop b57 usedForHorizon h32
+prop b570 invalidFor h44
+prop b570 usedForHorizon h44
+prop b571 invalidFor h12
+prop b571 usedForHorizon h12
+prop b572 usedForHorizon h44
+prop b573 usedForHorizon h33
+prop b574 usedForHorizon h46
+prop b575 invalidFor h37
+prop b575 usedForHorizon h37
+prop b576 usedForHorizon h29
+prop b577 usedForHorizon h12
+prop b578 invalidFor h13
+prop b578 usedForHorizon h13
+prop b579 usedForHorizon h1
+prop b58 invalidFor h46
+prop b58 usedForHorizon h46
+prop b580 usedForHorizon h47
+prop b581 invalidFor h47
+prop b581 usedForHorizon h47
+prop b582 invalidFor h3
+prop b582 usedForHorizon h3
+prop b583 invalidFor h0
+prop b583 usedForHorizon h0
+prop b583 usedForHorizon h24
+prop b584 invalidFor h18
+prop b584 usedForHorizon h18
+prop b585 usedForHorizon h11
+prop b586 usedForHorizon h18
+prop b587 invalidFor h5
+prop b587 usedForHorizon h5
+prop b588 invalidFor h23
+prop b588 usedForHorizon h23
+prop b589 usedForHorizon h31
+prop b59 usedForHorizon h47
+prop b590 usedForHorizon h41
+prop b591 usedForHorizon h21
+prop b592 usedForHorizon h46
+prop b593 usedForHorizon h40
+prop b594 invalidFor h14
+prop b594 usedForHorizon h14
+prop b595 usedForHorizon h41
+prop b596 usedForHorizon h22
+prop b597 invalidFor h43
+prop b597 usedForHorizon h43
+prop b598 invalidFor h7
+prop b598 usedForHorizon h7
+prop b599 invalidFor h25
+prop b599 usedForHorizon h25
+prop b6 invalidFor h12
+prop b6 usedForHorizon h12
+prop b60 invalidFor h43
+prop b60 usedForHorizon h43
+prop b600 usedForHorizon h24
+prop b601 invalidFor h20
+prop b601 usedForHorizon h20
+prop b602 invalidFor h0
+prop b602 usedForHorizon h0
+prop b603 invalidFor h46
+prop b603 usedForHorizon h46
+prop b604 usedForHorizon h38
+prop b605 usedForHorizon h32
+prop b606 usedForHorizon h5
+prop b607 invalidFor h20
+prop b607 usedForHorizon h20
+prop b608 invalidFor h30
+prop b608 usedForHorizon h30
+prop b609 invalidFor h25
+prop b609 usedForHorizon h25
+prop b61 usedForHorizon h17
+prop b610 invalidFor h23
+prop b610 usedForHorizon h23
+prop b611 invalidFor h12
+prop b611 usedForHorizon h12
+prop b612 invalidFor h8
+prop b612 usedForHorizon h8
+prop b613 invalidFor h46
+prop b613 usedForHorizon h46
+prop b614 invalidFor h27
+prop b614 usedForHorizon h27
+prop b615 invalidFor h20
+prop b615 usedForHorizon h20
+prop b616 invalidFor h3
+prop b616 usedForHorizon h3
+prop b617 invalidFor h12
+prop b617 usedForHorizon h12
+prop b618 usedForHorizon h17
+prop b619 usedForHorizon h30
+prop b62 invalidFor h32
+prop b62 usedForHorizon h32
+prop b620 usedForHorizon h46
+prop b621 usedForHorizon h36
+prop b622 usedForHorizon h47
+prop b623 usedForHorizon h37
+prop b624 invalidFor h10
+prop b624 usedForHorizon h10
+prop b625 invalidFor h20
+prop b625 usedForHorizon h20
+prop b626 usedForHorizon h25
+prop b627 invalidFor h35
+prop b627 usedForHorizon h35
+prop b628 invalidFor h41
+prop b628 usedForHorizon h41
+prop b629 invalidFor h3
+prop b629 usedForHorizon h3
+prop b63 usedForHorizon h29
+prop b630 invalidFor h6
+prop b630 usedForHorizon h6
+prop b631 invalidFor h7
+prop b631 usedForHorizon h7
+prop b632 invalidFor h23
+prop b632 usedForHorizon h23
+prop b633 invalidFor h18
+prop b633 usedForHorizon h18
+prop b634 invalidFor h15
+prop b634 usedForHorizon h15
+prop b635 invalidFor h25
+prop b635 usedForHorizon h25
+prop b636 usedForHorizon h17
+prop b637 invalidFor h0
+prop b637 usedForHorizon h0
+prop b638 invalidFor h34
+prop b638 usedForHorizon h34
+prop b639 invalidFor h39
+prop b639 usedForHorizon h39
+prop b64 invalidFor h4
+prop b64 usedForHorizon h4
+prop b640 usedForHorizon h13
+prop b641 usedForHorizon h27
+prop b642 invalidFor h6
+prop b642 usedForHorizon h6
+prop b643 invalidFor h23
+prop b643 usedForHorizon h23
+prop b644 usedForHorizon h47
+prop b645 usedForHorizon h45
+prop b646 usedForHorizon h24
+prop b647 invalidFor h36
+prop b647 usedForHorizon h36
+prop b648 invalidFor h32
+prop b648 usedForHorizon h32
+prop b649 usedForHorizon h44
+prop b65 usedForHorizon h12
+prop b650 usedForHorizon h10
+prop b651 invalidFor h40
+prop b651 usedForHorizon h40
+prop b652 invalidFor h29
+prop b652 usedForHorizon h29
+prop b653 invalidFor h25
+prop b653 usedForHorizon h25
+prop b654 invalidFor h23
+prop b654 usedForHorizon h23
+prop b655 usedForHorizon h37
+prop b656 usedForHorizon h12
+prop b657 invalidFor h9
+prop b657 usedForHorizon h9
+prop b658 usedForHorizon h37
+prop b659 usedForHorizon h36
+prop b66 invalidFor h31
+prop b66 usedForHorizon h31
+prop b660 invalidFor h21
+prop b660 usedForHorizon h21
+prop b661 invalidFor h10
+prop b661 usedForHorizon h10
+prop b662 invalidFor h35
+prop b662 usedForHorizon h35
+prop b663 invalidFor h33
+prop b663 usedForHorizon h33
+prop b664 usedForHorizon h43
+prop b665 invalidFor h48
+prop b665 usedForHorizon h48
+prop b666 usedForHorizon h15
+prop b666 usedForHorizon h34
+prop b667 invalidFor h15
+prop b667 usedForHorizon h15
+prop b668 invalidFor h25
+prop b668 usedForHorizon h25
+prop b669 usedForHorizon h31
+prop b67 usedForHorizon h33
+prop b670 usedForHorizon h25
+prop b671 invalidFor h27
+prop b671 usedForHorizon h27
+prop b672 invalidFor h11
+prop b672 usedForHorizon h11
+prop b673 usedForHorizon h16
+prop b674 invalidFor h33
+prop b674 usedForHorizon h33
+prop b675 usedForHorizon h1
+prop b676 invalidFor h23
+prop b676 usedForHorizon h23
+prop b677 usedForHorizon h31
+prop b678 invalidFor h13
+prop b678 usedForHorizon h13
+prop b679 usedForHorizon h2
+prop b679 usedForHorizon h33
+prop b68 usedForHorizon h6
+prop b680 usedForHorizon h28
+prop b681 usedForHorizon h45
+prop b682 usedForHorizon h41
+prop b683 invalidFor h17
+prop b683 usedForHorizon h17
+prop b684 invalidFor h23
+prop b684 usedForHorizon h23
+prop b685 usedForHorizon h22
+prop b686 invalidFor h12
+prop b686 usedForHorizon h12
+prop b687 invalidFor h43
+prop b687 usedForHorizon h43
+prop b688 invalidFor h31
+prop b688 usedForHorizon h31
+prop b689 invalidFor h25
+prop b689 usedForHorizon h25
+prop b69 invalidFor h23
+prop b69 usedForHorizon h23
+prop b690 usedForHorizon h36
+prop b691 usedForHorizon h33
+prop b692 usedForHorizon h40
+prop b693 usedForHorizon h15
+prop b694 invalidFor h46
+prop b694 usedForHorizon h46
+prop b695 usedForHorizon h34
+prop b696 invalidFor h32
+prop b696 usedForHorizon h32
+prop b697 invalidFor h27
+prop b697 usedForHorizon h27
+prop b698 invalidFor h23
+prop b698 usedForHorizon h23
+prop b699 usedForHorizon h23
+prop b7 usedForHorizon h49
+prop b70 invalidFor h3
+prop b70 usedForHorizon h24
+prop b70 usedForHorizon h3
+prop b700 usedForHorizon h8
+prop b701 invalidFor h23
+prop b701 usedForHorizon h23
+prop b702 invalidFor h45
+prop b702 usedForHorizon h45
+prop b703 usedForHorizon h49
+prop b704 invalidFor h34
+prop b704 usedForHorizon h34
+prop b705 invalidFor h35
+prop b705 usedForHorizon h35
+prop b706 usedForHorizon h31
+prop b707 invalidFor h38
+prop b707 usedForHorizon h38
+prop b708 invalidFor h23
+prop b708 usedForHorizon h23
+prop b709 invalidFor h2
+prop b709 usedForHorizon h2
+prop b71 usedForHorizon h33
+prop b710 invalidFor h15
+prop b710 invalidFor h17
+prop b710 usedForHorizon h15
+prop b710 usedForHorizon h17
+prop b711 usedForHorizon h1
+prop b712 invalidFor h4
+prop b712 usedForHorizon h4
+prop b713 invalidFor h24
+prop b713 usedForHorizon h24
+prop b714 usedForHorizon h5
+prop b715 invalidFor h22
+prop b715 usedForHorizon h22
+prop b716 usedForHorizon h17
+prop b717 invalidFor h5
+prop b717 usedForHorizon h5
+prop b718 invalidFor h20
+prop b718 usedForHorizon h20
+prop b719 usedForHorizon h15
+prop b72 usedForHorizon h20
+prop b720 usedForHorizon h41
+prop b721 invalidFor h12
+prop b721 invalidFor h14
+prop b721 usedForHorizon h12
+prop b721 usedForHorizon h14
+prop b722 invalidFor h16
+prop b722 usedForHorizon h16
+prop b723 invalidFor h27
+prop b723 usedForHorizon h27
+prop b724 invalidFor h0
+prop b724 usedForHorizon h0
+prop b725 invalidFor h29
+prop b725 usedForHorizon h29
+prop b726 usedForHorizon h18
+prop b727 invalidFor h0
+prop b727 usedForHorizon h0
+prop b728 invalidFor h41
+prop b728 usedForHorizon h41
+prop b729 invalidFor h30
+prop b729 usedForHorizon h30
+prop b73 invalidFor h26
+prop b73 usedForHorizon h26
+prop b730 usedForHorizon h21
+prop b731 usedForHorizon h34
+prop b732 invalidFor h35
+prop b732 usedForHorizon h35
+prop b733 invalidFor h5
+prop b733 usedForHorizon h5
+prop b734 invalidFor h19
+prop b734 usedForHorizon h19
+prop b735 invalidFor h15
+prop b735 usedForHorizon h15
+prop b736 usedForHorizon h45
+prop b737 usedForHorizon h23
+prop b738 usedForHorizon h1
+prop b739 invalidFor h30
+prop b739 usedForHorizon h30
+prop b74 usedForHorizon h25
+prop b740 invalidFor h21
+prop b740 usedForHorizon h21
+prop b741 usedForHorizon h9
+prop b742 invalidFor h25
+prop b742 usedForHorizon h25
+prop b743 invalidFor h12
+prop b743 usedForHorizon h12
+prop b744 usedForHorizon h5
+prop b745 usedForHorizon h16
+prop b746 usedForHorizon h12
+prop b747 invalidFor h7
+prop b747 usedForHorizon h7
+prop b748 usedForHorizon h19
+prop b749 usedForHorizon h2
+prop b75 usedForHorizon h17
+prop b750 invalidFor h25
+prop b750 usedForHorizon h25
+prop b751 usedForHorizon h6
+prop b752 usedForHorizon h18
+prop b753 invalidFor h15
+prop b753 invalidFor h42
+prop b753 usedForHorizon h15
+prop b753 usedForHorizon h42
+prop b754 usedForHorizon h27
+prop b755 invalidFor h39
+prop b755 usedForHorizon h39
+prop b756 usedForHorizon h21
+prop b757 invalidFor h2
+prop b757 usedForHorizon h2
+prop b758 invalidFor h23
+prop b758 usedForHorizon h23
+prop b759 invalidFor h26
+prop b759 usedForHorizon h26
+prop b76 usedForHorizon h25
+prop b760 usedForHorizon h18
+prop b761 invalidFor h39
+prop b761 usedForHorizon h39
+prop b762 invalidFor h1
+prop b762 usedForHorizon h1
+prop b763 usedForHorizon h29
+prop b764 invalidFor h39
+prop b764 usedForHorizon h39
+prop b765 usedForHorizon h2
+prop b766 invalidFor h36
+prop b766 usedForHorizon h36
+prop b767 invalidFor h1
+prop b767 usedForHorizon h1
+prop b768 invalidFor h6
+prop b768 usedForHorizon h6
+prop b769 usedForHorizon h40
+prop b77 usedForHorizon h8
+prop b770 usedForHorizon h30
+prop b770 usedForHorizon h43
+prop b771 invalidFor h33
+prop b771 usedForHorizon h33
+prop b772 usedForHorizon h22
+prop b773 usedForHorizon h20
+prop b774 invalidFor h34
+prop b774 usedForHorizon h34
+prop b775 usedForHorizon h18
+prop b776 invalidFor h16
+prop b776 usedForHorizon h16
+prop b777 usedForHorizon h21
+prop b777 usedForHorizon h34
+prop b778 usedForHorizon h47
+prop b779 invalidFor h26
+prop b779 usedForHorizon h26
+prop b78 invalidFor h18
+prop b78 usedForHorizon h18
+prop b780 invalidFor h28
+prop b780 usedForHorizon h28
+prop b781 invalidFor h12
+prop b781 usedForHorizon h12
+prop b782 usedForHorizon h5
+prop b783 usedForHorizon h10
+prop b784 usedForHorizon h37
+prop b785 usedForHorizon h4
+prop b786 usedForHorizon h11
+prop b787 usedForHorizon h30
+prop b788 usedForHorizon h3
+prop b789 usedForHorizon h36
+prop b79 invalidFor h32
+prop b79 usedForHorizon h32
+prop b790 invalidFor h6
+prop b790 usedForHorizon h6
+prop b791 usedForHorizon h41
+prop b792 invalidFor h31
+prop b792 usedForHorizon h31
+prop b793 usedForHorizon h3
+prop b794 usedForHorizon h36
+prop b794 usedForHorizon h49
+prop b795 usedForHorizon h0
+prop b796 invalidFor h13
+prop b796 usedForHorizon h13
+prop b797 invalidFor h0
+prop b797 usedForHorizon h0
+prop b798 usedForHorizon h4
+prop b799 usedForHorizon h18
+prop b8 invalidFor h1
+prop b8 usedForHorizon h1
+prop b80 invalidFor h22
+prop b80 usedForHorizon h22
+prop b800 invalidFor h39
+prop b800 usedForHorizon h39
+prop b801 usedForHorizon h37
+prop b802 invalidFor h23
+prop b802 usedForHorizon h23
+prop b803 invalidFor h23
+prop b803 usedForHorizon h23
+prop b804 usedForHorizon h37
+prop b805 invalidFor h41
+prop b805 usedForHorizon h41
+prop b806 invalidFor h18
+prop b806 usedForHorizon h18
+prop b807 usedForHorizon h15
+prop b808 usedForHorizon h31
+prop b809 usedForHorizon h26
+prop b81 invalidFor h11
+prop b81 usedForHorizon h11
+prop b810 invalidFor h31
+prop b810 usedForHorizon h31
+prop b811 usedForHorizon h44
+prop b812 usedForHorizon h30
+prop b813 usedForHorizon h25
+prop b814 invalidFor h36
+prop b814 usedForHorizon h36
+prop b815 usedForHorizon h48
+prop b816 invalidFor h32
+prop b816 usedForHorizon h32
+prop b817 usedForHorizon h41
+prop b818 invalidFor h26
+prop b818 usedForHorizon h26
+prop b819 usedForHorizon h38
+prop b82 invalidFor h11
+prop b82 usedForHorizon h11
+prop b820 usedForHorizon h9
+prop b821 usedForHorizon h35
+prop b822 invalidFor h47
+prop b822 usedForHorizon h47
+prop b823 invalidFor h26
+prop b823 usedForHorizon h26
+prop b824 invalidFor h48
+prop b824 usedForHorizon h48
+prop b825 usedForHorizon h23
+prop b826 invalidFor h31
+prop b826 usedForHorizon h31
+prop b827 usedForHorizon h20
+prop b828 usedForHorizon h33
+prop b829 usedForHorizon h28
+prop b83 invalidFor h34
+prop b83 usedForHorizon h34
+prop b830 usedForHorizon h42
+prop b831 invalidFor h6
+prop b831 usedForHorizon h6
+prop b832 invalidFor h45
+prop b832 usedForHorizon h45
+prop b833 usedForHorizon h2
+prop b834 usedForHorizon h17
+prop b835 invalidFor h5
+prop b835 usedForHorizon h5
+prop b836 invalidFor h6
+prop b836 usedForHorizon h6
+prop b837 invalidFor h12
+prop b837 usedForHorizon h12
+prop b838 usedForHorizon h32
+prop b839 invalidFor h5
+prop b839 usedForHorizon h5
+prop b84 invalidFor h38
+prop b84 usedForHorizon h38
+prop b840 invalidFor h30
+prop b840 usedForHorizon h30
+prop b841 invalidFor h43
+prop b841 usedForHorizon h43
+prop b842 usedForHorizon h31
+prop b843 usedForHorizon h46
+prop b844 invalidFor h26
+prop b844 usedForHorizon h26
+prop b845 usedForHorizon h28
+prop b846 invalidFor h11
+prop b846 usedForHorizon h11
+prop b847 invalidFor h36
+prop b847 usedForHorizon h36
+prop b848 usedForHorizon h41
+prop b849 usedForHorizon h41
+prop b85 usedForHorizon h7
+prop b850 usedForHorizon h41
+prop b851 invalidFor h33
+prop b851 usedForHorizon h33
+prop b852 invalidFor h7
+prop b852 usedForHorizon h7
+prop b853 usedForHorizon h39
+prop b853 usedForHorizon h46
+prop b854 invalidFor h5
+prop b854 usedForHorizon h5
+prop b855 usedForHorizon h27
+prop b855 usedForHorizon h28
+prop b856 invalidFor h46
+prop b856 usedForHorizon h46
+prop b857 invalidFor h39
+prop b857 usedForHorizon h39
+prop b858 usedForHorizon h48
+prop b859 invalidFor h46
+prop b859 usedForHorizon h46
+prop b86 invalidFor h36
+prop b86 usedForHorizon h36
+prop b860 invalidFor h23
+prop b860 usedForHorizon h23
+prop b861 invalidFor h20
+prop b861 usedForHorizon h20
+prop b862 usedForHorizon h29
+prop b863 invalidFor h41
+prop b863 usedForHorizon h41
+prop b864 invalidFor h7
+prop b864 usedForHorizon h7
+prop b865 invalidFor h21
+prop b865 invalidFor h34
+prop b865 usedForHorizon h21
+prop b865 usedForHorizon h34
+prop b866 usedForHorizon h39
+prop b867 usedForHorizon h33
+prop b868 invalidFor h48
+prop b868 invalidFor h6
+prop b868 usedForHorizon h48
+prop b868 usedForHorizon h6
+prop b869 invalidFor h44
+prop b869 usedForHorizon h44
+prop b87 usedForHorizon h22
+prop b870 usedForHorizon h1
+prop b871 invalidFor h7
+prop b871 usedForHorizon h7
+prop b872 invalidFor h49
+prop b872 usedForHorizon h49
+prop b873 usedForHorizon h18
+prop b874 invalidFor h3
+prop b874 usedForHorizon h3
+prop b875 usedForHorizon h28
+prop b876 usedForHorizon h9
+prop b877 invalidFor h15
+prop b877 usedForHorizon h15
+prop b878 invalidFor h31
+prop b878 usedForHorizon h31
+prop b879 usedForHorizon h35
+prop b88 usedForHorizon h25
+prop b880 invalidFor h26
+prop b880 usedForHorizon h26
+prop b881 invalidFor h8
+prop b881 usedForHorizon h8
+prop b882 invalidFor h0
+prop b882 usedForHorizon h0
+prop b883 invalidFor h25
+prop b883 usedForHorizon h25
+prop b884 invalidFor h29
+prop b884 usedForHorizon h29
+prop b885 usedForHorizon h15
+prop b886 usedForHorizon h17
+prop b887 usedForHorizon h22
+prop b888 invalidFor h36
+prop b888 invalidFor h41
+prop b888 usedForHorizon h36
+prop b888 usedForHorizon h41
+prop b889 invalidFor h18
+prop b889 usedForHorizon h18
+prop b89 invalidFor h39
+prop b89 usedForHorizon h39
+prop b890 usedForHorizon h40
+prop b891 usedForHorizon h36
+prop b892 invalidFor h6
+prop b892 usedForHorizon h6
+prop b893 invalidFor h19
+prop b893 usedForHorizon h19
+prop b894 usedForHorizon h23
+prop b895 invalidFor h43
+prop b895 usedForHorizon h43
+prop b896 invalidFor h13
+prop b896 usedForHorizon h13
+prop b897 invalidFor h19
+prop b897 usedForHorizon h19
+prop b898 usedForHorizon h11
+prop b899 usedForHorizon h16
+prop b9 usedForHorizon h14
+prop b9 usedForHorizon h30
+prop b90 invalidFor h0
+prop b90 usedForHorizon h0
+prop b900 invalidFor h0
+prop b900 usedForHorizon h0
+prop b901 usedForHorizon h47
+prop b902 invalidFor h48
+prop b902 usedForHorizon h48
+prop b903 invalidFor h39
+prop b903 usedForHorizon h39
+prop b904 invalidFor h39
+prop b904 usedForHorizon h39
+prop b905 invalidFor h10
+prop b905 usedForHorizon h10
+prop b906 invalidFor h3
+prop b906 usedForHorizon h3
+prop b907 invalidFor h30
+prop b907 usedForHorizon h30
+prop b908 invalidFor h18
+prop b908 usedForHorizon h18
+prop b909 usedForHorizon h8
+prop b91 invalidFor h25
+prop b91 usedForHorizon h25
+prop b910 invalidFor h5
+prop b910 usedForHorizon h5
+prop b911 usedForHorizon h9
+prop b912 usedForHorizon h16
+prop b912 usedForHorizon h25
+prop b913 usedForHorizon h0
+prop b914 usedForHorizon h46
+prop b915 invalidFor h32
+prop b915 usedForHorizon h32
+prop b916 invalidFor h49
+prop b916 usedForHorizon h49
+prop b917 usedForHorizon h14
+prop b917 usedForHorizon h19
+prop b918 invalidFor h18
+prop b918 usedForHorizon h18
+prop b919 invalidFor h25
+prop b919 usedForHorizon h25
+prop b92 invalidFor h39
+prop b92 usedForHorizon h39
+prop b920 invalidFor h45
+prop b920 usedForHorizon h45
+prop b921 usedForHorizon h22
+prop b922 invalidFor h38
+prop b922 usedForHorizon h38
+prop b923 usedForHorizon h1
+prop b924 invalidFor h9
+prop b924 usedForHorizon h9
+prop b925 invalidFor h0
+prop b925 usedForHorizon h0
+prop b926 usedForHorizon h32
+prop b927 usedForHorizon h1
+prop b928 usedForHorizon h2
+prop b929 usedForHorizon h1
+prop b929 usedForHorizon h27
+prop b93 invalidFor h9
+prop b93 usedForHorizon h9
+prop b930 usedForHorizon h16
+prop b931 invalidFor h31
+prop b931 usedForHorizon h31
+prop b932 invalidFor h43
+prop b932 usedForHorizon h43
+prop b933 invalidFor h23
+prop b933 usedForHorizon h23
+prop b934 usedForHorizon h42
+prop b935 invalidFor h49
+prop b935 usedForHorizon h49
+prop b936 usedForHorizon h8
+prop b937 usedForHorizon h49
+prop b938 invalidFor h15
+prop b938 usedForHorizon h15
+prop b939 invalidFor h21
+prop b939 usedForHorizon h21
+prop b94 invalidFor h27
+prop b94 usedForHorizon h27
+prop b940 usedForHorizon h5
+prop b941 invalidFor h46
+prop b941 usedForHorizon h46
+prop b942 invalidFor h39
+prop b942 usedForHorizon h39
+prop b943 invalidFor h23
+prop b943 usedForHorizon h23
+prop b944 usedForHorizon h31
+prop b945 invalidFor h13
+prop b945 usedForHorizon h13
+prop b946 usedForHorizon h10
+prop b947 usedForHorizon h25
+prop b948 usedForHorizon h20
+prop b949 invalidFor h14
+prop b949 usedForHorizon h14
+prop b949 usedForHorizon h33
+prop b95 invalidFor h26
+prop b95 usedForHorizon h26
+prop b950 invalidFor h40
+prop b950 usedForHorizon h40
+prop b951 invalidFor h20
+prop b951 invalidFor h24
+prop b951 usedForHorizon h20
+prop b951 usedForHorizon h24
+prop b952 usedForHorizon h2
+prop b953 usedForHorizon h33
+prop b954 usedForHorizon h11
+prop b955 usedForHorizon h3
+prop b956 invalidFor h29
+prop b956 usedForHorizon h29
+prop b957 usedForHorizon h37
+prop b958 usedForHorizon h40
+prop b959 invalidFor h22
+prop b959 usedForHorizon h22
+prop b96 usedForHorizon h24
+prop b96 usedForHorizon h5
+prop b960 usedForHorizon h37
+prop b961 invalidFor h1
+prop b961 usedForHorizon h1
+prop b962 invalidFor h20
+prop b962 usedForHorizon h20
+prop b963 invalidFor h29
+prop b963 usedForHorizon h29
+prop b964 usedForHorizon h2
+prop b965 invalidFor h33
+prop b965 usedForHorizon h33
+prop b966 invalidFor h23
+prop b966 usedForHorizon h23
+prop b967 usedForHorizon h45
+prop b968 usedForHorizon h20
+prop b969 invalidFor h16
+prop b969 usedForHorizon h16
+prop b97 invalidFor h2
+prop b97 usedForHorizon h2
+prop b970 usedForHorizon h41
+prop b971 usedForHorizon h18
+prop b972 invalidFor h24
+prop b972 usedForHorizon h24
+prop b973 usedForHorizon h4
+prop b974 usedForHorizon h35
+prop b975 usedForHorizon h31
+prop b976 usedForHorizon h26
+prop b977 usedForHorizon h16
+prop b978 invalidFor h31
+prop b978 usedForHorizon h31
+prop b979 invalidFor h47
+prop b979 usedForHorizon h47
+prop b98 usedForHorizon h49
+prop b980 usedForHorizon h10
+prop b981 usedForHorizon h20
+prop b982 invalidFor h15
+prop b982 usedForHorizon h15
+prop b983 usedForHorizon h27
+prop b984 invalidFor h12
+prop b984 usedForHorizon h12
+prop b985 usedForHorizon h0
+prop b986 usedForHorizon h35
+prop b987 usedForHorizon h42
+prop b988 invalidFor h0
+prop b988 usedForHorizon h0
+prop b989 invalidFor h12
+prop b989 invalidFor h28
+prop b989 usedForHorizon h12
+prop b989 usedForHorizon h28
+prop b99 invalidFor h21
+prop b99 usedForHorizon h21
+prop b990 usedForHorizon h27
+prop b991 invalidFor h6
+prop b991 usedForHorizon h6
+prop b992 usedForHorizon h0
+prop b993 usedForHorizon h46
+prop b994 usedForHorizon h18
+prop b995 usedForHorizon h44
+prop b996 invalidFor h0
+prop b996 usedForHorizon h0
+prop b997 usedForHorizon h3
+prop b998 usedForHorizon h30
+prop b999 usedForHorizon h42
+prop d0 hasGranularity gweek
+prop d1 hasGranularity gday
+prop d10 hasGranularity gday
+prop d11 hasGranularity gmonth
+prop d12 hasGranularity gmonth
+prop d13 hasGranularity gday
+prop d14 hasGranularity gday
+prop d15 hasGranularity gmonth
+prop d16 hasGranularity gweek
+prop d17 hasGranularity gmonth
+prop d18 hasGranularity gmonth
+prop d19 hasGranularity gday
+prop d2 hasGranularity gday
+prop d20 hasGranularity gday
+prop d21 hasGranularity gweek
+prop d22 hasGranularity gday
+prop d23 hasGranularity gday
+prop d24 hasGranularity gmonth
+prop d25 hasGranularity gmonth
+prop d26 hasGranularity gday
+prop d27 hasGranularity gday
+prop d28 hasGranularity gday
+prop d29 hasGranularity gweek
+prop d3 hasGranularity gweek
+prop d30 hasGranularity gday
+prop d31 hasGranularity gday
+prop d32 hasGranularity gday
+prop d33 hasGranularity gday
+prop d34 hasGranularity gweek
+prop d35 hasGranularity gday
+prop d36 hasGranularity gday
+prop d37 hasGranularity gmonth
+prop d38 hasGranularity gweek
+prop d39 hasGranularity gday
+prop d4 hasGranularity gday
+prop d40 hasGranularity gmonth
+prop d41 hasGranularity gmonth
+prop d42 hasGranularity gweek
+prop d43 hasGranularity gmonth
+prop d44 hasGranularity gweek
+prop d45 hasGranularity gweek
+prop d46 hasGranularity gmonth
+prop d47 hasGranularity gmonth
+prop d48 hasGranularity gday
+prop d49 hasGranularity gweek
+prop d5 hasGranularity gmonth
+prop d50 hasGranularity gday
+prop d51 hasGranularity gday
+prop d52 hasGranularity gday
+prop d53 hasGranularity gweek
+prop d54 hasGranularity gmonth
+prop d55 hasGranularity gmonth
+prop d56 hasGranularity gweek
+prop d57 hasGranularity gmonth
+prop d58 hasGranularity gweek
+prop d59 hasGranularity gday
+prop d6 hasGranularity gday
+prop d60 hasGranularity gday
+prop d61 hasGranularity gweek
+prop d62 hasGranularity gmonth
+prop d63 hasGranularity gweek
+prop d64 hasGranularity gday
+prop d65 hasGranularity gmonth
+prop d66 hasGranularity gmonth
+prop d67 hasGranularity gmonth
+prop d68 hasGranularity gweek
+prop d69 hasGranularity gweek
+prop d7 hasGranularity gmonth
+prop d70 hasGranularity gmonth
+prop d71 hasGranularity gmonth
+prop d72 hasGranularity gday
+prop d73 hasGranularity gweek
+prop d74 hasGranularity gday
+prop d75 hasGranularity gday
+prop d76 hasGranularity gweek
+prop d77 hasGranularity gday
+prop d78 hasGranularity gmonth
+prop d79 hasGranularity gweek
+prop d8 hasGranularity gmonth
+prop d80 hasGranularity gweek
+prop d81 hasGranularity gweek
+prop d82 hasGranularity gweek
+prop d83 hasGranularity gmonth
+prop d84 hasGranularity gweek
+prop d85 hasGranularity gmonth
+prop d86 hasGranularity gmonth
+prop d87 hasGranularity gday
+prop d88 hasGranularity gmonth
+prop d89 hasGranularity gday
+prop d9 hasGranularity gmonth
+prop d90 hasGranularity gmonth
+prop d91 hasGranularity gmonth
+prop d92 hasGranularity gweek
+prop d93 hasGranularity gday
+prop d94 hasGranularity gmonth
+prop d95 hasGranularity gweek
+prop d96 hasGranularity gmonth
+prop d97 hasGranularity gday
+prop d98 hasGranularity gmonth
+prop d99 hasGranularity gmonth
+prop m0 InapplicableMethod d40
+prop m0 appliesTo d40
+prop m0 appliesTo d77
+prop m0 hasMinGranularity gday
+prop m1 appliesTo d20
+prop m1 appliesTo d27
+prop m1 hasMinGranularity gmonth
+prop m10 InapplicableMethod d55
+prop m10 appliesTo d13
+prop m10 appliesTo d55
+prop m10 hasMinGranularity gday
+prop m11 InapplicableMethod d41
+prop m11 appliesTo d31
+prop m11 appliesTo d41
+prop m11 hasMinGranularity gday
+prop m12 appliesTo d13
+prop m12 appliesTo d99
+prop m12 hasMinGranularity gmonth
+prop m13 InapplicableMethod d67
+prop m13 appliesTo d3
+prop m13 appliesTo d67
+prop m13 hasMinGranularity gweek
+prop m14 InapplicableMethod d65
+prop m14 appliesTo d19
+prop m14 appliesTo d65
+prop m14 hasMinGranularity gday
+prop m15 InapplicableMethod d11
+prop m15 appliesTo d11
+prop m15 appliesTo d30
+prop m15 hasMinGranularity gweek
+prop m16 appliesTo d52
+prop m16 appliesTo d55
+prop m16 hasMinGranularity gmonth
+prop m17 InapplicableMethod d9
+prop m17 appliesTo d82
+prop m17 appliesTo d9
+prop m17 hasMinGranularity gweek
+prop m18 InapplicableMethod d21
+prop m18 InapplicableMethod d42
+prop m18 appliesTo d21
+prop m18 appliesTo d42
+prop m18 hasMinGranularity gday
+prop m19 appliesTo d10
+prop m19 appliesTo d50
+prop m19 hasMinGranularity gday
+prop m2 InapplicableMethod d37
+prop m2 appliesTo d37
+prop m2 appliesTo d89
+prop m2 hasMinGranularity gweek
+prop m20 appliesTo d7
+prop m20 appliesTo d79
+prop m20 hasMinGranularity gmonth
+prop m21 appliesTo d52
+prop m21 appliesTo d59
+prop m21 hasMinGranularity gweek
+prop m22 appliesTo d33
+prop m22 appliesTo d8
+prop m22 hasMinGranularity gmonth
+prop m23 InapplicableMethod d18
+prop m23 InapplicableMethod d69
+prop m23 appliesTo d18
+prop m23 appliesTo d69
+prop m23 hasMinGranularity gday
+prop m24 appliesTo d23
+prop m24 appliesTo d31
+prop m24 hasMinGranularity gmonth
+prop m25 InapplicableMethod d94
+prop m25 appliesTo d26
+prop m25 appliesTo d94
+prop m25 hasMinGranularity gweek
+prop m26 appliesTo d35
+prop m26 appliesTo d80
+prop m26 hasMinGranularity gweek
+prop m27 appliesTo d56
+prop m27 appliesTo d79
+prop m27 hasMinGranularity gmonth
+prop m28 InapplicableMethod d80
+prop m28 InapplicableMethod d81
+prop m28 appliesTo d80
+prop m28 appliesTo d81
+prop m28 hasMinGranularity gday
+prop m29 appliesTo d25
+prop m29 appliesTo d35
+prop m29 hasMinGranularity gmonth
+prop m3 appliesTo d65
+prop m3 appliesTo d8
+prop m3 hasMinGranularity gmonth
+prop m30 InapplicableMethod d95
+prop m30 appliesTo d52
+prop m30 appliesTo d95
+prop m30 hasMinGranularity gday
+prop m31 appliesTo d6
+prop m31 appliesTo d67
+prop m31 hasMinGranularity gmonth
+prop m32 appliesTo d76
+prop m32 appliesTo d86
+prop m32 hasMinGranularity gmonth
+prop m33 InapplicableMethod d9
+prop m33 appliesTo d51
+prop m33 appliesTo d9
+prop m33 hasMinGranularity gweek
+prop m34 InapplicableMethod d17
+prop m34 appliesTo d14
+prop m34 appliesTo d17
+prop m34 hasMinGranularity gweek
+prop m35 InapplicableMethod d83
+prop m35 InapplicableMethod d88
+prop m35 appliesTo d83
+prop m35 appliesTo d88
+prop m35 hasMinGranularity gday
+prop m36 InapplicableMethod d18
+prop m36 appliesTo d18
+prop m36 appliesTo d26
+prop m36 hasMinGranularity gday
+prop m37 appliesTo d59
+prop m37 appliesTo d6
+prop m37 hasMinGranularity gday
+prop m38 appliesTo d77
+prop m38 appliesTo d83
+prop m38 hasMinGranularity gmonth
+prop m39 appliesTo d0
+prop m39 appliesTo d52
+prop m39 hasMinGranularity gweek
+prop m4 appliesTo d33
+prop m4 appliesTo d59
+prop m4 hasMinGranularity gweek
+prop m40 appliesTo d59
+prop m40 appliesTo d60
+prop m40 hasMinGranularity gmonth
+prop m41 appliesTo d36
+prop m41 appliesTo d75
+prop m41 hasMinGranularity gweek
+prop m42 appliesTo d3
+prop m42 appliesTo d7
+prop m42 hasMinGranularity gmonth
+prop m43 appliesTo d40
+prop m43 appliesTo d96
+prop m43 hasMinGranularity gmonth
+prop m44 appliesTo d95
+prop m44 appliesTo d99
+prop m44 hasMinGranularity gmonth
+prop m45 InapplicableMethod d99
+prop m45 appliesTo d64
+prop m45 appliesTo d99
+prop m45 hasMinGranularity gweek
+prop m46 appliesTo d22
+prop m46 appliesTo d88
+prop m46 hasMinGranularity gmonth
+prop m47 appliesTo d36
+prop m47 appliesTo d79
+prop m47 hasMinGranularity gweek
+prop m48 appliesTo d14
+prop m48 appliesTo d92
+prop m48 hasMinGranularity gmonth
+prop m49 appliesTo d57
+prop m49 appliesTo d7
+prop m49 hasMinGranularity gmonth
+prop m5 InapplicableMethod d15
+prop m5 appliesTo d15
+prop m5 appliesTo d23
+prop m5 hasMinGranularity gday
+prop m50 appliesTo d26
+prop m50 appliesTo d88
+prop m50 hasMinGranularity gmonth
+prop m51 appliesTo d81
+prop m51 appliesTo d95
+prop m51 hasMinGranularity gweek
+prop m52 appliesTo d72
+prop m52 appliesTo d95
+prop m52 hasMinGranularity gmonth
+prop m53 InapplicableMethod d40
+prop m53 appliesTo d35
+prop m53 appliesTo d40
+prop m53 hasMinGranularity gday
+prop m54 appliesTo d27
+prop m54 appliesTo d35
+prop m54 hasMinGranularity gweek
+prop m55 InapplicableMethod d92
+prop m55 InapplicableMethod d99
+prop m55 appliesTo d92
+prop m55 appliesTo d99
+prop m55 hasMinGranularity gday
+prop m56 InapplicableMethod d18
+prop m56 appliesTo d1
+prop m56 appliesTo d18
+prop m56 hasMinGranularity gweek
+prop m57 InapplicableMethod d38
+prop m57 InapplicableMethod d94
+prop m57 appliesTo d38
+prop m57 appliesTo d94
+prop m57 hasMinGranularity gday
+prop m58 appliesTo d20
+prop m58 appliesTo d49
+prop m58 hasMinGranularity gweek
+prop m59 appliesTo d39
+prop m59 appliesTo d84
+prop m59 hasMinGranularity gweek
+prop m6 appliesTo d30
+prop m6 appliesTo d89
+prop m6 hasMinGranularity gweek
+prop m60 InapplicableMethod d17
+prop m60 appliesTo d17
+prop m60 appliesTo d39
+prop m60 hasMinGranularity gweek
+prop m61 appliesTo d78
+prop m61 appliesTo d97
+prop m61 hasMinGranularity gmonth
+prop m62 appliesTo d36
+prop m62 appliesTo d60
+prop m62 hasMinGranularity gday
+prop m63 appliesTo d48
+prop m63 appliesTo d64
+prop m63 hasMinGranularity gday
+prop m64 InapplicableMethod d99
+prop m64 appliesTo d53
+prop m64 appliesTo d99
+prop m64 hasMinGranularity gweek
+prop m65 appliesTo d36
+prop m65 appliesTo d62
+prop m65 hasMinGranularity gmonth
+prop m66 InapplicableMethod d57
+prop m66 appliesTo d19
+prop m66 appliesTo d57
+prop m66 hasMinGranularity gweek
+prop m67 appliesTo d10
+prop m67 appliesTo d67
+prop m67 hasMinGranularity gmonth
+prop m68 InapplicableMethod d25
+prop m68 InapplicableMethod d98
+prop m68 appliesTo d25
+prop m68 appliesTo d98
+prop m68 hasMinGranularity gweek
+prop m69 InapplicableMethod d37
+prop m69 InapplicableMethod d94
+prop m69 appliesTo d37
+prop m69 appliesTo d94
+prop m69 hasMinGranularity gday
+prop m7 appliesTo d15
+prop m7 appliesTo d6
+prop m7 hasMinGranularity gmonth
+prop m70 appliesTo d5
+prop m70 appliesTo d54
+prop m70 hasMinGranularity gmonth
+prop m71 InapplicableMethod d88
+prop m71 appliesTo d50
+prop m71 appliesTo d88
+prop m71 hasMinGranularity gday
+prop m72 appliesTo d20
+prop m72 appliesTo d75
+prop m72 hasMinGranularity gmonth
+prop m73 InapplicableMethod d12
+prop m73 appliesTo d12
+prop m73 appliesTo d52
+prop m73 hasMinGranularity gweek
+prop m74 appliesTo d77
+prop m74 appliesTo d82
+prop m74 hasMinGranularity gweek
+prop m75 InapplicableMethod d86
+prop m75 appliesTo d86
+prop m75 appliesTo d92
+prop m75 hasMinGranularity gweek
+prop m76 appliesTo d26
+prop m76 appliesTo d6
+prop m76 hasMinGranularity gday
+prop m77 InapplicableMethod d41
+prop m77 appliesTo d30
+prop m77 appliesTo d41
+prop m77 hasMinGranularity gweek
+prop m78 InapplicableMethod d37
+prop m78 InapplicableMethod d83
+prop m78 appliesTo d37
+prop m78 appliesTo d83
+prop m78 hasMinGranularity gday
+prop m79 InapplicableMethod d70
+prop m79 appliesTo d36
+prop m79 appliesTo d70
+prop m79 hasMinGranularity gweek
+prop m8 InapplicableMethod d69
+prop m8 appliesTo d69
+prop m8 appliesTo d93
+prop m8 hasMinGranularity gday
+prop m80 InapplicableMethod d83
+prop m80 appliesTo d4
+prop m80 appliesTo d83
+prop m80 hasMinGranularity gweek
+prop m81 InapplicableMethod d38
+prop m81 InapplicableMethod d40
+prop m81 appliesTo d38
+prop m81 appliesTo d40
+prop m81 hasMinGranularity gday
+prop m82 InapplicableMethod d54
+prop m82 appliesTo d16
+prop m82 appliesTo d54
+prop m82 hasMinGranularity gweek
+prop m83 appliesTo d53
+prop m83 appliesTo d80
+prop m83 hasMinGranularity gmonth
+prop m84 InapplicableMethod d46
+prop m84 appliesTo d20
+prop m84 appliesTo d46
+prop m84 hasMinGranularity gday
+prop m85 appliesTo d63
+prop m85 appliesTo d95
+prop m85 hasMinGranularity gmonth
+prop m86 appliesTo d49
+prop m86 appliesTo d52
+prop m86 hasMinGranularity gweek
+prop m87 appliesTo d3
+prop m87 appliesTo d43
+prop m87 hasMinGranularity gmonth
+prop m88 InapplicableMethod d47
+prop m88 appliesTo d47
+prop m88 appliesTo d87
+prop m88 hasMinGranularity gday
+prop m89 InapplicableMethod d15
+prop m89 appliesTo d15
+prop m89 appliesTo d87
+prop m89 hasMinGranularity gday
+prop m9 InapplicableMethod d61
+prop m9 appliesTo d14
+prop m9 appliesTo d61
+prop m9 hasMinGranularity gday
+prop m90 appliesTo d10
+prop m90 appliesTo d13
+prop m90 hasMinGranularity gmonth
+prop m91 InapplicableMethod d45
+prop m91 InapplicableMethod d90
+prop m91 appliesTo d45
+prop m91 appliesTo d90
+prop m91 hasMinGranularity gday
+prop m92 appliesTo d44
+prop m92 appliesTo d98
+prop m92 hasMinGranularity gmonth
+prop m93 appliesTo d51
+prop m93 appliesTo d56
+prop m93 hasMinGranularity gweek
+prop m94 appliesTo d51
+prop m94 appliesTo d72
+prop m94 hasMinGranularity gweek
+prop m95 InapplicableMethod d43
+prop m95 appliesTo d43
+prop m95 appliesTo d97
+prop m95 hasMinGranularity gday
+prop m96 appliesTo d61
+prop m96 appliesTo d68
+prop m96 hasMinGranularity gmonth
+prop m97 appliesTo d28
+prop m97 appliesTo d4
+prop m97 hasMinGranularity gmonth
+prop m98 appliesTo d1
+prop m98 appliesTo d92
+prop m98 hasMinGranularity gweek
+prop m99 appliesTo d14
+prop m99 appliesTo d31
+prop m99 hasMinGranularity gday
+type b0 InvalidFeature
+type b0 JEPAFeatureBlock
+type b1 JEPAFeatureBlock
+type b10 JEPAFeatureBlock
+type b100 InvalidFeature
+type b100 JEPAFeatureBlock
+type b101 InvalidFeature
+type b101 JEPAFeatureBlock
+type b102 InvalidFeature
+type b102 JEPAFeatureBlock
+type b103 JEPAFeatureBlock
+type b104 JEPAFeatureBlock
+type b105 InvalidFeature
+type b105 JEPAFeatureBlock
+type b106 InvalidFeature
+type b106 JEPAFeatureBlock
+type b107 JEPAFeatureBlock
+type b108 InvalidFeature
+type b108 JEPAFeatureBlock
+type b109 InvalidFeature
+type b109 JEPAFeatureBlock
+type b11 InvalidFeature
+type b11 JEPAFeatureBlock
+type b110 JEPAFeatureBlock
+type b111 InvalidFeature
+type b111 JEPAFeatureBlock
+type b112 InvalidFeature
+type b112 JEPAFeatureBlock
+type b113 InvalidFeature
+type b113 JEPAFeatureBlock
+type b114 InvalidFeature
+type b114 JEPAFeatureBlock
+type b115 InvalidFeature
+type b115 JEPAFeatureBlock
+type b116 JEPAFeatureBlock
+type b117 JEPAFeatureBlock
+type b118 InvalidFeature
+type b118 JEPAFeatureBlock
+type b119 InvalidFeature
+type b119 JEPAFeatureBlock
+type b12 InvalidFeature
+type b12 JEPAFeatureBlock
+type b120 JEPAFeatureBlock
+type b121 JEPAFeatureBlock
+type b122 InvalidFeature
+type b122 JEPAFeatureBlock
+type b123 InvalidFeature
+type b123 JEPAFeatureBlock
+type b124 InvalidFeature
+type b124 JEPAFeatureBlock
+type b125 JEPAFeatureBlock
+type b126 JEPAFeatureBlock
+type b127 InvalidFeature
+type b127 JEPAFeatureBlock
+type b128 InvalidFeature
+type b128 JEPAFeatureBlock
+type b129 JEPAFeatureBlock
+type b13 InvalidFeature
+type b13 JEPAFeatureBlock
+type b130 InvalidFeature
+type b130 JEPAFeatureBlock
+type b131 InvalidFeature
+type b131 JEPAFeatureBlock
+type b132 JEPAFeatureBlock
+type b133 JEPAFeatureBlock
+type b134 InvalidFeature
+type b134 JEPAFeatureBlock
+type b135 JEPAFeatureBlock
+type b136 JEPAFeatureBlock
+type b137 JEPAFeatureBlock
+type b138 JEPAFeatureBlock
+type b139 JEPAFeatureBlock
+type b14 JEPAFeatureBlock
+type b140 InvalidFeature
+type b140 JEPAFeatureBlock
+type b141 InvalidFeature
+type b141 JEPAFeatureBlock
+type b142 InvalidFeature
+type b142 JEPAFeatureBlock
+type b143 InvalidFeature
+type b143 JEPAFeatureBlock
+type b144 JEPAFeatureBlock
+type b145 InvalidFeature
+type b145 JEPAFeatureBlock
+type b146 JEPAFeatureBlock
+type b147 JEPAFeatureBlock
+type b148 JEPAFeatureBlock
+type b149 JEPAFeatureBlock
+type b15 JEPAFeatureBlock
+type b150 JEPAFeatureBlock
+type b151 InvalidFeature
+type b151 JEPAFeatureBlock
+type b152 InvalidFeature
+type b152 JEPAFeatureBlock
+type b153 InvalidFeature
+type b153 JEPAFeatureBlock
+type b154 JEPAFeatureBlock
+type b155 InvalidFeature
+type b155 JEPAFeatureBlock
+type b156 JEPAFeatureBlock
+type b157 JEPAFeatureBlock
+type b158 JEPAFeatureBlock
+type b159 InvalidFeature
+type b159 JEPAFeatureBlock
+type b16 InvalidFeature
+type b16 JEPAFeatureBlock
+type b160 InvalidFeature
+type b160 JEPAFeatureBlock
+type b161 InvalidFeature
+type b161 JEPAFeatureBlock
+type b162 InvalidFeature
+type b162 JEPAFeatureBlock
+type b163 JEPAFeatureBlock
+type b164 InvalidFeature
+type b164 JEPAFeatureBlock
+type b165 InvalidFeature
+type b165 JEPAFeatureBlock
+type b166 InvalidFeature
+type b166 JEPAFeatureBlock
+type b167 JEPAFeatureBlock
+type b168 InvalidFeature
+type b168 JEPAFeatureBlock
+type b169 InvalidFeature
+type b169 JEPAFeatureBlock
+type b17 InvalidFeature
+type b17 JEPAFeatureBlock
+type b170 InvalidFeature
+type b170 JEPAFeatureBlock
+type b171 JEPAFeatureBlock
+type b172 InvalidFeature
+type b172 JEPAFeatureBlock
+type b173 InvalidFeature
+type b173 JEPAFeatureBlock
+type b174 JEPAFeatureBlock
+type b175 InvalidFeature
+type b175 JEPAFeatureBlock
+type b176 JEPAFeatureBlock
+type b177 InvalidFeature
+type b177 JEPAFeatureBlock
+type b178 JEPAFeatureBlock
+type b179 JEPAFeatureBlock
+type b18 InvalidFeature
+type b18 JEPAFeatureBlock
+type b180 InvalidFeature
+type b180 JEPAFeatureBlock
+type b181 InvalidFeature
+type b181 JEPAFeatureBlock
+type b182 JEPAFeatureBlock
+type b183 JEPAFeatureBlock
+type b184 InvalidFeature
+type b184 JEPAFeatureBlock
+type b185 JEPAFeatureBlock
+type b186 JEPAFeatureBlock
+type b187 JEPAFeatureBlock
+type b188 InvalidFeature
+type b188 JEPAFeatureBlock
+type b189 InvalidFeature
+type b189 JEPAFeatureBlock
+type b19 InvalidFeature
+type b19 JEPAFeatureBlock
+type b190 JEPAFeatureBlock
+type b191 JEPAFeatureBlock
+type b192 InvalidFeature
+type b192 JEPAFeatureBlock
+type b193 InvalidFeature
+type b193 JEPAFeatureBlock
+type b194 JEPAFeatureBlock
+type b195 InvalidFeature
+type b195 JEPAFeatureBlock
+type b196 JEPAFeatureBlock
+type b197 JEPAFeatureBlock
+type b198 JEPAFeatureBlock
+type b199 InvalidFeature
+type b199 JEPAFeatureBlock
+type b2 InvalidFeature
+type b2 JEPAFeatureBlock
+type b20 InvalidFeature
+type b20 JEPAFeatureBlock
+type b200 InvalidFeature
+type b200 JEPAFeatureBlock
+type b201 InvalidFeature
+type b201 JEPAFeatureBlock
+type b202 InvalidFeature
+type b202 JEPAFeatureBlock
+type b203 InvalidFeature
+type b203 JEPAFeatureBlock
+type b204 JEPAFeatureBlock
+type b205 InvalidFeature
+type b205 JEPAFeatureBlock
+type b206 InvalidFeature
+type b206 JEPAFeatureBlock
+type b207 JEPAFeatureBlock
+type b208 InvalidFeature
+type b208 JEPAFeatureBlock
+type b209 InvalidFeature
+type b209 JEPAFeatureBlock
+type b21 InvalidFeature
+type b21 JEPAFeatureBlock
+type b210 JEPAFeatureBlock
+type b211 InvalidFeature
+type b211 JEPAFeatureBlock
+type b212 JEPAFeatureBlock
+type b213 InvalidFeature
+type b213 JEPAFeatureBlock
+type b214 JEPAFeatureBlock
+type b215 InvalidFeature
+type b215 JEPAFeatureBlock
+type b216 JEPAFeatureBlock
+type b217 InvalidFeature
+type b217 JEPAFeatureBlock
+type b218 JEPAFeatureBlock
+type b219 InvalidFeature
+type b219 JEPAFeatureBlock
+type b22 InvalidFeature
+type b22 JEPAFeatureBlock
+type b220 JEPAFeatureBlock
+type b221 JEPAFeatureBlock
+type b222 JEPAFeatureBlock
+type b223 JEPAFeatureBlock
+type b224 InvalidFeature
+type b224 JEPAFeatureBlock
+type b225 InvalidFeature
+type b225 JEPAFeatureBlock
+type b226 InvalidFeature
+type b226 JEPAFeatureBlock
+type b227 JEPAFeatureBlock
+type b228 InvalidFeature
+type b228 JEPAFeatureBlock
+type b229 InvalidFeature
+type b229 JEPAFeatureBlock
+type b23 JEPAFeatureBlock
+type b230 JEPAFeatureBlock
+type b231 JEPAFeatureBlock
+type b232 InvalidFeature
+type b232 JEPAFeatureBlock
+type b233 JEPAFeatureBlock
+type b234 InvalidFeature
+type b234 JEPAFeatureBlock
+type b235 InvalidFeature
+type b235 JEPAFeatureBlock
+type b236 JEPAFeatureBlock
+type b237 JEPAFeatureBlock
+type b238 InvalidFeature
+type b238 JEPAFeatureBlock
+type b239 InvalidFeature
+type b239 JEPAFeatureBlock
+type b24 InvalidFeature
+type b24 JEPAFeatureBlock
+type b240 InvalidFeature
+type b240 JEPAFeatureBlock
+type b241 InvalidFeature
+type b241 JEPAFeatureBlock
+type b242 InvalidFeature
+type b242 JEPAFeatureBlock
+type b243 InvalidFeature
+type b243 JEPAFeatureBlock
+type b244 InvalidFeature
+type b244 JEPAFeatureBlock
+type b245 InvalidFeature
+type b245 JEPAFeatureBlock
+type b246 JEPAFeatureBlock
+type b247 InvalidFeature
+type b247 JEPAFeatureBlock
+type b248 JEPAFeatureBlock
+type b249 InvalidFeature
+type b249 JEPAFeatureBlock
+type b25 InvalidFeature
+type b25 JEPAFeatureBlock
+type b250 JEPAFeatureBlock
+type b251 InvalidFeature
+type b251 JEPAFeatureBlock
+type b252 InvalidFeature
+type b252 JEPAFeatureBlock
+type b253 InvalidFeature
+type b253 JEPAFeatureBlock
+type b254 JEPAFeatureBlock
+type b255 InvalidFeature
+type b255 JEPAFeatureBlock
+type b256 InvalidFeature
+type b256 JEPAFeatureBlock
+type b257 JEPAFeatureBlock
+type b258 JEPAFeatureBlock
+type b259 InvalidFeature
+type b259 JEPAFeatureBlock
+type b26 InvalidFeature
+type b26 JEPAFeatureBlock
+type b260 InvalidFeature
+type b260 JEPAFeatureBlock
+type b261 JEPAFeatureBlock
+type b262 InvalidFeature
+type b262 JEPAFeatureBlock
+type b263 JEPAFeatureBlock
+type b264 InvalidFeature
+type b264 JEPAFeatureBlock
+type b265 JEPAFeatureBlock
+type b266 JEPAFeatureBlock
+type b267 InvalidFeature
+type b267 JEPAFeatureBlock
+type b268 JEPAFeatureBlock
+type b269 JEPAFeatureBlock
+type b27 JEPAFeatureBlock
+type b270 InvalidFeature
+type b270 JEPAFeatureBlock
+type b271 JEPAFeatureBlock
+type b272 JEPAFeatureBlock
+type b273 JEPAFeatureBlock
+type b274 JEPAFeatureBlock
+type b275 JEPAFeatureBlock
+type b276 InvalidFeature
+type b276 JEPAFeatureBlock
+type b277 InvalidFeature
+type b277 JEPAFeatureBlock
+type b278 InvalidFeature
+type b278 JEPAFeatureBlock
+type b279 InvalidFeature
+type b279 JEPAFeatureBlock
+type b28 InvalidFeature
+type b28 JEPAFeatureBlock
+type b280 InvalidFeature
+type b280 JEPAFeatureBlock
+type b281 InvalidFeature
+type b281 JEPAFeatureBlock
+type b282 InvalidFeature
+type b282 JEPAFeatureBlock
+type b283 JEPAFeatureBlock
+type b284 JEPAFeatureBlock
+type b285 JEPAFeatureBlock
+type b286 JEPAFeatureBlock
+type b287 InvalidFeature
+type b287 JEPAFeatureBlock
+type b288 InvalidFeature
+type b288 JEPAFeatureBlock
+type b289 InvalidFeature
+type b289 JEPAFeatureBlock
+type b29 InvalidFeature
+type b29 JEPAFeatureBlock
+type b290 InvalidFeature
+type b290 JEPAFeatureBlock
+type b291 InvalidFeature
+type b291 JEPAFeatureBlock
+type b292 JEPAFeatureBlock
+type b293 InvalidFeature
+type b293 JEPAFeatureBlock
+type b294 JEPAFeatureBlock
+type b295 InvalidFeature
+type b295 JEPAFeatureBlock
+type b296 JEPAFeatureBlock
+type b297 JEPAFeatureBlock
+type b298 JEPAFeatureBlock
+type b299 JEPAFeatureBlock
+type b3 JEPAFeatureBlock
+type b30 InvalidFeature
+type b30 JEPAFeatureBlock
+type b300 InvalidFeature
+type b300 JEPAFeatureBlock
+type b301 JEPAFeatureBlock
+type b302 InvalidFeature
+type b302 JEPAFeatureBlock
+type b303 InvalidFeature
+type b303 JEPAFeatureBlock
+type b304 InvalidFeature
+type b304 JEPAFeatureBlock
+type b305 JEPAFeatureBlock
+type b306 InvalidFeature
+type b306 JEPAFeatureBlock
+type b307 InvalidFeature
+type b307 JEPAFeatureBlock
+type b308 InvalidFeature
+type b308 JEPAFeatureBlock
+type b309 InvalidFeature
+type b309 JEPAFeatureBlock
+type b31 JEPAFeatureBlock
+type b310 InvalidFeature
+type b310 JEPAFeatureBlock
+type b311 InvalidFeature
+type b311 JEPAFeatureBlock
+type b312 InvalidFeature
+type b312 JEPAFeatureBlock
+type b313 InvalidFeature
+type b313 JEPAFeatureBlock
+type b314 InvalidFeature
+type b314 JEPAFeatureBlock
+type b315 JEPAFeatureBlock
+type b316 JEPAFeatureBlock
+type b317 JEPAFeatureBlock
+type b318 JEPAFeatureBlock
+type b319 InvalidFeature
+type b319 JEPAFeatureBlock
+type b32 InvalidFeature
+type b32 JEPAFeatureBlock
+type b320 JEPAFeatureBlock
+type b321 InvalidFeature
+type b321 JEPAFeatureBlock
+type b322 JEPAFeatureBlock
+type b323 JEPAFeatureBlock
+type b324 JEPAFeatureBlock
+type b325 JEPAFeatureBlock
+type b326 InvalidFeature
+type b326 JEPAFeatureBlock
+type b327 JEPAFeatureBlock
+type b328 JEPAFeatureBlock
+type b329 JEPAFeatureBlock
+type b33 InvalidFeature
+type b33 JEPAFeatureBlock
+type b330 JEPAFeatureBlock
+type b331 InvalidFeature
+type b331 JEPAFeatureBlock
+type b332 InvalidFeature
+type b332 JEPAFeatureBlock
+type b333 JEPAFeatureBlock
+type b334 JEPAFeatureBlock
+type b335 JEPAFeatureBlock
+type b336 JEPAFeatureBlock
+type b337 InvalidFeature
+type b337 JEPAFeatureBlock
+type b338 InvalidFeature
+type b338 JEPAFeatureBlock
+type b339 JEPAFeatureBlock
+type b34 JEPAFeatureBlock
+type b340 InvalidFeature
+type b340 JEPAFeatureBlock
+type b341 InvalidFeature
+type b341 JEPAFeatureBlock
+type b342 JEPAFeatureBlock
+type b343 InvalidFeature
+type b343 JEPAFeatureBlock
+type b344 InvalidFeature
+type b344 JEPAFeatureBlock
+type b345 JEPAFeatureBlock
+type b346 JEPAFeatureBlock
+type b347 InvalidFeature
+type b347 JEPAFeatureBlock
+type b348 InvalidFeature
+type b348 JEPAFeatureBlock
+type b349 InvalidFeature
+type b349 JEPAFeatureBlock
+type b35 InvalidFeature
+type b35 JEPAFeatureBlock
+type b350 JEPAFeatureBlock
+type b351 InvalidFeature
+type b351 JEPAFeatureBlock
+type b352 JEPAFeatureBlock
+type b353 JEPAFeatureBlock
+type b354 InvalidFeature
+type b354 JEPAFeatureBlock
+type b355 InvalidFeature
+type b355 JEPAFeatureBlock
+type b356 InvalidFeature
+type b356 JEPAFeatureBlock
+type b357 JEPAFeatureBlock
+type b358 InvalidFeature
+type b358 JEPAFeatureBlock
+type b359 InvalidFeature
+type b359 JEPAFeatureBlock
+type b36 JEPAFeatureBlock
+type b360 InvalidFeature
+type b360 JEPAFeatureBlock
+type b361 InvalidFeature
+type b361 JEPAFeatureBlock
+type b362 JEPAFeatureBlock
+type b363 InvalidFeature
+type b363 JEPAFeatureBlock
+type b364 InvalidFeature
+type b364 JEPAFeatureBlock
+type b365 InvalidFeature
+type b365 JEPAFeatureBlock
+type b366 JEPAFeatureBlock
+type b367 JEPAFeatureBlock
+type b368 InvalidFeature
+type b368 JEPAFeatureBlock
+type b369 InvalidFeature
+type b369 JEPAFeatureBlock
+type b37 InvalidFeature
+type b37 JEPAFeatureBlock
+type b370 InvalidFeature
+type b370 JEPAFeatureBlock
+type b371 InvalidFeature
+type b371 JEPAFeatureBlock
+type b372 InvalidFeature
+type b372 JEPAFeatureBlock
+type b373 InvalidFeature
+type b373 JEPAFeatureBlock
+type b374 JEPAFeatureBlock
+type b375 InvalidFeature
+type b375 JEPAFeatureBlock
+type b376 JEPAFeatureBlock
+type b377 InvalidFeature
+type b377 JEPAFeatureBlock
+type b378 InvalidFeature
+type b378 JEPAFeatureBlock
+type b379 InvalidFeature
+type b379 JEPAFeatureBlock
+type b38 JEPAFeatureBlock
+type b380 JEPAFeatureBlock
+type b381 InvalidFeature
+type b381 JEPAFeatureBlock
+type b382 InvalidFeature
+type b382 JEPAFeatureBlock
+type b383 InvalidFeature
+type b383 JEPAFeatureBlock
+type b384 JEPAFeatureBlock
+type b385 JEPAFeatureBlock
+type b386 InvalidFeature
+type b386 JEPAFeatureBlock
+type b387 InvalidFeature
+type b387 JEPAFeatureBlock
+type b388 JEPAFeatureBlock
+type b389 InvalidFeature
+type b389 JEPAFeatureBlock
+type b39 JEPAFeatureBlock
+type b390 JEPAFeatureBlock
+type b391 JEPAFeatureBlock
+type b392 JEPAFeatureBlock
+type b393 InvalidFeature
+type b393 JEPAFeatureBlock
+type b394 InvalidFeature
+type b394 JEPAFeatureBlock
+type b395 JEPAFeatureBlock
+type b396 InvalidFeature
+type b396 JEPAFeatureBlock
+type b397 JEPAFeatureBlock
+type b398 JEPAFeatureBlock
+type b399 JEPAFeatureBlock
+type b4 JEPAFeatureBlock
+type b40 InvalidFeature
+type b40 JEPAFeatureBlock
+type b400 JEPAFeatureBlock
+type b401 InvalidFeature
+type b401 JEPAFeatureBlock
+type b402 JEPAFeatureBlock
+type b403 InvalidFeature
+type b403 JEPAFeatureBlock
+type b404 JEPAFeatureBlock
+type b405 JEPAFeatureBlock
+type b406 InvalidFeature
+type b406 JEPAFeatureBlock
+type b407 InvalidFeature
+type b407 JEPAFeatureBlock
+type b408 InvalidFeature
+type b408 JEPAFeatureBlock
+type b409 InvalidFeature
+type b409 JEPAFeatureBlock
+type b41 InvalidFeature
+type b41 JEPAFeatureBlock
+type b410 JEPAFeatureBlock
+type b411 JEPAFeatureBlock
+type b412 JEPAFeatureBlock
+type b413 InvalidFeature
+type b413 JEPAFeatureBlock
+type b414 InvalidFeature
+type b414 JEPAFeatureBlock
+type b415 InvalidFeature
+type b415 JEPAFeatureBlock
+type b416 InvalidFeature
+type b416 JEPAFeatureBlock
+type b417 JEPAFeatureBlock
+type b418 InvalidFeature
+type b418 JEPAFeatureBlock
+type b419 JEPAFeatureBlock
+type b42 InvalidFeature
+type b42 JEPAFeatureBlock
+type b420 JEPAFeatureBlock
+type b421 JEPAFeatureBlock
+type b422 InvalidFeature
+type b422 JEPAFeatureBlock
+type b423 JEPAFeatureBlock
+type b424 InvalidFeature
+type b424 JEPAFeatureBlock
+type b425 InvalidFeature
+type b425 JEPAFeatureBlock
+type b426 InvalidFeature
+type b426 JEPAFeatureBlock
+type b427 InvalidFeature
+type b427 JEPAFeatureBlock
+type b428 JEPAFeatureBlock
+type b429 InvalidFeature
+type b429 JEPAFeatureBlock
+type b43 InvalidFeature
+type b43 JEPAFeatureBlock
+type b430 InvalidFeature
+type b430 JEPAFeatureBlock
+type b431 JEPAFeatureBlock
+type b432 JEPAFeatureBlock
+type b433 JEPAFeatureBlock
+type b434 JEPAFeatureBlock
+type b435 JEPAFeatureBlock
+type b436 InvalidFeature
+type b436 JEPAFeatureBlock
+type b437 JEPAFeatureBlock
+type b438 InvalidFeature
+type b438 JEPAFeatureBlock
+type b439 JEPAFeatureBlock
+type b44 InvalidFeature
+type b44 JEPAFeatureBlock
+type b440 InvalidFeature
+type b440 JEPAFeatureBlock
+type b441 InvalidFeature
+type b441 JEPAFeatureBlock
+type b442 InvalidFeature
+type b442 JEPAFeatureBlock
+type b443 InvalidFeature
+type b443 JEPAFeatureBlock
+type b444 InvalidFeature
+type b444 JEPAFeatureBlock
+type b445 JEPAFeatureBlock
+type b446 InvalidFeature
+type b446 JEPAFeatureBlock
+type b447 InvalidFeature
+type b447 JEPAFeatureBlock
+type b448 JEPAFeatureBlock
+type b449 InvalidFeature
+type b449 JEPAFeatureBlock
+type b45 JEPAFeatureBlock
+type b450 JEPAFeatureBlock
+type b451 InvalidFeature
+type b451 JEPAFeatureBlock
+type b452 JEPAFeatureBlock
+type b453 JEPAFeatureBlock
+type b454 InvalidFeature
+type b454 JEPAFeatureBlock
+type b455 InvalidFeature
+type b455 JEPAFeatureBlock
+type b456 InvalidFeature
+type b456 JEPAFeatureBlock
+type b457 JEPAFeatureBlock
+type b458 InvalidFeature
+type b458 JEPAFeatureBlock
+type b459 InvalidFeature
+type b459 JEPAFeatureBlock
+type b46 InvalidFeature
+type b46 JEPAFeatureBlock
+type b460 JEPAFeatureBlock
+type b461 InvalidFeature
+type b461 JEPAFeatureBlock
+type b462 JEPAFeatureBlock
+type b463 InvalidFeature
+type b463 JEPAFeatureBlock
+type b464 InvalidFeature
+type b464 JEPAFeatureBlock
+type b465 InvalidFeature
+type b465 JEPAFeatureBlock
+type b466 JEPAFeatureBlock
+type b467 JEPAFeatureBlock
+type b468 InvalidFeature
+type b468 JEPAFeatureBlock
+type b469 JEPAFeatureBlock
+type b47 JEPAFeatureBlock
+type b470 JEPAFeatureBlock
+type b471 InvalidFeature
+type b471 JEPAFeatureBlock
+type b472 JEPAFeatureBlock
+type b473 InvalidFeature
+type b473 JEPAFeatureBlock
+type b474 InvalidFeature
+type b474 JEPAFeatureBlock
+type b475 JEPAFeatureBlock
+type b476 InvalidFeature
+type b476 JEPAFeatureBlock
+type b477 JEPAFeatureBlock
+type b478 InvalidFeature
+type b478 JEPAFeatureBlock
+type b479 InvalidFeature
+type b479 JEPAFeatureBlock
+type b48 JEPAFeatureBlock
+type b480 JEPAFeatureBlock
+type b481 InvalidFeature
+type b481 JEPAFeatureBlock
+type b482 JEPAFeatureBlock
+type b483 InvalidFeature
+type b483 JEPAFeatureBlock
+type b484 InvalidFeature
+type b484 JEPAFeatureBlock
+type b485 JEPAFeatureBlock
+type b486 JEPAFeatureBlock
+type b487 InvalidFeature
+type b487 JEPAFeatureBlock
+type b488 InvalidFeature
+type b488 JEPAFeatureBlock
+type b489 InvalidFeature
+type b489 JEPAFeatureBlock
+type b49 InvalidFeature
+type b49 JEPAFeatureBlock
+type b490 JEPAFeatureBlock
+type b491 InvalidFeature
+type b491 JEPAFeatureBlock
+type b492 InvalidFeature
+type b492 JEPAFeatureBlock
+type b493 JEPAFeatureBlock
+type b494 InvalidFeature
+type b494 JEPAFeatureBlock
+type b495 JEPAFeatureBlock
+type b496 JEPAFeatureBlock
+type b497 InvalidFeature
+type b497 JEPAFeatureBlock
+type b498 JEPAFeatureBlock
+type b499 JEPAFeatureBlock
+type b5 InvalidFeature
+type b5 JEPAFeatureBlock
+type b50 InvalidFeature
+type b50 JEPAFeatureBlock
+type b500 JEPAFeatureBlock
+type b501 InvalidFeature
+type b501 JEPAFeatureBlock
+type b502 InvalidFeature
+type b502 JEPAFeatureBlock
+type b503 InvalidFeature
+type b503 JEPAFeatureBlock
+type b504 JEPAFeatureBlock
+type b505 JEPAFeatureBlock
+type b506 InvalidFeature
+type b506 JEPAFeatureBlock
+type b507 JEPAFeatureBlock
+type b508 InvalidFeature
+type b508 JEPAFeatureBlock
+type b509 JEPAFeatureBlock
+type b51 InvalidFeature
+type b51 JEPAFeatureBlock
+type b510 InvalidFeature
+type b510 JEPAFeatureBlock
+type b511 JEPAFeatureBlock
+type b512 InvalidFeature
+type b512 JEPAFeatureBlock
+type b513 JEPAFeatureBlock
+type b514 JEPAFeatureBlock
+type b515 JEPAFeatureBlock
+type b516 InvalidFeature
+type b516 JEPAFeatureBlock
+type b517 JEPAFeatureBlock
+type b518 JEPAFeatureBlock
+type b519 InvalidFeature
+type b519 JEPAFeatureBlock
+type b52 JEPAFeatureBlock
+type b520 InvalidFeature
+type b520 JEPAFeatureBlock
+type b521 JEPAFeatureBlock
+type b522 InvalidFeature
+type b522 JEPAFeatureBlock
+type b523 JEPAFeatureBlock
+type b524 JEPAFeatureBlock
+type b525 InvalidFeature
+type b525 JEPAFeatureBlock
+type b526 InvalidFeature
+type b526 JEPAFeatureBlock
+type b527 JEPAFeatureBlock
+type b528 InvalidFeature
+type b528 JEPAFeatureBlock
+type b529 JEPAFeatureBlock
+type b53 JEPAFeatureBlock
+type b530 InvalidFeature
+type b530 JEPAFeatureBlock
+type b531 InvalidFeature
+type b531 JEPAFeatureBlock
+type b532 InvalidFeature
+type b532 JEPAFeatureBlock
+type b533 InvalidFeature
+type b533 JEPAFeatureBlock
+type b534 InvalidFeature
+type b534 JEPAFeatureBlock
+type b535 InvalidFeature
+type b535 JEPAFeatureBlock
+type b536 InvalidFeature
+type b536 JEPAFeatureBlock
+type b537 InvalidFeature
+type b537 JEPAFeatureBlock
+type b538 InvalidFeature
+type b538 JEPAFeatureBlock
+type b539 InvalidFeature
+type b539 JEPAFeatureBlock
+type b54 JEPAFeatureBlock
+type b540 InvalidFeature
+type b540 JEPAFeatureBlock
+type b541 InvalidFeature
+type b541 JEPAFeatureBlock
+type b542 JEPAFeatureBlock
+type b543 JEPAFeatureBlock
+type b544 InvalidFeature
+type b544 JEPAFeatureBlock
+type b545 JEPAFeatureBlock
+type b546 JEPAFeatureBlock
+type b547 InvalidFeature
+type b547 JEPAFeatureBlock
+type b548 InvalidFeature
+type b548 JEPAFeatureBlock
+type b549 InvalidFeature
+type b549 JEPAFeatureBlock
+type b55 InvalidFeature
+type b55 JEPAFeatureBlock
+type b550 InvalidFeature
+type b550 JEPAFeatureBlock
+type b551 JEPAFeatureBlock
+type b552 InvalidFeature
+type b552 JEPAFeatureBlock
+type b553 JEPAFeatureBlock
+type b554 JEPAFeatureBlock
+type b555 InvalidFeature
+type b555 JEPAFeatureBlock
+type b556 JEPAFeatureBlock
+type b557 JEPAFeatureBlock
+type b558 JEPAFeatureBlock
+type b559 JEPAFeatureBlock
+type b56 InvalidFeature
+type b56 JEPAFeatureBlock
+type b560 InvalidFeature
+type b560 JEPAFeatureBlock
+type b561 JEPAFeatureBlock
+type b562 InvalidFeature
+type b562 JEPAFeatureBlock
+type b563 InvalidFeature
+type b563 JEPAFeatureBlock
+type b564 JEPAFeatureBlock
+type b565 JEPAFeatureBlock
+type b566 JEPAFeatureBlock
+type b567 JEPAFeatureBlock
+type b568 InvalidFeature
+type b568 JEPAFeatureBlock
+type b569 JEPAFeatureBlock
+type b57 InvalidFeature
+type b57 JEPAFeatureBlock
+type b570 InvalidFeature
+type b570 JEPAFeatureBlock
+type b571 InvalidFeature
+type b571 JEPAFeatureBlock
+type b572 JEPAFeatureBlock
+type b573 JEPAFeatureBlock
+type b574 JEPAFeatureBlock
+type b575 InvalidFeature
+type b575 JEPAFeatureBlock
+type b576 JEPAFeatureBlock
+type b577 JEPAFeatureBlock
+type b578 InvalidFeature
+type b578 JEPAFeatureBlock
+type b579 JEPAFeatureBlock
+type b58 InvalidFeature
+type b58 JEPAFeatureBlock
+type b580 JEPAFeatureBlock
+type b581 InvalidFeature
+type b581 JEPAFeatureBlock
+type b582 InvalidFeature
+type b582 JEPAFeatureBlock
+type b583 InvalidFeature
+type b583 JEPAFeatureBlock
+type b584 InvalidFeature
+type b584 JEPAFeatureBlock
+type b585 JEPAFeatureBlock
+type b586 JEPAFeatureBlock
+type b587 InvalidFeature
+type b587 JEPAFeatureBlock
+type b588 InvalidFeature
+type b588 JEPAFeatureBlock
+type b589 JEPAFeatureBlock
+type b59 JEPAFeatureBlock
+type b590 JEPAFeatureBlock
+type b591 JEPAFeatureBlock
+type b592 JEPAFeatureBlock
+type b593 JEPAFeatureBlock
+type b594 InvalidFeature
+type b594 JEPAFeatureBlock
+type b595 JEPAFeatureBlock
+type b596 JEPAFeatureBlock
+type b597 InvalidFeature
+type b597 JEPAFeatureBlock
+type b598 InvalidFeature
+type b598 JEPAFeatureBlock
+type b599 InvalidFeature
+type b599 JEPAFeatureBlock
+type b6 InvalidFeature
+type b6 JEPAFeatureBlock
+type b60 InvalidFeature
+type b60 JEPAFeatureBlock
+type b600 JEPAFeatureBlock
+type b601 InvalidFeature
+type b601 JEPAFeatureBlock
+type b602 InvalidFeature
+type b602 JEPAFeatureBlock
+type b603 InvalidFeature
+type b603 JEPAFeatureBlock
+type b604 JEPAFeatureBlock
+type b605 JEPAFeatureBlock
+type b606 JEPAFeatureBlock
+type b607 InvalidFeature
+type b607 JEPAFeatureBlock
+type b608 InvalidFeature
+type b608 JEPAFeatureBlock
+type b609 InvalidFeature
+type b609 JEPAFeatureBlock
+type b61 JEPAFeatureBlock
+type b610 InvalidFeature
+type b610 JEPAFeatureBlock
+type b611 InvalidFeature
+type b611 JEPAFeatureBlock
+type b612 InvalidFeature
+type b612 JEPAFeatureBlock
+type b613 InvalidFeature
+type b613 JEPAFeatureBlock
+type b614 InvalidFeature
+type b614 JEPAFeatureBlock
+type b615 InvalidFeature
+type b615 JEPAFeatureBlock
+type b616 InvalidFeature
+type b616 JEPAFeatureBlock
+type b617 InvalidFeature
+type b617 JEPAFeatureBlock
+type b618 JEPAFeatureBlock
+type b619 JEPAFeatureBlock
+type b62 InvalidFeature
+type b62 JEPAFeatureBlock
+type b620 JEPAFeatureBlock
+type b621 JEPAFeatureBlock
+type b622 JEPAFeatureBlock
+type b623 JEPAFeatureBlock
+type b624 InvalidFeature
+type b624 JEPAFeatureBlock
+type b625 InvalidFeature
+type b625 JEPAFeatureBlock
+type b626 JEPAFeatureBlock
+type b627 InvalidFeature
+type b627 JEPAFeatureBlock
+type b628 InvalidFeature
+type b628 JEPAFeatureBlock
+type b629 InvalidFeature
+type b629 JEPAFeatureBlock
+type b63 JEPAFeatureBlock
+type b630 InvalidFeature
+type b630 JEPAFeatureBlock
+type b631 InvalidFeature
+type b631 JEPAFeatureBlock
+type b632 InvalidFeature
+type b632 JEPAFeatureBlock
+type b633 InvalidFeature
+type b633 JEPAFeatureBlock
+type b634 InvalidFeature
+type b634 JEPAFeatureBlock
+type b635 InvalidFeature
+type b635 JEPAFeatureBlock
+type b636 JEPAFeatureBlock
+type b637 InvalidFeature
+type b637 JEPAFeatureBlock
+type b638 InvalidFeature
+type b638 JEPAFeatureBlock
+type b639 InvalidFeature
+type b639 JEPAFeatureBlock
+type b64 InvalidFeature
+type b64 JEPAFeatureBlock
+type b640 JEPAFeatureBlock
+type b641 JEPAFeatureBlock
+type b642 InvalidFeature
+type b642 JEPAFeatureBlock
+type b643 InvalidFeature
+type b643 JEPAFeatureBlock
+type b644 JEPAFeatureBlock
+type b645 JEPAFeatureBlock
+type b646 JEPAFeatureBlock
+type b647 InvalidFeature
+type b647 JEPAFeatureBlock
+type b648 InvalidFeature
+type b648 JEPAFeatureBlock
+type b649 JEPAFeatureBlock
+type b65 JEPAFeatureBlock
+type b650 JEPAFeatureBlock
+type b651 InvalidFeature
+type b651 JEPAFeatureBlock
+type b652 InvalidFeature
+type b652 JEPAFeatureBlock
+type b653 InvalidFeature
+type b653 JEPAFeatureBlock
+type b654 InvalidFeature
+type b654 JEPAFeatureBlock
+type b655 JEPAFeatureBlock
+type b656 JEPAFeatureBlock
+type b657 InvalidFeature
+type b657 JEPAFeatureBlock
+type b658 JEPAFeatureBlock
+type b659 JEPAFeatureBlock
+type b66 InvalidFeature
+type b66 JEPAFeatureBlock
+type b660 InvalidFeature
+type b660 JEPAFeatureBlock
+type b661 InvalidFeature
+type b661 JEPAFeatureBlock
+type b662 InvalidFeature
+type b662 JEPAFeatureBlock
+type b663 InvalidFeature
+type b663 JEPAFeatureBlock
+type b664 JEPAFeatureBlock
+type b665 InvalidFeature
+type b665 JEPAFeatureBlock
+type b666 JEPAFeatureBlock
+type b667 InvalidFeature
+type b667 JEPAFeatureBlock
+type b668 InvalidFeature
+type b668 JEPAFeatureBlock
+type b669 JEPAFeatureBlock
+type b67 JEPAFeatureBlock
+type b670 JEPAFeatureBlock
+type b671 InvalidFeature
+type b671 JEPAFeatureBlock
+type b672 InvalidFeature
+type b672 JEPAFeatureBlock
+type b673 JEPAFeatureBlock
+type b674 InvalidFeature
+type b674 JEPAFeatureBlock
+type b675 JEPAFeatureBlock
+type b676 InvalidFeature
+type b676 JEPAFeatureBlock
+type b677 JEPAFeatureBlock
+type b678 InvalidFeature
+type b678 JEPAFeatureBlock
+type b679 JEPAFeatureBlock
+type b68 JEPAFeatureBlock
+type b680 JEPAFeatureBlock
+type b681 JEPAFeatureBlock
+type b682 JEPAFeatureBlock
+type b683 InvalidFeature
+type b683 JEPAFeatureBlock
+type b684 InvalidFeature
+type b684 JEPAFeatureBlock
+type b685 JEPAFeatureBlock
+type b686 InvalidFeature
+type b686 JEPAFeatureBlock
+type b687 InvalidFeature
+type b687 JEPAFeatureBlock
+type b688 InvalidFeature
+type b688 JEPAFeatureBlock
+type b689 InvalidFeature
+type b689 JEPAFeatureBlock
+type b69 InvalidFeature
+type b69 JEPAFeatureBlock
+type b690 JEPAFeatureBlock
+type b691 JEPAFeatureBlock
+type b692 JEPAFeatureBlock
+type b693 JEPAFeatureBlock
+type b694 InvalidFeature
+type b694 JEPAFeatureBlock
+type b695 JEPAFeatureBlock
+type b696 InvalidFeature
+type b696 JEPAFeatureBlock
+type b697 InvalidFeature
+type b697 JEPAFeatureBlock
+type b698 InvalidFeature
+type b698 JEPAFeatureBlock
+type b699 JEPAFeatureBlock
+type b7 JEPAFeatureBlock
+type b70 InvalidFeature
+type b70 JEPAFeatureBlock
+type b700 JEPAFeatureBlock
+type b701 InvalidFeature
+type b701 JEPAFeatureBlock
+type b702 InvalidFeature
+type b702 JEPAFeatureBlock
+type b703 JEPAFeatureBlock
+type b704 InvalidFeature
+type b704 JEPAFeatureBlock
+type b705 InvalidFeature
+type b705 JEPAFeatureBlock
+type b706 JEPAFeatureBlock
+type b707 InvalidFeature
+type b707 JEPAFeatureBlock
+type b708 InvalidFeature
+type b708 JEPAFeatureBlock
+type b709 InvalidFeature
+type b709 JEPAFeatureBlock
+type b71 JEPAFeatureBlock
+type b710 InvalidFeature
+type b710 JEPAFeatureBlock
+type b711 JEPAFeatureBlock
+type b712 InvalidFeature
+type b712 JEPAFeatureBlock
+type b713 InvalidFeature
+type b713 JEPAFeatureBlock
+type b714 JEPAFeatureBlock
+type b715 InvalidFeature
+type b715 JEPAFeatureBlock
+type b716 JEPAFeatureBlock
+type b717 InvalidFeature
+type b717 JEPAFeatureBlock
+type b718 InvalidFeature
+type b718 JEPAFeatureBlock
+type b719 JEPAFeatureBlock
+type b72 JEPAFeatureBlock
+type b720 JEPAFeatureBlock
+type b721 InvalidFeature
+type b721 JEPAFeatureBlock
+type b722 InvalidFeature
+type b722 JEPAFeatureBlock
+type b723 InvalidFeature
+type b723 JEPAFeatureBlock
+type b724 InvalidFeature
+type b724 JEPAFeatureBlock
+type b725 InvalidFeature
+type b725 JEPAFeatureBlock
+type b726 JEPAFeatureBlock
+type b727 InvalidFeature
+type b727 JEPAFeatureBlock
+type b728 InvalidFeature
+type b728 JEPAFeatureBlock
+type b729 InvalidFeature
+type b729 JEPAFeatureBlock
+type b73 InvalidFeature
+type b73 JEPAFeatureBlock
+type b730 JEPAFeatureBlock
+type b731 JEPAFeatureBlock
+type b732 InvalidFeature
+type b732 JEPAFeatureBlock
+type b733 InvalidFeature
+type b733 JEPAFeatureBlock
+type b734 InvalidFeature
+type b734 JEPAFeatureBlock
+type b735 InvalidFeature
+type b735 JEPAFeatureBlock
+type b736 JEPAFeatureBlock
+type b737 JEPAFeatureBlock
+type b738 JEPAFeatureBlock
+type b739 InvalidFeature
+type b739 JEPAFeatureBlock
+type b74 JEPAFeatureBlock
+type b740 InvalidFeature
+type b740 JEPAFeatureBlock
+type b741 JEPAFeatureBlock
+type b742 InvalidFeature
+type b742 JEPAFeatureBlock
+type b743 InvalidFeature
+type b743 JEPAFeatureBlock
+type b744 JEPAFeatureBlock
+type b745 JEPAFeatureBlock
+type b746 JEPAFeatureBlock
+type b747 InvalidFeature
+type b747 JEPAFeatureBlock
+type b748 JEPAFeatureBlock
+type b749 JEPAFeatureBlock
+type b75 JEPAFeatureBlock
+type b750 InvalidFeature
+type b750 JEPAFeatureBlock
+type b751 JEPAFeatureBlock
+type b752 JEPAFeatureBlock
+type b753 InvalidFeature
+type b753 JEPAFeatureBlock
+type b754 JEPAFeatureBlock
+type b755 InvalidFeature
+type b755 JEPAFeatureBlock
+type b756 JEPAFeatureBlock
+type b757 InvalidFeature
+type b757 JEPAFeatureBlock
+type b758 InvalidFeature
+type b758 JEPAFeatureBlock
+type b759 InvalidFeature
+type b759 JEPAFeatureBlock
+type b76 JEPAFeatureBlock
+type b760 JEPAFeatureBlock
+type b761 InvalidFeature
+type b761 JEPAFeatureBlock
+type b762 InvalidFeature
+type b762 JEPAFeatureBlock
+type b763 JEPAFeatureBlock
+type b764 InvalidFeature
+type b764 JEPAFeatureBlock
+type b765 JEPAFeatureBlock
+type b766 InvalidFeature
+type b766 JEPAFeatureBlock
+type b767 InvalidFeature
+type b767 JEPAFeatureBlock
+type b768 InvalidFeature
+type b768 JEPAFeatureBlock
+type b769 JEPAFeatureBlock
+type b77 JEPAFeatureBlock
+type b770 JEPAFeatureBlock
+type b771 InvalidFeature
+type b771 JEPAFeatureBlock
+type b772 JEPAFeatureBlock
+type b773 JEPAFeatureBlock
+type b774 InvalidFeature
+type b774 JEPAFeatureBlock
+type b775 JEPAFeatureBlock
+type b776 InvalidFeature
+type b776 JEPAFeatureBlock
+type b777 JEPAFeatureBlock
+type b778 JEPAFeatureBlock
+type b779 InvalidFeature
+type b779 JEPAFeatureBlock
+type b78 InvalidFeature
+type b78 JEPAFeatureBlock
+type b780 InvalidFeature
+type b780 JEPAFeatureBlock
+type b781 InvalidFeature
+type b781 JEPAFeatureBlock
+type b782 JEPAFeatureBlock
+type b783 JEPAFeatureBlock
+type b784 JEPAFeatureBlock
+type b785 JEPAFeatureBlock
+type b786 JEPAFeatureBlock
+type b787 JEPAFeatureBlock
+type b788 JEPAFeatureBlock
+type b789 JEPAFeatureBlock
+type b79 InvalidFeature
+type b79 JEPAFeatureBlock
+type b790 InvalidFeature
+type b790 JEPAFeatureBlock
+type b791 JEPAFeatureBlock
+type b792 InvalidFeature
+type b792 JEPAFeatureBlock
+type b793 JEPAFeatureBlock
+type b794 JEPAFeatureBlock
+type b795 JEPAFeatureBlock
+type b796 InvalidFeature
+type b796 JEPAFeatureBlock
+type b797 InvalidFeature
+type b797 JEPAFeatureBlock
+type b798 JEPAFeatureBlock
+type b799 JEPAFeatureBlock
+type b8 InvalidFeature
+type b8 JEPAFeatureBlock
+type b80 InvalidFeature
+type b80 JEPAFeatureBlock
+type b800 InvalidFeature
+type b800 JEPAFeatureBlock
+type b801 JEPAFeatureBlock
+type b802 InvalidFeature
+type b802 JEPAFeatureBlock
+type b803 InvalidFeature
+type b803 JEPAFeatureBlock
+type b804 JEPAFeatureBlock
+type b805 InvalidFeature
+type b805 JEPAFeatureBlock
+type b806 InvalidFeature
+type b806 JEPAFeatureBlock
+type b807 JEPAFeatureBlock
+type b808 JEPAFeatureBlock
+type b809 JEPAFeatureBlock
+type b81 InvalidFeature
+type b81 JEPAFeatureBlock
+type b810 InvalidFeature
+type b810 JEPAFeatureBlock
+type b811 JEPAFeatureBlock
+type b812 JEPAFeatureBlock
+type b813 JEPAFeatureBlock
+type b814 InvalidFeature
+type b814 JEPAFeatureBlock
+type b815 JEPAFeatureBlock
+type b816 InvalidFeature
+type b816 JEPAFeatureBlock
+type b817 JEPAFeatureBlock
+type b818 InvalidFeature
+type b818 JEPAFeatureBlock
+type b819 JEPAFeatureBlock
+type b82 InvalidFeature
+type b82 JEPAFeatureBlock
+type b820 JEPAFeatureBlock
+type b821 JEPAFeatureBlock
+type b822 InvalidFeature
+type b822 JEPAFeatureBlock
+type b823 InvalidFeature
+type b823 JEPAFeatureBlock
+type b824 InvalidFeature
+type b824 JEPAFeatureBlock
+type b825 JEPAFeatureBlock
+type b826 InvalidFeature
+type b826 JEPAFeatureBlock
+type b827 JEPAFeatureBlock
+type b828 JEPAFeatureBlock
+type b829 JEPAFeatureBlock
+type b83 InvalidFeature
+type b83 JEPAFeatureBlock
+type b830 JEPAFeatureBlock
+type b831 InvalidFeature
+type b831 JEPAFeatureBlock
+type b832 InvalidFeature
+type b832 JEPAFeatureBlock
+type b833 JEPAFeatureBlock
+type b834 JEPAFeatureBlock
+type b835 InvalidFeature
+type b835 JEPAFeatureBlock
+type b836 InvalidFeature
+type b836 JEPAFeatureBlock
+type b837 InvalidFeature
+type b837 JEPAFeatureBlock
+type b838 JEPAFeatureBlock
+type b839 InvalidFeature
+type b839 JEPAFeatureBlock
+type b84 InvalidFeature
+type b84 JEPAFeatureBlock
+type b840 InvalidFeature
+type b840 JEPAFeatureBlock
+type b841 InvalidFeature
+type b841 JEPAFeatureBlock
+type b842 JEPAFeatureBlock
+type b843 JEPAFeatureBlock
+type b844 InvalidFeature
+type b844 JEPAFeatureBlock
+type b845 JEPAFeatureBlock
+type b846 InvalidFeature
+type b846 JEPAFeatureBlock
+type b847 InvalidFeature
+type b847 JEPAFeatureBlock
+type b848 JEPAFeatureBlock
+type b849 JEPAFeatureBlock
+type b85 JEPAFeatureBlock
+type b850 JEPAFeatureBlock
+type b851 InvalidFeature
+type b851 JEPAFeatureBlock
+type b852 InvalidFeature
+type b852 JEPAFeatureBlock
+type b853 JEPAFeatureBlock
+type b854 InvalidFeature
+type b854 JEPAFeatureBlock
+type b855 JEPAFeatureBlock
+type b856 InvalidFeature
+type b856 JEPAFeatureBlock
+type b857 InvalidFeature
+type b857 JEPAFeatureBlock
+type b858 JEPAFeatureBlock
+type b859 InvalidFeature
+type b859 JEPAFeatureBlock
+type b86 InvalidFeature
+type b86 JEPAFeatureBlock
+type b860 InvalidFeature
+type b860 JEPAFeatureBlock
+type b861 InvalidFeature
+type b861 JEPAFeatureBlock
+type b862 JEPAFeatureBlock
+type b863 InvalidFeature
+type b863 JEPAFeatureBlock
+type b864 InvalidFeature
+type b864 JEPAFeatureBlock
+type b865 InvalidFeature
+type b865 JEPAFeatureBlock
+type b866 JEPAFeatureBlock
+type b867 JEPAFeatureBlock
+type b868 InvalidFeature
+type b868 JEPAFeatureBlock
+type b869 InvalidFeature
+type b869 JEPAFeatureBlock
+type b87 JEPAFeatureBlock
+type b870 JEPAFeatureBlock
+type b871 InvalidFeature
+type b871 JEPAFeatureBlock
+type b872 InvalidFeature
+type b872 JEPAFeatureBlock
+type b873 JEPAFeatureBlock
+type b874 InvalidFeature
+type b874 JEPAFeatureBlock
+type b875 JEPAFeatureBlock
+type b876 JEPAFeatureBlock
+type b877 InvalidFeature
+type b877 JEPAFeatureBlock
+type b878 InvalidFeature
+type b878 JEPAFeatureBlock
+type b879 JEPAFeatureBlock
+type b88 JEPAFeatureBlock
+type b880 InvalidFeature
+type b880 JEPAFeatureBlock
+type b881 InvalidFeature
+type b881 JEPAFeatureBlock
+type b882 InvalidFeature
+type b882 JEPAFeatureBlock
+type b883 InvalidFeature
+type b883 JEPAFeatureBlock
+type b884 InvalidFeature
+type b884 JEPAFeatureBlock
+type b885 JEPAFeatureBlock
+type b886 JEPAFeatureBlock
+type b887 JEPAFeatureBlock
+type b888 InvalidFeature
+type b888 JEPAFeatureBlock
+type b889 InvalidFeature
+type b889 JEPAFeatureBlock
+type b89 InvalidFeature
+type b89 JEPAFeatureBlock
+type b890 JEPAFeatureBlock
+type b891 JEPAFeatureBlock
+type b892 InvalidFeature
+type b892 JEPAFeatureBlock
+type b893 InvalidFeature
+type b893 JEPAFeatureBlock
+type b894 JEPAFeatureBlock
+type b895 InvalidFeature
+type b895 JEPAFeatureBlock
+type b896 InvalidFeature
+type b896 JEPAFeatureBlock
+type b897 InvalidFeature
+type b897 JEPAFeatureBlock
+type b898 JEPAFeatureBlock
+type b899 JEPAFeatureBlock
+type b9 JEPAFeatureBlock
+type b90 InvalidFeature
+type b90 JEPAFeatureBlock
+type b900 InvalidFeature
+type b900 JEPAFeatureBlock
+type b901 JEPAFeatureBlock
+type b902 InvalidFeature
+type b902 JEPAFeatureBlock
+type b903 InvalidFeature
+type b903 JEPAFeatureBlock
+type b904 InvalidFeature
+type b904 JEPAFeatureBlock
+type b905 InvalidFeature
+type b905 JEPAFeatureBlock
+type b906 InvalidFeature
+type b906 JEPAFeatureBlock
+type b907 InvalidFeature
+type b907 JEPAFeatureBlock
+type b908 InvalidFeature
+type b908 JEPAFeatureBlock
+type b909 JEPAFeatureBlock
+type b91 InvalidFeature
+type b91 JEPAFeatureBlock
+type b910 InvalidFeature
+type b910 JEPAFeatureBlock
+type b911 JEPAFeatureBlock
+type b912 JEPAFeatureBlock
+type b913 JEPAFeatureBlock
+type b914 JEPAFeatureBlock
+type b915 InvalidFeature
+type b915 JEPAFeatureBlock
+type b916 InvalidFeature
+type b916 JEPAFeatureBlock
+type b917 JEPAFeatureBlock
+type b918 InvalidFeature
+type b918 JEPAFeatureBlock
+type b919 InvalidFeature
+type b919 JEPAFeatureBlock
+type b92 InvalidFeature
+type b92 JEPAFeatureBlock
+type b920 InvalidFeature
+type b920 JEPAFeatureBlock
+type b921 JEPAFeatureBlock
+type b922 InvalidFeature
+type b922 JEPAFeatureBlock
+type b923 JEPAFeatureBlock
+type b924 InvalidFeature
+type b924 JEPAFeatureBlock
+type b925 InvalidFeature
+type b925 JEPAFeatureBlock
+type b926 JEPAFeatureBlock
+type b927 JEPAFeatureBlock
+type b928 JEPAFeatureBlock
+type b929 JEPAFeatureBlock
+type b93 InvalidFeature
+type b93 JEPAFeatureBlock
+type b930 JEPAFeatureBlock
+type b931 InvalidFeature
+type b931 JEPAFeatureBlock
+type b932 InvalidFeature
+type b932 JEPAFeatureBlock
+type b933 InvalidFeature
+type b933 JEPAFeatureBlock
+type b934 JEPAFeatureBlock
+type b935 InvalidFeature
+type b935 JEPAFeatureBlock
+type b936 JEPAFeatureBlock
+type b937 JEPAFeatureBlock
+type b938 InvalidFeature
+type b938 JEPAFeatureBlock
+type b939 InvalidFeature
+type b939 JEPAFeatureBlock
+type b94 InvalidFeature
+type b94 JEPAFeatureBlock
+type b940 JEPAFeatureBlock
+type b941 InvalidFeature
+type b941 JEPAFeatureBlock
+type b942 InvalidFeature
+type b942 JEPAFeatureBlock
+type b943 InvalidFeature
+type b943 JEPAFeatureBlock
+type b944 JEPAFeatureBlock
+type b945 InvalidFeature
+type b945 JEPAFeatureBlock
+type b946 JEPAFeatureBlock
+type b947 JEPAFeatureBlock
+type b948 JEPAFeatureBlock
+type b949 InvalidFeature
+type b949 JEPAFeatureBlock
+type b95 InvalidFeature
+type b95 JEPAFeatureBlock
+type b950 InvalidFeature
+type b950 JEPAFeatureBlock
+type b951 InvalidFeature
+type b951 JEPAFeatureBlock
+type b952 JEPAFeatureBlock
+type b953 JEPAFeatureBlock
+type b954 JEPAFeatureBlock
+type b955 JEPAFeatureBlock
+type b956 InvalidFeature
+type b956 JEPAFeatureBlock
+type b957 JEPAFeatureBlock
+type b958 JEPAFeatureBlock
+type b959 InvalidFeature
+type b959 JEPAFeatureBlock
+type b96 JEPAFeatureBlock
+type b960 JEPAFeatureBlock
+type b961 InvalidFeature
+type b961 JEPAFeatureBlock
+type b962 InvalidFeature
+type b962 JEPAFeatureBlock
+type b963 InvalidFeature
+type b963 JEPAFeatureBlock
+type b964 JEPAFeatureBlock
+type b965 InvalidFeature
+type b965 JEPAFeatureBlock
+type b966 InvalidFeature
+type b966 JEPAFeatureBlock
+type b967 JEPAFeatureBlock
+type b968 JEPAFeatureBlock
+type b969 InvalidFeature
+type b969 JEPAFeatureBlock
+type b97 InvalidFeature
+type b97 JEPAFeatureBlock
+type b970 JEPAFeatureBlock
+type b971 JEPAFeatureBlock
+type b972 InvalidFeature
+type b972 JEPAFeatureBlock
+type b973 JEPAFeatureBlock
+type b974 JEPAFeatureBlock
+type b975 JEPAFeatureBlock
+type b976 JEPAFeatureBlock
+type b977 JEPAFeatureBlock
+type b978 InvalidFeature
+type b978 JEPAFeatureBlock
+type b979 InvalidFeature
+type b979 JEPAFeatureBlock
+type b98 JEPAFeatureBlock
+type b980 JEPAFeatureBlock
+type b981 JEPAFeatureBlock
+type b982 InvalidFeature
+type b982 JEPAFeatureBlock
+type b983 JEPAFeatureBlock
+type b984 InvalidFeature
+type b984 JEPAFeatureBlock
+type b985 JEPAFeatureBlock
+type b986 JEPAFeatureBlock
+type b987 JEPAFeatureBlock
+type b988 InvalidFeature
+type b988 JEPAFeatureBlock
+type b989 InvalidFeature
+type b989 JEPAFeatureBlock
+type b99 InvalidFeature
+type b99 JEPAFeatureBlock
+type b990 JEPAFeatureBlock
+type b991 InvalidFeature
+type b991 JEPAFeatureBlock
+type b992 JEPAFeatureBlock
+type b993 JEPAFeatureBlock
+type b994 JEPAFeatureBlock
+type b995 JEPAFeatureBlock
+type b996 InvalidFeature
+type b996 JEPAFeatureBlock
+type b997 JEPAFeatureBlock
+type b998 JEPAFeatureBlock
+type b999 JEPAFeatureBlock
+type d0 Dataset
+type d1 Dataset
+type d10 Dataset
+type d11 Dataset
+type d12 Dataset
+type d13 Dataset
+type d14 Dataset
+type d15 Dataset
+type d16 Dataset
+type d17 Dataset
+type d18 Dataset
+type d19 Dataset
+type d2 Dataset
+type d20 Dataset
+type d21 Dataset
+type d22 Dataset
+type d23 Dataset
+type d24 Dataset
+type d25 Dataset
+type d26 Dataset
+type d27 Dataset
+type d28 Dataset
+type d29 Dataset
+type d3 Dataset
+type d30 Dataset
+type d31 Dataset
+type d32 Dataset
+type d33 Dataset
+type d34 Dataset
+type d35 Dataset
+type d36 Dataset
+type d37 Dataset
+type d38 Dataset
+type d39 Dataset
+type d4 Dataset
+type d40 Dataset
+type d41 Dataset
+type d42 Dataset
+type d43 Dataset
+type d44 Dataset
+type d45 Dataset
+type d46 Dataset
+type d47 Dataset
+type d48 Dataset
+type d49 Dataset
+type d5 Dataset
+type d50 Dataset
+type d51 Dataset
+type d52 Dataset
+type d53 Dataset
+type d54 Dataset
+type d55 Dataset
+type d56 Dataset
+type d57 Dataset
+type d58 Dataset
+type d59 Dataset
+type d6 Dataset
+type d60 Dataset
+type d61 Dataset
+type d62 Dataset
+type d63 Dataset
+type d64 Dataset
+type d65 Dataset
+type d66 Dataset
+type d67 Dataset
+type d68 Dataset
+type d69 Dataset
+type d7 Dataset
+type d70 Dataset
+type d71 Dataset
+type d72 Dataset
+type d73 Dataset
+type d74 Dataset
+type d75 Dataset
+type d76 Dataset
+type d77 Dataset
+type d78 Dataset
+type d79 Dataset
+type d8 Dataset
+type d80 Dataset
+type d81 Dataset
+type d82 Dataset
+type d83 Dataset
+type d84 Dataset
+type d85 Dataset
+type d86 Dataset
+type d87 Dataset
+type d88 Dataset
+type d89 Dataset
+type d9 Dataset
+type d90 Dataset
+type d91 Dataset
+type d92 Dataset
+type d93 Dataset
+type d94 Dataset
+type d95 Dataset
+type d96 Dataset
+type d97 Dataset
+type d98 Dataset
+type d99 Dataset
+type gday TimeGranularity
+type gmonth TimeGranularity
+type gweek TimeGranularity
+type h0 ForecastHorizon
+type h1 ForecastHorizon
+type h10 ForecastHorizon
+type h11 ForecastHorizon
+type h12 ForecastHorizon
+type h13 ForecastHorizon
+type h14 ForecastHorizon
+type h15 ForecastHorizon
+type h16 ForecastHorizon
+type h17 ForecastHorizon
+type h18 ForecastHorizon
+type h19 ForecastHorizon
+type h2 ForecastHorizon
+type h20 ForecastHorizon
+type h21 ForecastHorizon
+type h22 ForecastHorizon
+type h23 ForecastHorizon
+type h24 ForecastHorizon
+type h25 ForecastHorizon
+type h26 ForecastHorizon
+type h27 ForecastHorizon
+type h28 ForecastHorizon
+type h29 ForecastHorizon
+type h3 ForecastHorizon
+type h30 ForecastHorizon
+type h31 ForecastHorizon
+type h32 ForecastHorizon
+type h33 ForecastHorizon
+type h34 ForecastHorizon
+type h35 ForecastHorizon
+type h36 ForecastHorizon
+type h37 ForecastHorizon
+type h38 ForecastHorizon
+type h39 ForecastHorizon
+type h4 ForecastHorizon
+type h40 ForecastHorizon
+type h41 ForecastHorizon
+type h42 ForecastHorizon
+type h43 ForecastHorizon
+type h44 ForecastHorizon
+type h45 ForecastHorizon
+type h46 ForecastHorizon
+type h47 ForecastHorizon
+type h48 ForecastHorizon
+type h49 ForecastHorizon
+type h5 ForecastHorizon
+type h6 ForecastHorizon
+type h7 ForecastHorizon
+type h8 ForecastHorizon
+type h9 ForecastHorizon
+type m0 Method
+type m1 Method
+type m10 Method
+type m11 Method
+type m12 Method
+type m13 Method
+type m14 Method
+type m15 Method
+type m16 Method
+type m17 Method
+type m18 Method
+type m19 Method
+type m2 Method
+type m20 Method
+type m21 Method
+type m22 Method
+type m23 Method
+type m24 Method
+type m25 Method
+type m26 Method
+type m27 Method
+type m28 Method
+type m29 Method
+type m3 Method
+type m30 Method
+type m31 Method
+type m32 Method
+type m33 Method
+type m34 Method
+type m35 Method
+type m36 Method
+type m37 Method
+type m38 Method
+type m39 Method
+type m4 Method
+type m40 Method
+type m41 Method
+type m42 Method
+type m43 Method
+type m44 Method
+type m45 Method
+type m46 Method
+type m47 Method
+type m48 Method
+type m49 Method
+type m5 Method
+type m50 Method
+type m51 Method
+type m52 Method
+type m53 Method
+type m54 Method
+type m55 Method
+type m56 Method
+type m57 Method
+type m58 Method
+type m59 Method
+type m6 Method
+type m60 Method
+type m61 Method
+type m62 Method
+type m63 Method
+type m64 Method
+type m65 Method
+type m66 Method
+type m67 Method
+type m68 Method
+type m69 Method
+type m7 Method
+type m70 Method
+type m71 Method
+type m72 Method
+type m73 Method
+type m74 Method
+type m75 Method
+type m76 Method
+type m77 Method
+type m78 Method
+type m79 Method
+type m8 Method
+type m80 Method
+type m81 Method
+type m82 Method
+type m83 Method
+type m84 Method
+type m85 Method
+type m86 Method
+type m87 Method
+type m88 Method
+type m89 Method
+type m9 Method
+type m90 Method
+type m91 Method
+type m92 Method
+type m93 Method
+type m94 Method
+type m95 Method
+type m96 Method
+type m97 Method
+type m98 Method
+type m99 Method
+inferredAxioms=6171
+inferredOutput=<project>\temp\scale\scale_1000_r1\inferred.owl
+result=OK
+

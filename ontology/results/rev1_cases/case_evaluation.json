@@ -1,0 +1,698 @@
+{
+  "evaluated_at": "2026-09-10T22:38:47+03:00",
+  "expected_file": "<project>\\ontology\\cases\\expected_outcomes.json",
+  "cases_file": "<project>\\ontology\\marketing_research_ontology_rev1_cases.owl",
+  "results_dir": "<project>\\ontology\\results\\rev1_cases",
+  "binding": {
+    "cases_sha256": "0d053e7aee83f9865ceb9fbea5a1050a2cc1bda4637b8c914f3e26c1c8da6f35",
+    "log_inputSha256": "0d053e7aee83f9865ceb9fbea5a1050a2cc1bda4637b8c914f3e26c1c8da6f35",
+    "run_json_inputSha256": "0d053e7aee83f9865ceb9fbea5a1050a2cc1bda4637b8c914f3e26c1c8da6f35",
+    "log_result": "OK",
+    "log_consistent": "true",
+    "inferred_present": true,
+    "run_json_logSha256": "22272417186a9a0f537a1246f08038649e3d8110ed89381c10cbf2ff2224ed86",
+    "log_sha256": "22272417186a9a0f537a1246f08038649e3d8110ed89381c10cbf2ff2224ed86",
+    "run_json_inferredSha256": "77b37e2c11638e2052eb5dd8c453d30c6ba9fe0c62c699a5a64dcb6d05c5f334",
+    "inferred_sha256": "77b37e2c11638e2052eb5dd8c453d30c6ba9fe0c62c699a5a64dcb6d05c5f334",
+    "same_run": true,
+    "ok": true
+  },
+  "artifacts": {
+    "cases_sha256": "0d053e7aee83f9865ceb9fbea5a1050a2cc1bda4637b8c914f3e26c1c8da6f35",
+    "expected_sha256": "f16029c45508f726c97d93e46c126c135ae26d5fb8cc5548082f46adad88e0cb",
+    "log_sha256": "22272417186a9a0f537a1246f08038649e3d8110ed89381c10cbf2ff2224ed86",
+    "run_json_sha256": "a3aaefb98cbc401bb250a0f9e8ab68bf8e7a08fe62659f08e763bd4dfa6c1ab4",
+    "inferred_sha256": "77b37e2c11638e2052eb5dd8c453d30c6ba9fe0c62c699a5a64dcb6d05c5f334",
+    "query_sha256": {
+      "rev1_cq5_decision_chain.rq": "602abd059b9dcad455b881d49add09aeed4a68cdcfb2d56f7c2c1c8075eafdef",
+      "rev1_cq6_incomplete_decisions.rq": "0a7a2ec5d1de2488cd91fc1615814e7d81fb9cb48fd1a6ca4ecd5664bb89ce91",
+      "rev1_cq7_approved_blocks_with_violation.rq": "2c8473ff66e326641bce415ff02d31fe5b93334c84c71d954d933c74a846ac99",
+      "rev1_cq9_datetime_literals_with_offset.rq": "3fdb8008ac4e7f47356abb541db1bc366daa63ac82895d873f28b54b9de93f2f"
+    }
+  },
+  "engine": {
+    "reasonerName": "Pellet 2.3.0",
+    "pelletVersion": "2.3.0",
+    "owlapiVersion": "4.5.25.2023-02-15T19:15:49Z",
+    "javaVersion": "21.0.11 (Eclipse Adoptium)",
+    "consistent": "true",
+    "inputSha256": "0d053e7aee83f9865ceb9fbea5a1050a2cc1bda4637b8c914f3e26c1c8da6f35",
+    "result": "OK"
+  },
+  "log_graph_consistency": {
+    "invalidFor_only_in_graph": [],
+    "invalidFor_only_in_log": [],
+    "InapplicableMethod_only_in_graph": [],
+    "InapplicableMethod_only_in_log": [],
+    "InvalidFeature_only_in_graph": [],
+    "InvalidFeature_only_in_log": [],
+    "ok": true
+  },
+  "asserted_derived_predicates_in_input": {
+    "invalidFor": 0,
+    "InapplicableMethod": 0,
+    "InvalidFeature_types": 0
+  },
+  "observed": {
+    "invalidFor": [
+      [
+        "blk_after",
+        "H_late"
+      ],
+      [
+        "blk_after_1s",
+        "H_late"
+      ],
+      [
+        "blk_approved_leak",
+        "H_late"
+      ],
+      [
+        "blk_offset_literal",
+        "H_late"
+      ],
+      [
+        "blk_two_contexts",
+        "H_early"
+      ]
+    ],
+    "InapplicableMethod": [
+      [
+        "m_week_on_month",
+        "ds_month"
+      ],
+      [
+        "m_week_two_ds",
+        "ds_month"
+      ]
+    ],
+    "InvalidFeature": [
+      "blk_after",
+      "blk_after_1s",
+      "blk_approved_leak",
+      "blk_offset_literal",
+      "blk_two_contexts"
+    ]
+  },
+  "temporal": [
+    {
+      "id": "T01",
+      "block": "blk_before",
+      "horizon": "H_late",
+      "status": "evaluated",
+      "expected_invalidFor": false,
+      "observed_invalidFor": false,
+      "observed_invalidFor_any_horizon": [],
+      "expected_InvalidFeature": false,
+      "observed_InvalidFeature": false,
+      "outcome": "TN",
+      "class_ok": true,
+      "ok": true
+    },
+    {
+      "id": "T02",
+      "block": "blk_equal",
+      "horizon": "H_late",
+      "status": "evaluated",
+      "expected_invalidFor": false,
+      "observed_invalidFor": false,
+      "observed_invalidFor_any_horizon": [],
+      "expected_InvalidFeature": false,
+      "observed_InvalidFeature": false,
+      "outcome": "TN",
+      "class_ok": true,
+      "ok": true
+    },
+    {
+      "id": "T03",
+      "block": "blk_after",
+      "horizon": "H_late",
+      "status": "evaluated",
+      "expected_invalidFor": true,
+      "observed_invalidFor": true,
+      "observed_invalidFor_any_horizon": [
+        "H_late"
+      ],
+      "expected_InvalidFeature": true,
+      "observed_InvalidFeature": true,
+      "outcome": "TP",
+      "class_ok": true,
+      "ok": true
+    },
+    {
+      "id": "T04",
+      "block": "blk_after_1s",
+      "horizon": "H_late",
+      "status": "evaluated",
+      "expected_invalidFor": true,
+      "observed_invalidFor": true,
+      "observed_invalidFor_any_horizon": [
+        "H_late"
+      ],
+      "expected_InvalidFeature": true,
+      "observed_InvalidFeature": true,
+      "outcome": "TP",
+      "class_ok": true,
+      "ok": true
+    },
+    {
+      "id": "T05",
+      "block": "blk_no_upper",
+      "horizon": "H_late",
+      "status": "insufficient_data",
+      "expected_invalidFor": false,
+      "observed_invalidFor": false,
+      "observed_invalidFor_any_horizon": [],
+      "expected_InvalidFeature": false,
+      "observed_InvalidFeature": false,
+      "outcome": "no_false_inference",
+      "ok": true
+    },
+    {
+      "id": "T06",
+      "block": "blk_no_horizon",
+      "horizon": null,
+      "status": "out_of_context",
+      "expected_invalidFor": false,
+      "observed_invalidFor": false,
+      "observed_invalidFor_any_horizon": [],
+      "expected_InvalidFeature": false,
+      "observed_InvalidFeature": false,
+      "outcome": "no_false_inference",
+      "ok": true
+    },
+    {
+      "id": "T07",
+      "block": "blk_horizon_nocutoff",
+      "horizon": "H_nocutoff",
+      "status": "insufficient_data",
+      "expected_invalidFor": false,
+      "observed_invalidFor": false,
+      "observed_invalidFor_any_horizon": [],
+      "expected_InvalidFeature": false,
+      "observed_InvalidFeature": false,
+      "outcome": "no_false_inference",
+      "ok": true
+    },
+    {
+      "id": "T08a",
+      "block": "blk_two_contexts",
+      "horizon": "H_early",
+      "status": "evaluated",
+      "expected_invalidFor": true,
+      "observed_invalidFor": true,
+      "observed_invalidFor_any_horizon": [
+        "H_early"
+      ],
+      "expected_InvalidFeature": true,
+      "observed_InvalidFeature": true,
+      "outcome": "TP",
+      "class_ok": true,
+      "ok": true
+    },
+    {
+      "id": "T08b",
+      "block": "blk_two_contexts",
+      "horizon": "H_late",
+      "status": "evaluated",
+      "expected_invalidFor": false,
+      "observed_invalidFor": false,
+      "observed_invalidFor_any_horizon": [
+        "H_early"
+      ],
+      "expected_InvalidFeature": true,
+      "observed_InvalidFeature": true,
+      "outcome": "TN",
+      "class_ok": true,
+      "ok": true
+    },
+    {
+      "id": "T09",
+      "block": "blk_late_only",
+      "horizon": "H_late",
+      "status": "evaluated",
+      "expected_invalidFor": false,
+      "observed_invalidFor": false,
+      "observed_invalidFor_any_horizon": [],
+      "expected_InvalidFeature": false,
+      "observed_InvalidFeature": false,
+      "outcome": "TN",
+      "class_ok": true,
+      "ok": true
+    },
+    {
+      "id": "T10",
+      "block": "blk_approved_leak",
+      "horizon": "H_late",
+      "status": "evaluated",
+      "expected_invalidFor": true,
+      "observed_invalidFor": true,
+      "observed_invalidFor_any_horizon": [
+        "H_late"
+      ],
+      "expected_InvalidFeature": true,
+      "observed_InvalidFeature": true,
+      "outcome": "TP",
+      "class_ok": true,
+      "ok": true
+    },
+    {
+      "id": "T11",
+      "block": "blk_offset_literal",
+      "horizon": "H_late",
+      "status": "out_of_contract",
+      "expected_invalidFor": null,
+      "observed_invalidFor": true,
+      "observed_invalidFor_any_horizon": [
+        "H_late"
+      ],
+      "expected_InvalidFeature": null,
+      "observed_InvalidFeature": true,
+      "outcome": "observation_only",
+      "ok": null
+    }
+  ],
+  "granularity": [
+    {
+      "id": "G01",
+      "method": "m_week_on_day",
+      "dataset": "ds_day",
+      "status": "evaluated",
+      "expected_inapplicable": false,
+      "observed_inapplicable": false,
+      "observed_inapplicable_any_dataset": [],
+      "outcome": "TN",
+      "ok": true
+    },
+    {
+      "id": "G02",
+      "method": "m_week_on_week",
+      "dataset": "ds_week",
+      "status": "evaluated",
+      "expected_inapplicable": false,
+      "observed_inapplicable": false,
+      "observed_inapplicable_any_dataset": [],
+      "outcome": "TN",
+      "ok": true
+    },
+    {
+      "id": "G03",
+      "method": "m_week_on_month",
+      "dataset": "ds_month",
+      "status": "evaluated",
+      "expected_inapplicable": true,
+      "observed_inapplicable": true,
+      "observed_inapplicable_any_dataset": [
+        "ds_month"
+      ],
+      "outcome": "TP",
+      "ok": true
+    },
+    {
+      "id": "G04",
+      "method": "m_nomin_on_month",
+      "dataset": "ds_month",
+      "status": "insufficient_data",
+      "expected_inapplicable": false,
+      "observed_inapplicable": false,
+      "observed_inapplicable_any_dataset": [],
+      "outcome": "no_false_inference",
+      "ok": true
+    },
+    {
+      "id": "G05",
+      "method": "m_week_on_nogran",
+      "dataset": "ds_nogran",
+      "status": "insufficient_data",
+      "expected_inapplicable": false,
+      "observed_inapplicable": false,
+      "observed_inapplicable_any_dataset": [],
+      "outcome": "no_false_inference",
+      "ok": true
+    },
+    {
+      "id": "G06",
+      "method": "m_week_on_norank",
+      "dataset": "ds_norank",
+      "status": "insufficient_data",
+      "expected_inapplicable": false,
+      "observed_inapplicable": false,
+      "observed_inapplicable_any_dataset": [],
+      "outcome": "no_false_inference",
+      "ok": true
+    },
+    {
+      "id": "G07",
+      "method": "m_week_no_applies",
+      "dataset": "ds_month",
+      "status": "out_of_context",
+      "expected_inapplicable": false,
+      "observed_inapplicable": false,
+      "observed_inapplicable_any_dataset": [],
+      "outcome": "no_false_inference",
+      "ok": true
+    },
+    {
+      "id": "G08a",
+      "method": "m_week_two_ds",
+      "dataset": "ds_day",
+      "status": "evaluated",
+      "expected_inapplicable": false,
+      "observed_inapplicable": false,
+      "observed_inapplicable_any_dataset": [
+        "ds_month"
+      ],
+      "outcome": "TN",
+      "ok": true
+    },
+    {
+      "id": "G08b",
+      "method": "m_week_two_ds",
+      "dataset": "ds_month",
+      "status": "evaluated",
+      "expected_inapplicable": true,
+      "observed_inapplicable": true,
+      "observed_inapplicable_any_dataset": [
+        "ds_month"
+      ],
+      "outcome": "TP",
+      "ok": true
+    },
+    {
+      "id": "G09",
+      "method": "m_week_on_week2",
+      "dataset": "ds_week2",
+      "status": "evaluated",
+      "expected_inapplicable": false,
+      "observed_inapplicable": false,
+      "observed_inapplicable_any_dataset": [],
+      "outcome": "TN",
+      "ok": true
+    },
+    {
+      "id": "G10",
+      "method": "m_month_on_week",
+      "dataset": "ds_week",
+      "status": "evaluated",
+      "expected_inapplicable": false,
+      "observed_inapplicable": false,
+      "observed_inapplicable_any_dataset": [],
+      "outcome": "TN",
+      "ok": true
+    }
+  ],
+  "decisions": [
+    {
+      "id": "D01",
+      "decision": "dec_full",
+      "removed_edge": null,
+      "expected_cq5_rows": 1,
+      "observed_cq5_rows": 1,
+      "expected_cq6_missing": [],
+      "observed_cq6_missing": [],
+      "ok": true
+    },
+    {
+      "id": "D02",
+      "decision": "dec_no_insight",
+      "removed_edge": "justifies",
+      "expected_cq5_rows": 0,
+      "observed_cq5_rows": 0,
+      "expected_cq6_missing": [
+        "completeChain",
+        "justifies"
+      ],
+      "observed_cq6_missing": [
+        "completeChain",
+        "justifies"
+      ],
+      "ok": true
+    },
+    {
+      "id": "D03",
+      "decision": "dec_no_action",
+      "removed_edge": "implements",
+      "expected_cq5_rows": 0,
+      "observed_cq5_rows": 0,
+      "expected_cq6_missing": [
+        "completeChain",
+        "implements"
+      ],
+      "observed_cq6_missing": [
+        "completeChain",
+        "implements"
+      ],
+      "ok": true
+    },
+    {
+      "id": "D04",
+      "decision": "dec_no_kpi",
+      "removed_edge": "evaluatedBy",
+      "expected_cq5_rows": 0,
+      "observed_cq5_rows": 0,
+      "expected_cq6_missing": [
+        "completeChain",
+        "evaluatedBy"
+      ],
+      "observed_cq6_missing": [
+        "completeChain",
+        "evaluatedBy"
+      ],
+      "ok": true
+    },
+    {
+      "id": "D05",
+      "decision": "dec_no_method",
+      "removed_edge": "producedBy",
+      "expected_cq5_rows": 0,
+      "observed_cq5_rows": 0,
+      "expected_cq6_missing": [
+        "completeChain",
+        "producedBy"
+      ],
+      "observed_cq6_missing": [
+        "completeChain",
+        "producedBy"
+      ],
+      "ok": true
+    },
+    {
+      "id": "D06",
+      "decision": "dec_no_hypothesis",
+      "removed_edge": "addresses",
+      "expected_cq5_rows": 0,
+      "observed_cq5_rows": 0,
+      "expected_cq6_missing": [
+        "addresses",
+        "completeChain"
+      ],
+      "observed_cq6_missing": [
+        "addresses",
+        "completeChain"
+      ],
+      "ok": true
+    },
+    {
+      "id": "D07",
+      "decision": "dec_no_dataset",
+      "removed_edge": "appliesTo",
+      "expected_cq5_rows": 0,
+      "observed_cq5_rows": 0,
+      "expected_cq6_missing": [
+        "appliesTo",
+        "completeChain"
+      ],
+      "observed_cq6_missing": [
+        "appliesTo",
+        "completeChain"
+      ],
+      "ok": true
+    },
+    {
+      "id": "D08",
+      "decision": "dec_no_source",
+      "removed_edge": "materializes (dataset of the chain has no source)",
+      "expected_cq5_rows": 0,
+      "observed_cq5_rows": 0,
+      "expected_cq6_missing": [
+        "completeChain"
+      ],
+      "observed_cq6_missing": [
+        "completeChain"
+      ],
+      "ok": true
+    },
+    {
+      "id": "D09",
+      "decision": "dec_mismatch_dataset",
+      "removed_edge": "none; method dataset differs from the indicator dataset",
+      "expected_cq5_rows": 0,
+      "observed_cq5_rows": 0,
+      "expected_cq6_missing": [
+        "completeChain"
+      ],
+      "observed_cq6_missing": [
+        "completeChain"
+      ],
+      "ok": true
+    },
+    {
+      "id": "D10",
+      "decision": "dec_mismatch_kpi",
+      "removed_edge": "none; decision KPI differs from the KPI affected by the factor",
+      "expected_cq5_rows": 0,
+      "observed_cq5_rows": 0,
+      "expected_cq6_missing": [
+        "completeChain"
+      ],
+      "observed_cq6_missing": [
+        "completeChain"
+      ],
+      "ok": true
+    }
+  ],
+  "context_violations": {
+    "invalidFor_extra_pairs": [],
+    "InvalidFeature_extra_blocks": [],
+    "InapplicableMethod_extra_pairs": [],
+    "excluded_out_of_contract_blocks": [
+      "blk_offset_literal"
+    ]
+  },
+  "cq_checks": {
+    "cq5_rows": [
+      {
+        "decision": "dec_full",
+        "insight": "ins_full",
+        "method": "m_case",
+        "dataset": "ds_case",
+        "source": "src_case",
+        "hypothesis": "hyp_case",
+        "indicator": "ind_case",
+        "factor": "fac_case",
+        "kpi": "kpi_case",
+        "action": "act_case"
+      }
+    ],
+    "cq6_rows": [
+      {
+        "decision": "dec_mismatch_dataset",
+        "missing": "completeChain"
+      },
+      {
+        "decision": "dec_mismatch_kpi",
+        "missing": "completeChain"
+      },
+      {
+        "decision": "dec_no_action",
+        "missing": "completeChain"
+      },
+      {
+        "decision": "dec_no_action",
+        "missing": "implements"
+      },
+      {
+        "decision": "dec_no_dataset",
+        "missing": "appliesTo"
+      },
+      {
+        "decision": "dec_no_dataset",
+        "missing": "completeChain"
+      },
+      {
+        "decision": "dec_no_hypothesis",
+        "missing": "addresses"
+      },
+      {
+        "decision": "dec_no_hypothesis",
+        "missing": "completeChain"
+      },
+      {
+        "decision": "dec_no_insight",
+        "missing": "completeChain"
+      },
+      {
+        "decision": "dec_no_insight",
+        "missing": "justifies"
+      },
+      {
+        "decision": "dec_no_kpi",
+        "missing": "completeChain"
+      },
+      {
+        "decision": "dec_no_kpi",
+        "missing": "evaluatedBy"
+      },
+      {
+        "decision": "dec_no_method",
+        "missing": "completeChain"
+      },
+      {
+        "decision": "dec_no_method",
+        "missing": "producedBy"
+      },
+      {
+        "decision": "dec_no_source",
+        "missing": "completeChain"
+      }
+    ],
+    "cq7_rows": [
+      {
+        "block": "blk_approved_leak",
+        "horizon": "H_late"
+      }
+    ],
+    "cq9_rows": [
+      {
+        "subject": "blk_offset_literal",
+        "property": "hasTimeLowerBound",
+        "value": "2021-02-01T00:00:00+03:00"
+      },
+      {
+        "subject": "blk_offset_literal",
+        "property": "hasTimeUpperBound",
+        "value": "2021-02-07T23:59:59+03:00"
+      }
+    ],
+    "T10_cq7_conflict_reported": true,
+    "T10_ontology_consistent": true,
+    "T11_cq9_flagged": true
+  },
+  "summary": {
+    "rule2_temporal": {
+      "TP": 4,
+      "FP": 0,
+      "FN": 0,
+      "TN": 4,
+      "precision": 1.0,
+      "recall": 1.0,
+      "not_scored": {
+        "cases": 3,
+        "false_inferences": 0
+      }
+    },
+    "rule3_granularity": {
+      "TP": 2,
+      "FP": 0,
+      "FN": 0,
+      "TN": 5,
+      "precision": 1.0,
+      "recall": 1.0,
+      "not_scored": {
+        "cases": 4,
+        "false_inferences": 0
+      }
+    },
+    "decision_chain_cases_ok": true,
+    "context_ok": true,
+    "asserted_derived_predicates_in_input": {
+      "invalidFor": 0,
+      "InapplicableMethod": 0,
+      "InvalidFeature_types": 0
+    },
+    "asserted_derived_ok": true,
+    "binding_ok": true,
+    "log_graph_consistency_ok": true,
+    "all_evaluated_cases_ok": true
+  }
+}
